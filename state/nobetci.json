@@ -1,5 +1,5 @@
 {
-  "kontrol": "2026-11-28T14:30:34.855688+00:00",
+  "kontrol": "2026-11-28T21:52:47.077844+00:00",
   "akislar": [
     {
       "dosya": "bayram.yml",
@@ -7,7 +7,7 @@
       "beklenen": "2026-11-28T05:00:00+00:00",
       "son_basarili": "2026-11-28T13:59:57+00:00",
       "son_kosu": "2026-11-28T13:59:57+00:00",
-      "gecikme_dk": 570,
+      "gecikme_dk": 1012,
       "kacti": false,
       "hatali": false
     },
@@ -17,7 +17,7 @@
       "beklenen": "2026-11-28T01:00:00+00:00",
       "son_basarili": null,
       "son_kosu": "2026-11-28T08:44:29+00:00",
-      "gecikme_dk": 810,
+      "gecikme_dk": 1252,
       "kacti": false,
       "hatali": true
     },
@@ -27,47 +27,47 @@
       "beklenen": "2026-11-23T04:30:00+00:00",
       "son_basarili": "2026-11-23T15:10:12+00:00",
       "son_kosu": "2026-11-23T15:10:12+00:00",
-      "gecikme_dk": 7800,
+      "gecikme_dk": 8242,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "pazaryeri-sync.yml",
       "ad": "Pazaryeri siparis senkronu",
-      "beklenen": "2026-11-28T12:13:00+00:00",
-      "son_basarili": "2026-11-28T14:10:15+00:00",
-      "son_kosu": "2026-11-28T14:10:15+00:00",
-      "gecikme_dk": 137,
-      "kacti": false,
+      "beklenen": "2026-11-28T20:13:00+00:00",
+      "son_basarili": "2026-11-28T20:10:16+00:00",
+      "son_kosu": "2026-11-28T20:10:16+00:00",
+      "gecikme_dk": 99,
+      "kacti": true,
       "hatali": false
     },
     {
       "dosya": "pinterest-pin.yml",
       "ad": "Pinterest gunluk pin",
-      "beklenen": "2026-11-27T18:37:00+00:00",
-      "son_basarili": "2026-11-28T01:36:02+00:00",
-      "son_kosu": "2026-11-28T01:36:02+00:00",
-      "gecikme_dk": 1193,
+      "beklenen": "2026-11-28T18:37:00+00:00",
+      "son_basarili": "2026-11-28T20:10:18+00:00",
+      "son_kosu": "2026-11-28T20:10:18+00:00",
+      "gecikme_dk": 195,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "publish.yml",
       "ad": "Sosyal medya paylasimi",
-      "beklenen": "2026-11-28T09:00:00+00:00",
-      "son_basarili": "2026-11-28T12:38:31+00:00",
-      "son_kosu": "2026-11-28T12:38:31+00:00",
-      "gecikme_dk": 330,
+      "beklenen": "2026-11-28T17:30:00+00:00",
+      "son_basarili": "2026-11-28T19:10:16+00:00",
+      "son_kosu": "2026-11-28T19:10:16+00:00",
+      "gecikme_dk": 262,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "stok-siparis.yml",
       "ad": "Stok merkezi - siparis toplama",
-      "beklenen": "2026-11-28T14:05:00+00:00",
-      "son_basarili": "2026-11-28T14:27:04+00:00",
-      "son_kosu": "2026-11-28T14:27:04+00:00",
-      "gecikme_dk": 25,
+      "beklenen": "2026-11-28T21:30:00+00:00",
+      "son_basarili": "2026-11-28T21:52:04+00:00",
+      "son_kosu": "2026-11-28T21:52:04+00:00",
+      "gecikme_dk": 22,
       "kacti": false,
       "hatali": false
     },
@@ -75,9 +75,9 @@
       "dosya": "telegram-ozet.yml",
       "ad": "Telegram gunluk ozet",
       "beklenen": "2026-11-28T11:00:00+00:00",
-      "son_basarili": "2026-11-28T12:40:16+00:00",
-      "son_kosu": "2026-11-28T12:40:16+00:00",
-      "gecikme_dk": 210,
+      "son_basarili": "2026-11-28T18:41:20+00:00",
+      "son_kosu": "2026-11-28T18:41:20+00:00",
+      "gecikme_dk": 652,
       "kacti": false,
       "hatali": false
     },
@@ -87,7 +87,7 @@
       "beklenen": "2026-11-01T04:00:00+00:00",
       "son_basarili": "2026-11-01T10:53:15+00:00",
       "son_kosu": "2026-11-01T10:53:15+00:00",
-      "gecikme_dk": 39510,
+      "gecikme_dk": 39952,
       "kacti": false,
       "hatali": false
     },
@@ -97,7 +97,7 @@
       "beklenen": "2026-11-28T05:15:00+00:00",
       "son_basarili": "2026-11-28T14:14:26+00:00",
       "son_kosu": "2026-11-28T14:14:26+00:00",
-      "gecikme_dk": 555,
+      "gecikme_dk": 997,
       "kacti": false,
       "hatali": false
     },
@@ -107,7 +107,7 @@
       "beklenen": "2026-11-28T05:30:00+00:00",
       "son_basarili": "2026-11-28T14:26:50+00:00",
       "son_kosu": "2026-11-28T14:26:50+00:00",
-      "gecikme_dk": 540,
+      "gecikme_dk": 982,
       "kacti": false,
       "hatali": false
     }
