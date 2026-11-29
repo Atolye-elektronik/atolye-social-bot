@@ -520,6 +520,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b0c7c62-fe41-4201-b8a6-d63d06060606",
+      "status": "Open",
+      "customerId": "0e05638d-195a-4270-9f05-dab38e5a2961",
+      "orderDate": "2026-11-29T22:26:25",
+      "dueDate": "2026-11-30T18:30:00",
+      "barcode": "62755512725816",
+      "packageNumber": "5551272581",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Kırşehir kaman hacıpar mahallesi 974 sokak no1/2 erkek öğrenci yurdu HACIPINAR KAMAN Kırşehir",
+      "recipientName": "samet çetinkıran",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "HACIPINAR",
+      "shippingTown": "KAMAN",
+      "shippingCity": "Kırşehir",
+      "email": "4789048013_5551272581@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "samet çetinkıran",
+      "billingAddress": "Adana yüreğir levent mahallesi 1746 sokak no 26 kat 2 LEVENT YÜREĞİR Adana",
+      "billingCity": "Adana",
+      "billingTown": "YÜREĞİR",
+      "billingDistrict": "LEVENT",
+      "billingPostalCode": "01285",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1239.2
+      },
+      "items": [
+        {
+          "lineItemId": "6b0c7c62-d965-2bbf-c625-a31106060606",
+          "listingId": "74831a29-6b15-4fc1-8720-9445d57d8598",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RL91EH",
+          "merchantSku": "AE4WDHC06-LI",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1239.2
+          },
+          "vat": 206.53,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1239.2
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 278.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 309.8
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 309.8
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1549
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1549
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 4WD Bluetooth Kontrollü Robot Araba Kiti 18650 Pil Yuvalı - Arduino + Hc-06 + Motor Sürücü",
+          "orderNumber": "4789048013",
+          "orderDate": "2026-11-29T22:26:25",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600308",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003337897828.jpg",
+          "deci": 3
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "SAMET ÇETİNKIRAN",
+      "estimatedArrivalDate": "2026-12-04T16:30:00Z",
+      "totalDeci": 3,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
