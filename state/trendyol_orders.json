@@ -1,1 +1,188 @@
-[]
+[
+  {
+    "shipmentAddress": {
+      "id": 10166568429,
+      "firstName": "Nazlıcan",
+      "lastName": "Demirkol",
+      "company": "",
+      "address1": "Ordu/Gölköy Gölköy mah. Mustafa Kemal Paşa cad. Dış kapı no:111",
+      "address2": "",
+      "city": "Ordu",
+      "cityCode": 52,
+      "district": "Gölköy",
+      "districtId": 800,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "52000",
+      "countryCode": "TR",
+      "neighborhoodId": 69308,
+      "neighborhood": "Gölköy Mah",
+      "phone": null,
+      "fullAddress": "Ordu/Gölköy Gölköy mah. Mustafa Kemal Paşa cad. Dış kapı no:111     Gölköy Ordu",
+      "fullName": "Nazlıcan Demirkol"
+    },
+    "orderNumber": "11887096758",
+    "paymentMethod": "-",
+    "orderCountryCode": "TR",
+    "grossAmount": 999.0,
+    "packageGrossAmount": 999.0,
+    "totalDiscount": 42.0,
+    "packageSellerDiscount": 42.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 42.0,
+    "discountDisplays": [
+      {
+        "displayName": "Atölye Elektronik - Ürüne Özel Kupon 🏷️",
+        "discountAmount": 42
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10166568427,
+      "firstName": "Nazlıcan",
+      "lastName": "Demirkol",
+      "company": "",
+      "address1": "Ordu/Gölköy Gölköy mah. Mustafa Kemal Paşa cad. Dış kapı no:111",
+      "address2": "",
+      "city": "Ordu",
+      "cityCode": 52,
+      "district": "Gölköy",
+      "districtId": 800,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "52000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 69308,
+      "neighborhood": "Gölköy Mah",
+      "phone": null,
+      "fullAddress": "Ordu/Gölköy Gölköy mah. Mustafa Kemal Paşa cad. Dış kapı no:111     Gölköy Ordu",
+      "fullName": "Nazlıcan Demirkol"
+    },
+    "customerFirstName": "Nazlıcan",
+    "customerEmail": "pf+xl25njkp@trendyolmail.com",
+    "customerId": 138634131,
+    "supplierId": 0,
+    "customerLastName": "Demirkol",
+    "id": 4399410587,
+    "channelId": 1,
+    "shipmentPackageId": 4399410587,
+    "cargoTrackingNumber": 7330039618166065,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEGUNESPS",
+        "sku": "2920000600209",
+        "stockCode": "AEGUNESPS",
+        "productName": "Güneş Takip Sistemi Proje Kiti (4 LDR + 2 SG90 Servo + Arduino Uno) - Şemalı ve Kodlu AEGUNESPS, one size",
+        "productCode": 1757956955,
+        "contentId": 1757956955,
+        "productOrigin": "TR",
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 999.0,
+        "lineGrossAmount": 999.0,
+        "discount": 42.0,
+        "lineTotalDiscount": 42.0,
+        "lineSellerDiscount": 42.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7189431595",
+            "lineItemPrice": 957.0,
+            "lineItemDiscount": 42.0,
+            "lineItemSellerDiscount": 42.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6295419588,
+        "lineId": 6295419588,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "2920000600209",
+        "orderLineItemStatusName": "Picking",
+        "price": 957.0,
+        "lineUnitPrice": 957.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 4391,
+        "commission": 20,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1795966768818,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1795956006553,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1795956009790,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1795956069524,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796072340000,
+    "estimatedDeliveryEndDate": 1796417940000,
+    "totalPrice": 957.0,
+    "packageTotalPrice": 957.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796072340000,
+    "fastDelivery": true,
+    "originShipmentDate": 1795956006545,
+    "lastModifiedDate": 1795956080619,
+    "commercial": false,
+    "fastDeliveryType": "FastDelivery",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11133921628,
+    "is4P": false
+  }
+]

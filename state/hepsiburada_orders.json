@@ -9,7 +9,7 @@
       "dueDate": "2026-11-30T18:30:00",
       "barcode": "62955506178325",
       "packageNumber": "5550617832",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Şehit Ceysu Ceylan Sk. No: 122/b BASIN SİTESİ KARABAĞLAR İzmir",
       "recipientName": "Hakan Kavas",
       "shippingCountryCode": "TR",
@@ -139,7 +139,7 @@
       "dueDate": "2026-11-30T18:30:00",
       "barcode": "62955507863305",
       "packageNumber": "5550786330",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Yunus Emre Mah. Ataşehir Sok. Konak Evler Sitesi. A Bl Kat:6 No:11 Kayakyolu YUNUSEMRE PALANDÖKEN Erzurum",
       "recipientName": "yavuz özcan",
       "shippingCountryCode": "TR",
@@ -269,7 +269,7 @@
       "dueDate": "2026-11-30T18:30:00",
       "barcode": "62955508160649",
       "packageNumber": "5550816064",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Ankara Sincan Atatürk mahallesi Güven sokak Dilara Apartmanı 12/6 ATATÜRK SİNCAN Ankara",
       "recipientName": "Neffel Furkan",
       "shippingCountryCode": "TR",
@@ -386,6 +386,136 @@
       "customerName": "Neffel FURKAN",
       "estimatedArrivalDate": "2026-12-04T15:30:00Z",
       "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b0c2f5a-0021-67e1-a6a2-160b06060606",
+      "status": "Open",
+      "customerId": "ef3f08d7-46e1-4b48-8ebe-bdf30e070ee8",
+      "orderDate": "2026-11-29T16:57:45",
+      "dueDate": "2026-11-30T18:30:00",
+      "barcode": "62955511018425",
+      "packageNumber": "5551101842",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Hasırcı Başı Cd. 64/11 4. Kat CAFERAĞA KADIKÖY İstanbul",
+      "recipientName": "Efe Kubilay sünnetci",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "CAFERAĞA",
+      "shippingTown": "KADIKÖY",
+      "shippingCity": "İstanbul",
+      "email": "4412719395_5551101842@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "efe kubilay sünnetci",
+      "billingAddress": "caferağa mahallesi dr. ihsan ünlüer sokak nispiye ap 6/4 2. kat CAFERAĞA KADIKÖY İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "KADIKÖY",
+      "billingDistrict": "CAFERAĞA",
+      "billingPostalCode": "34710",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 170.16
+      },
+      "items": [
+        {
+          "lineItemId": "6b0c2f59-bd19-6bf1-ebd6-b9bd06060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 3,
+          "price": {
+            "currency": "TRY",
+            "amount": 56.72
+          },
+          "vat": 28.36,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 170.16
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 14.18
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 42.54
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 212.7
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4412719395",
+          "orderDate": "2026-11-29T16:57:45",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Efe Sünnetci",
+      "estimatedArrivalDate": "2026-12-03T15:30:00Z",
+      "totalDeci": 3,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
