@@ -43,9 +43,14 @@ DURUM_AD = {"picking": "etiket basildi, kargo almadi", "created": "yeni, hazirla
             "get_new_order_items": "yeni, hazirlanmadi", "get_unpacked_packages": "paketlenmedi",
             "open": "yeni, hazirlanmadi", "processing": "hazirlaniyor", "readytoship": "kargoya hazir",
             "shipment_picking": "hazirlaniyor, kargo almadi",
+            "shipment_ready": "kargoya hazir, kargo almadi", "shipment_created": "yeni, hazirlanmadi",
+            "shipment_invoiced": "faturalandi, kargo almadi",
             "kargo_yapilmasi_bekleniyor": "hazirlaniyor, kargo almadi"}
 KANAL_AD = {"shopify": "Site", "trendyol": "Trendyol", "hepsiburada": "Hepsiburada", "n11": "N11",
             "pazarama": "Pazarama", "idefix": "Idefix", "amazon": "Amazon", "pttavm": "PttAVM"}
+
+
+IDX_KAPALI = ("shipped", "cargo", "transit", "deliver", "cancel", "return", "refund")
 
 
 def acik_mi(o):
@@ -54,6 +59,11 @@ def acik_mi(o):
     # Shopify'in kargolanmamis siparisi "kapali" sayiliyordu).
     if any(a in d for a in ACIK_ZORLA):
         return True
+    # 29.11.2026: Idefix durumlari "shipment_*" (shipment_ready, shipment_created ...): "ship" kelimesi
+    # gectigi icin hepsi kapali sayiliyordu (kargoya hazir siparis rapora girmedi). Yalniz gercekten
+    # kargolanan/teslim/iptal/iade olanlar kapali.
+    if d.startswith("shipment_"):
+        return not any(k in d for k in IDX_KAPALI)
     return not any(k in d for k in KAPALI)
 
 
