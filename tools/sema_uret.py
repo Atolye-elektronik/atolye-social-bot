@@ -907,6 +907,10 @@ def py_temizle(svg: str) -> str:
                  ("Arduino UNO", "UNO R3"), ("Arduino Uno", "UNO R3"), ("Arduino Nano", "Nano"), ("Arduino'yu", "kartı"),
                  (">Arduino<", ">Kontrol Kartı<"), ("Arduino ", "kart "), ("(şifre 1234 / 0000)", "(eşleşme kodu 1234 / 0000)")]:
         svg = svg.replace(a, b)
+    svg = _re.sub(r"\s*—\s*blog[^<]*", "", svg)
+    for a, b in [("Arduino Bluetooth Controller", "Bluetooth Controller"), ("• Arduino", "• Kart"), ("Arduino'dan", "karttan"), ("Arduino'ya", "karta"), ("Arduino'nun", "kartın"), ("Arduino,", "Kart,"),
+                 ("Arduino", "kart"), ("şifresi", "kodu"), ("kodu blogda", "kodu rehberde"), ("blogda", "rehberde"), ("blog", "rehber")]:
+        svg = svg.replace(a, b)
     return svg
 
 
@@ -920,8 +924,25 @@ async def render(adlar):
             PY = ad.endswith("-py")
             if PY:
                 taban = ad[:-3]
-                s = sema_4wd(taban[:-4]) if taban.endswith("-4wd") else SEMALAR[taban]()
+                if taban.endswith("-4wd"):
+                    s = sema_4wd(taban[:-4])
+                elif taban.endswith("-aa"):
+                    AA = True
+                    try:
+                        s = SEMALAR[taban[:-3]]()
+                    finally:
+                        AA = False
+                else:
+                    s = SEMALAR[taban]()
                 s.notlar = [n for n in s.notlar if "192.168" not in n and "Telefon:" not in n]
+                import textwrap as _tw
+                _kalan, _sat = [], 0
+                for _n in s.notlar:          # notlar kutusu görselden taşmasın (en fazla 9 satır)
+                    _k = len(_tw.wrap(_n, 52))
+                    if _sat + _k > 9:
+                        break
+                    _kalan.append(_n); _sat += _k
+                s.notlar = _kalan
                 svg = py_temizle(s.svg())
                 (OUT / f"{ad}.svg").write_text(svg, encoding="utf-8")
                 await pg.set_content(f'<html><body style="margin:0">{svg}</body></html>')
