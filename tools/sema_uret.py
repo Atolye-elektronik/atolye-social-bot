@@ -560,16 +560,85 @@ def sema_fan():
     return s
 
 
+def _hop_yatay(s, renk, y, x0, x1, hoplar, w=5, r=9):
+    """Yatay tel; hoplar listesindeki x'lerde üstünden atlar (kesişme yok, köprü)."""
+    d = [f"M {x0} {y}"]
+    for h in sorted(hoplar):
+        d.append(f"L {h - r} {y} A {r} {r} 0 0 1 {h + r} {y}")
+    d.append(f"L {x1} {y}")
+    s.parts.append(f'<path d="{" ".join(d)}" fill="none" stroke="{RENK.get(renk, renk)}" stroke-width="{w}" stroke-linecap="round"/>')
+
+
+def _ok(s, x1, y1, x2, y2, renk="#e0b100"):
+    import math
+    a = math.atan2(y2 - y1, x2 - x1); L = 11
+    p1 = (x2 - L * math.cos(a - 0.45), y2 - L * math.sin(a - 0.45)); p2 = (x2 - L * math.cos(a + 0.45), y2 - L * math.sin(a + 0.45))
+    s.parts.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{renk}" stroke-width="3"/>'
+                   f'<polygon points="{x2},{y2} {p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}" fill="{renk}"/>')
+
+
+def _ldr(s, cx, cy):
+    s.parts.append(f'<circle cx="{cx}" cy="{cy}" r="26" fill="#fff" stroke="{RENK["koyu"]}" stroke-width="3"/>')
+    z = " ".join(f"L {cx + (7 if i % 2 else -7)} {cy - 15 + i * 5}" for i in range(1, 6))
+    s.parts.append(f'<path d="M {cx} {cy - 22} L {cx} {cy - 15} {z} L {cx} {cy + 15} L {cx} {cy + 22}" fill="none" stroke="{RENK["koyu"]}" stroke-width="3"/>')
+    _ok(s, cx - 58, cy - 34, cx - 30, cy - 14); _ok(s, cx - 58, cy - 12, cx - 31, cy + 2)
+
+
+def _direnc(s, cx, y):
+    s.parts.append(f'<rect x="{cx - 14}" y="{y}" width="28" height="74" rx="9" fill="#ead7ae" stroke="{RENK["koyu"]}" stroke-width="2.5"/>')
+    for dy, c in ((12, "#8d5524"), (25, "#1a1a1a"), (38, "#f39c35"), (56, "#c9a227")):   # 10 kΩ: kahve-siyah-turuncu-altın
+        s.parts.append(f'<rect x="{cx - 14}" y="{y + dy}" width="28" height="7" fill="{c}"/>')
+
+
 def sema_gunes():
-    s = proje_kiti_oto("Güneş Takip Sistemi Kiti", "Arduino UNO + 4 LDR + 2 SG90 Servo — blogdaki kodla birebir uyumludur", "AEGUNESPS",
-                       ["Her LDR 10 kΩ dirençle gerilim bölücü: LDR 5V'a, direnç GND'ye, orta nokta analog pine.",
-                        "LDR: sol üst→A0, sağ üst→A1, sol alt→A2, sağ alt→A3.", "Yatay servo→D9, dikey servo→D10.",
-                        "LDR'ler artı şeklinde bir ayırıcıyla (karton) birbirinden ayrılmalı.", "İki servo birlikte zorlanırsa Arduino'yu adaptörle besleyin."],
-                       [("ldr", "4x LDR", "10 kΩ bölücü ile", ["SOL ÜST", "SAĞ ÜST", "SOL ALT", "SAĞ ALT", "5V", "GND"]),
-                        ("sv1", "Servo 1", "Yatay eksen", ["SIG", "5V", "GND"]), ("sv2", "Servo 2", "Dikey eksen", ["SIG", "5V", "GND"])],
-                       [("org", "A0", ("ldr", "SOL ÜST")), ("ylw", "A1", ("ldr", "SAĞ ÜST")), ("cyan", "A2", ("ldr", "SOL ALT")), ("brn", "A3", ("ldr", "SAĞ ALT")),
-                        ("pnk", "D9", ("sv1", "SIG")), ("pur", "D10", ("sv2", "SIG"))])
-    guc_hatti(s, [("ldr", "5V"), ("sv1", "5V"), ("sv2", "5V")], [("ldr", "GND"), ("sv1", "GND"), ("sv2", "GND")])
+    """29.11.2026 (kullanıcı): eski şemada setin içinde olmayan hazır "4x LDR" modülü vardı; 5V/GND'nin
+    nereden geldiği anlaşılmıyordu. Artık breadboard + ve − hatları, 4 LDR ve 4 adet 10 kΩ tek tek çizili."""
+    s = Sema("Güneş Takip Sistemi Kiti", "Arduino UNO + 4 LDR + 4 × 10 kΩ + 2 SG90 Servo — breadboard üzerinde, blogdaki kodla birebir uyumludur", "AEGUNESPS",
+             ["LDR: bir bacak + hattına, öbürü kendi sütununa; 10 kΩ aynı sütundan − hattına.",
+              "Birleşme noktası analog pine: sol üst A0, sağ üst A1, sol alt A2, sağ alt A3.",
+              "Servo: turuncu D9 / D10, kırmızı + hattı, kahverengi − hattı.",
+              "LDR'ler başlıkta kartonla ayrılır, kabloyla breadboard'a uzatılır.",
+              "Servolar zorlanırsa Arduino'yu adaptörle besleyin."])
+    # Arduino: tüm bağlantılar sağ kenarda (5V üstte, GND altta)
+    NY = (320, 365, 410, 455)                                   # A0..A3 / sütun orta noktaları
+    AY, AH = 230, 400
+    pins_r = (("5V", (262 - AY) / AH),) + tuple((f"A{i}", (y - AY) / AH) for i, y in enumerate(NY)) + \
+             (("D9", (500 - AY) / AH), ("D10", (530 - AY) / AH), ("GND", (598 - AY) / AH))
+    arduino(s, x=80, y=AY, pins_r=pins_r, pins_t=(), pins_b=())
+    # breadboard
+    s.parts.append('<rect x="455" y="112" width="620" height="568" rx="18" fill="#ffffff" stroke="#c3ccd8" stroke-width="2.5" stroke-dasharray="10 6"/>')
+    s.yazi(1060, 138, "BREADBOARD", RENK["gri"], 16, True, "end")
+    YP, YM = 160, 660
+    s.tel("red", [(380, 262), (430, 262), (430, YP), (1060, YP)], w=7)
+    s.tel("blk", [(380, 598), (430, 598), (430, YM), (1060, YM)], w=7)
+    s.yazi(470, YP - 14, "+ hattı  (Arduino 5V)", RENK["red"], 18, True)
+    s.yazi(470, YM + 26, "− hattı  (Arduino GND)", RENK["blk"], 18, True)
+    XS = (560, 680, 800, 920)
+    ADLAR = ("SOL ÜST", "SAĞ ÜST", "SOL ALT", "SAĞ ALT")
+    RENKLER = ("org", "ylw", "cyan", "brn")
+    for i, (x, ny, ad, rk) in enumerate(zip(XS, NY, ADLAR, RENKLER)):
+        s.tel(RENK["koyu"], [(x, YP), (x, 204)], w=4); _ldr(s, x, 230)
+        s.tel(RENK["koyu"], [(x, 256), (x, 560)], w=4); _direnc(s, x, 560)
+        s.tel(RENK["koyu"], [(x, 634), (x, YM)], w=4)
+        s.dugum(x, YP, "red"); s.dugum(x, YM, "blk")
+        s.yazi(x + 10, 282, "LDR", RENK["baslik"], 15, True); s.yazi(x + 10, 300, ad, RENK["gri"], 14, True)
+        s.yazi(x + 22, 594, "10 kΩ", RENK["baslik"], 16, True)
+        _hop_yatay(s, rk, ny, 380, x, XS[:i])
+        s.dugum(x, ny, rk); s.parts.append(f'<circle cx="380" cy="{ny}" r="6" fill="{RENK[rk]}"/>')
+    # servolar
+    s.kutu("sv1", 1150, 200, 260, 130, RENK["lacivert"], "Servo 1", "Yatay · SG90", pins=(("SIG", "l", 0.5), ("5V", "r", 0.35), ("GND", "r", 0.7)), font=24)
+    s.kutu("sv2", 1150, 380, 260, 130, RENK["lacivert"], "Servo 2", "Dikey · SG90", pins=(("SIG", "l", 0.5), ("5V", "r", 0.35), ("GND", "r", 0.7)), font=24)
+    _hop_yatay(s, "pnk", 500, 380, 1100, XS); s.tel("pnk", [(1100, 500), (1100, 265), (1150, 265)])
+    _hop_yatay(s, "pur", 530, 380, 1120, XS); s.tel("pur", [(1120, 530), (1120, 445), (1150, 445)])
+    for y in (500, 530):
+        s.dugum(380, y, "pnk" if y == 500 else "pur")
+    s.dugum(1150, 265, "pnk"); s.dugum(1150, 445, "pur")
+    s.tel("red", [(1060, YP), (1450, YP), (1450, 425.5), (1410, 425.5)]); s.tel("red", [(1410, 245.5), (1450, 245.5)])
+    s.dugum(1450, 245.5, "red"); s.dugum(1410, 245.5, "red"); s.dugum(1410, 425.5, "red")
+    s.tel("blk", [(1060, YM), (1478, YM), (1478, 471), (1410, 471)]); s.tel("blk", [(1478, 471), (1478, 291)])
+    _hop_yatay(s, "blk", 291, 1410, 1478, [1450]); s.dugum(1410, 291, "blk"); s.dugum(1410, 471, "blk"); s.dugum(1478, 471, "blk")
+    s.yazi(1280, 186, "kablo: turuncu SIG · kırmızı 5V · kahve GND", RENK["gri"], 14, True, "middle")
+    s.etiket(1125, 560, "D9 → yatay servo,  D10 → dikey servo", 360)
     return s
 
 
