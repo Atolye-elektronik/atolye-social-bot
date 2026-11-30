@@ -919,7 +919,8 @@ async def render(adlar):
         for ad in adlar:
             PY = ad.endswith("-py")
             if PY:
-                s = SEMALAR[ad[:-3]]()
+                taban = ad[:-3]
+                s = sema_4wd(taban[:-4]) if taban.endswith("-4wd") else SEMALAR[taban]()
                 s.notlar = [n for n in s.notlar if "192.168" not in n and "Telefon:" not in n]
                 svg = py_temizle(s.svg())
                 (OUT / f"{ad}.svg").write_text(svg, encoding="utf-8")
