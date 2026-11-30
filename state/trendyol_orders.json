@@ -1,6 +1,442 @@
 [
   {
     "shipmentAddress": {
+      "id": 10173670708,
+      "firstName": "muammer",
+      "lastName": "süslü",
+      "company": "",
+      "address1": "kemalpaşa mahallesi kemalpaşa 7 sokak remzi saker caddesi no:14 daire 2 haskökler inşaat saray/tekirdağ",
+      "address2": "",
+      "city": "Tekirdağ",
+      "cityCode": 59,
+      "district": "Saray",
+      "districtId": 945,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "59000",
+      "countryCode": "TR",
+      "neighborhoodId": 73263,
+      "neighborhood": "Kemalpaşa Mah",
+      "phone": null,
+      "fullAddress": "kemalpaşa mahallesi kemalpaşa 7 sokak remzi saker caddesi no:14 daire 2 haskökler inşaat saray/tekirdağ     Saray Tekirdağ",
+      "fullName": "muammer süslü"
+    },
+    "orderNumber": "11890832438",
+    "paymentMethod": "Kredi Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 880.0,
+    "packageGrossAmount": 880.0,
+    "totalDiscount": 65.1,
+    "packageSellerDiscount": 65.1,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 65.1,
+    "discountDisplays": [
+      {
+        "displayName": "Trendyol Plus'a Özel Fiyat",
+        "discountAmount": 25.1
+      },
+      {
+        "displayName": " Mağazasını Takip Ettin, Kuponun Hazır! 🧑‍🤝‍🧑🌟",
+        "discountAmount": 40
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10173670707,
+      "firstName": "muammer",
+      "lastName": "süslü",
+      "company": "",
+      "address1": "kemalpaşa mahallesi kemalpaşa 7 sokak remzi saker caddesi no:14 daire 2 haskökler inşaat saray/tekirdağ",
+      "address2": "",
+      "city": "Tekirdağ",
+      "cityCode": 59,
+      "district": "Saray",
+      "districtId": 945,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "59000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 73263,
+      "neighborhood": "Kemalpaşa Mah",
+      "phone": null,
+      "fullAddress": "kemalpaşa mahallesi kemalpaşa 7 sokak remzi saker caddesi no:14 daire 2 haskökler inşaat saray/tekirdağ     Saray Tekirdağ",
+      "fullName": "muammer süslü"
+    },
+    "customerFirstName": "muammer",
+    "customerEmail": "pf+nqr9on3b@trendyolmail.com",
+    "customerId": 204677057,
+    "supplierId": 0,
+    "customerLastName": "süslü",
+    "id": 4402745092,
+    "channelId": 1,
+    "shipmentPackageId": 4402745092,
+    "cargoTrackingNumber": 7330039655022423,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEMYNK3",
+        "sku": "2901613165361",
+        "stockCode": "AEMYNK3",
+        "productName": "Mini Yankeski 3'lü Set - Elektronikçi Tipi Dip Yankeski Hassas Kesim AEMYNK3STD, one size",
+        "productCode": 1678253580,
+        "contentId": 1678253580,
+        "productOrigin": "CN",
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 502.0,
+        "lineGrossAmount": 502.0,
+        "discount": 47.41,
+        "lineTotalDiscount": 47.41,
+        "lineSellerDiscount": 47.41,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7194900046",
+            "lineItemPrice": 454.59,
+            "lineItemDiscount": 47.41,
+            "lineItemSellerDiscount": 47.41,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6300147821,
+        "lineId": 6300147821,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "2901613165361",
+        "orderLineItemStatusName": "Picking",
+        "price": 454.59,
+        "lineUnitPrice": 454.59,
+        "fastDeliveryOptions": [
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 2504,
+        "commission": 16.5,
+        "businessUnit": "Bathroom Construction & Home Improvement",
+        "defectiveClaimListingInsight": ""
+      },
+      {
+        "quantity": 2,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEACDMMR",
+        "sku": "5002300696356",
+        "stockCode": "AEACDMMR",
+        "productName": "Dimmer Rezistans Fan Motor Devir Hız Kontrol Devresi 2000 W 2000WDR, one size",
+        "productCode": 164782524,
+        "contentId": 164782524,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 189.0,
+        "lineGrossAmount": 189.0,
+        "discount": 8.84,
+        "lineTotalDiscount": 8.84,
+        "lineSellerDiscount": 8.84,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7194900049",
+            "lineItemPrice": 180.16,
+            "lineItemDiscount": 8.84,
+            "lineItemSellerDiscount": 8.84,
+            "lineItemTyDiscount": 0.0
+          },
+          {
+            "lineItemId": "7194900048",
+            "lineItemPrice": 180.15,
+            "lineItemDiscount": 8.85,
+            "lineItemSellerDiscount": 8.85,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6300147823,
+        "lineId": 6300147823,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "5002300696356",
+        "orderLineItemStatusName": "Picking",
+        "price": 180.16,
+        "lineUnitPrice": 180.16,
+        "fastDeliveryOptions": [
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 3094,
+        "commission": 12,
+        "businessUnit": "Electronic Accessories",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1796050879234,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1796040108626,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1796040112592,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1796040280087,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796158740000,
+    "estimatedDeliveryEndDate": 1796417940000,
+    "totalPrice": 814.9,
+    "packageTotalPrice": 814.9,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796158740000,
+    "fastDelivery": true,
+    "originShipmentDate": 1796040108618,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1796040290636,
+    "commercial": false,
+    "fastDeliveryType": "FastDelivery",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11137687174,
+    "is4P": false
+  },
+  {
+    "shipmentAddress": {
+      "id": 10173190177,
+      "firstName": "Zeynep",
+      "lastName": "pehlivan",
+      "company": "",
+      "address1": "Hurriyet mahallesi 306.sokak no11 daire.5",
+      "address2": "",
+      "city": "İstanbul",
+      "cityCode": 34,
+      "district": "Gaziosmanpaşa",
+      "districtId": 64,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "34000",
+      "countryCode": "TR",
+      "neighborhoodId": 28034,
+      "neighborhood": "Hürriyet Mah",
+      "phone": null,
+      "fullAddress": "Hurriyet mahallesi 306.sokak no11 daire.5     Gaziosmanpaşa İstanbul",
+      "fullName": "Zeynep pehlivan"
+    },
+    "orderNumber": "11890561587",
+    "paymentMethod": "Banka Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 1349.0,
+    "packageGrossAmount": 1349.0,
+    "totalDiscount": 42.0,
+    "packageSellerDiscount": 42.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 42.0,
+    "discountDisplays": [
+      {
+        "displayName": "Atölye Elektronik - Ürüne Özel Kupon 🏷️",
+        "discountAmount": 42
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10173190176,
+      "firstName": "Zeynep",
+      "lastName": "pehlivan",
+      "company": "",
+      "address1": "Hurriyet mahallesi 306.sokak no11 daire.5",
+      "address2": "",
+      "city": "İstanbul",
+      "cityCode": 34,
+      "district": "Gaziosmanpaşa",
+      "districtId": 64,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "34000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 28034,
+      "neighborhood": "Hürriyet Mah",
+      "phone": null,
+      "fullAddress": "Hurriyet mahallesi 306.sokak no11 daire.5     Gaziosmanpaşa İstanbul",
+      "fullName": "Zeynep pehlivan"
+    },
+    "customerFirstName": "Zeynep",
+    "customerEmail": "pf+zj9a6n42@trendyolmail.com",
+    "customerId": 211373489,
+    "supplierId": 0,
+    "customerLastName": "pehlivan",
+    "id": 4402510394,
+    "channelId": 1,
+    "shipmentPackageId": 4402510394,
+    "cargoTrackingNumber": 7330039652426019,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEHC06RAK",
+        "sku": "ATELHC06RAK01",
+        "stockCode": "AEHC06RAK",
+        "productName": "Bluetooth Kontrollü Robot Kiti - Tam Set (Arduino + Motor Sürücü Dahil) - Jumper Kablo Hediyeli AEHC06RAK, one size",
+        "productCode": 1650000012,
+        "contentId": 1650000012,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 1349.0,
+        "lineGrossAmount": 1349.0,
+        "discount": 42.0,
+        "lineTotalDiscount": 42.0,
+        "lineSellerDiscount": 42.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7194532868",
+            "lineItemPrice": 1307.0,
+            "lineItemDiscount": 42.0,
+            "lineItemSellerDiscount": 42.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6299833622,
+        "lineId": 6299833622,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELHC06RAK01",
+        "orderLineItemStatusName": "Picking",
+        "price": 1307.0,
+        "lineUnitPrice": 1307.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 4391,
+        "commission": 20,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1796046460208,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1796035687995,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1796035692013,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1796035740441,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796072340000,
+    "estimatedDeliveryEndDate": 1796245140000,
+    "totalPrice": 1307.0,
+    "packageTotalPrice": 1307.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796072340000,
+    "fastDelivery": true,
+    "originShipmentDate": 1796035687990,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1796035740441,
+    "commercial": false,
+    "fastDeliveryType": "SameDayShipping",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11137435760,
+    "is4P": false
+  },
+  {
+    "shipmentAddress": {
       "id": 10171999690,
       "firstName": "Azra",
       "lastName": "Doğan",
