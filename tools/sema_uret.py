@@ -506,6 +506,67 @@ def sema_cizgi():
     return s
 
 
+LED_AD = {"KIRMIZI": "Kırmızı", "YEŞİL": "Yeşil", "MAVİ": "Mavi", "SARI": "Sarı"}
+LED_RENK = {"KIRMIZI": "#e53935", "YEŞİL": "#2eaa4a", "MAVİ": "#3b6fc4", "SARI": "#f2c200"}
+BANT = {"330": ("#f39c35", "#f39c35", "#8d5524"), "10k": ("#8d5524", "#1a1a1a", "#f39c35")}
+
+
+def _direnc_yatay(s, x, y, deger="330"):
+    s.parts.append(f'<rect x="{x}" y="{y - 9}" width="50" height="18" rx="6" fill="#ead7ae" stroke="{RENK["koyu"]}" stroke-width="2"/>')
+    for dx, c in zip((9, 18, 27), BANT[deger]):
+        s.parts.append(f'<rect x="{x + dx}" y="{y - 9}" width="5" height="18" fill="{c}"/>')
+    s.parts.append(f'<rect x="{x + 39}" y="{y - 9}" width="5" height="18" fill="#c9a227"/>')
+
+
+def _led_sembol(s, x, y, renk):
+    """Anot solda, katot (çizgi) sağda; ışık okları yukarı."""
+    s.parts.append(f'<polygon points="{x},{y - 11} {x},{y + 11} {x + 20},{y}" fill="{renk}" stroke="{RENK["koyu"]}" stroke-width="2"/>'
+                   f'<line x1="{x + 21}" y1="{y - 12}" x2="{x + 21}" y2="{y + 12}" stroke="{RENK["koyu"]}" stroke-width="3"/>')
+    for dx in (8, 16):
+        s.parts.append(f'<line x1="{x + dx}" y1="{y - 13}" x2="{x + dx + 8}" y2="{y - 22}" stroke="{renk}" stroke-width="2.5"/>')
+
+
+def devre_blogu(s, ad, x, y, w, h, baslik, pins, tip):
+    """Setin içinde modül olarak gelmeyen gevşek parçalar (LED+direnç, LDR+direnç): kutu yerine
+    breadboard'daki gerçek bağlantıyı çizer (29.11.2026 kullanıcı: "4x LDR" gibi hayali modül olmasın)."""
+    s.parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#ffffff" stroke="#9aa7b8" stroke-width="2.5" stroke-dasharray="9 5"/>')
+    s.yazi(x + w - 12, y + h - 9, baslik, RENK["gri"], 13, True, "end")
+    n = len(pins)
+    ys = [y + h * (i + 1) / (n + 1) for i in range(n)]
+    for p, py in zip(pins, ys):
+        s.pins[(ad, p)] = (x, py, "l")
+    bus = x + w - 26
+    if tip == "led":
+        g = [i for i, p in enumerate(pins) if p in ("GND", "−")][0]
+        for p, py in zip(pins, ys):
+            if p in ("GND", "−"):
+                continue
+            s.tel(RENK["koyu"], [(x, py), (bus, py)], w=3)
+            _direnc_yatay(s, x + 92, py); _led_sembol(s, x + 182, py, LED_RENK.get(p, "#e53935"))
+            s.dugum(bus, py, "blk")
+            s.yazi(x + 12, py - 7, LED_AD.get(p, p), RENK["baslik"], 14, True)
+        s.tel("blk", [(x, ys[g]), (bus, ys[g]), (bus, min(ys))], w=3)
+        s.yazi(x + 12, ys[g] - 7, "GND", RENK["baslik"], 14, True)
+    elif tip == "ldr":                     # pins: [VCC, ORTA, GND]
+        y0, y1, y2 = ys; xc = x + 205
+        for p, py in zip(pins, ys):
+            s.tel(RENK["koyu"] if p != "GND" else "blk", [(x, py), (xc, py)], w=3)
+            s.yazi(x + 12, py - 7, p, RENK["baslik"], 14, True)
+        r = max(9, min(14, (y1 - y0) / 2 - 3)); m = (y0 + y1) / 2
+        s.tel(RENK["koyu"], [(xc, y0), (xc, y2)], w=3)
+        s.parts.append(f'<circle cx="{xc}" cy="{m}" r="{r}" fill="#fff" stroke="{RENK["koyu"]}" stroke-width="2.5"/>'
+                       f'<path d="M {xc} {m - r + 3} l 5 3 l -10 4 l 10 4 l -10 4 l 5 3" fill="none" stroke="{RENK["koyu"]}" stroke-width="2"/>')
+        _ok(s, xc - r - 22, m - r - 10, xc - r - 3, m - 4)
+        m2 = (y1 + y2) / 2; hh = min(30, y2 - y1 - 8)
+        s.parts.append(f'<rect x="{xc - 8}" y="{m2 - hh / 2}" width="16" height="{hh}" rx="5" fill="#ead7ae" stroke="{RENK["koyu"]}" stroke-width="2"/>')
+        for k, c in enumerate(BANT["10k"]):
+            s.parts.append(f'<rect x="{xc - 8}" y="{m2 - hh / 2 + 4 + k * 5}" width="16" height="3" fill="{c}"/>')
+        s.dugum(xc, y1, "cyan")
+        s.yazi(xc + r + 8, m + 5, "LDR", RENK["baslik"], 14, True); s.yazi(xc + 14, m2 + 5, "10 kΩ", RENK["baslik"], 14, True)
+    for py in ys:
+        s.parts.append(f'<circle cx="{x}" cy="{py}" r="5" fill="#fff" stroke="{RENK["baslik"]}" stroke-width="2"/>')
+
+
 def proje_kiti_oto(baslik, alt, model, notlar, moduller, teller, kart="UNO R3", y0=150, y1=905, ust=(("5V", 0.3), ("3.3V", 0.52))):
     """proje_kiti gibi; modüller otomatik dikey dizilir, pin aralığı sığacak kadar daralır.
     moduller: [(ad, baslik, alt, pins[...])]; teller: [(renk, ard_pin, (mod, pin))]."""
@@ -517,9 +578,13 @@ def proje_kiti_oto(baslik, alt, model, notlar, moduller, teller, kart="UNO R3", 
     bosluk = 18
     adim = min(36, (y1 - y0 - bosluk * (len(moduller) - 1) - 40 * len(moduller)) / toplam_pin)
     y = y0
-    for ad, bas, altm, pins in moduller:
+    for mod in moduller:
+        ad, bas, altm, pins = mod[:4]
         h = 40 + adim * len(pins)
-        s.kutu(ad, 780, y, 300, h, RENK["lacivert"], bas, altm, pins=tuple((p, "l", (i + 1) / (len(pins) + 1)) for i, p in enumerate(pins)), font=24 if adim < 32 else 26, hiza="sag")
+        if len(mod) > 4:      # gevşek parça (LED+direnç / LDR+direnç): gerçek devre çizilir
+            devre_blogu(s, ad, 780, y, 300, h, bas, pins, mod[4])
+        else:
+            s.kutu(ad, 780, y, 300, h, RENK["lacivert"], bas, altm, pins=tuple((p, "l", (i + 1) / (len(pins) + 1)) for i, p in enumerate(pins)), font=24 if adim < 32 else 26, hiza="sag")
         y += h + bosluk
     serit = min(24, 215 / max(1, n))
     for i, (renk, ap, (m, mp)) in enumerate(teller):
@@ -532,7 +597,7 @@ def sema_park():
                        ["HC-SR04: TRIG→D9, ECHO→D10. Buzzer (+)→D8.", "LED'ler 330 Ω dirençle seri: yeşil→D5, mavi→D6, kırmızı→D7.",
                         "LED'in uzun bacağı (+) dirence/pine, kısa bacağı GND'ye.", "Mesafe azaldıkça buzzer sıklaşır; 10 cm altında sürekli öter.", "Tüm GND'ler ortak hatta."],
                        [("hc", "HC-SR04", "Mesafe Sensörü", ["VCC", "TRIG", "ECHO", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"]),
-                        ("led", "LED'ler", "330 Ω ile seri", ["YEŞİL", "MAVİ", "KIRMIZI", "GND"])],
+                        ("led", "3 LED · her LED'e seri 330 Ω", "", ["YEŞİL", "MAVİ", "KIRMIZI", "GND"], "led")],
                        [("org", "D9", ("hc", "TRIG")), ("cyan", "D10", ("hc", "ECHO")), ("pnk", "D8", ("buz", "+")),
                         ("grn", "D5", ("led", "YEŞİL")), ("blu", "D6", ("led", "MAVİ")), ("red", "D7", ("led", "KIRMIZI"))])
     guc_hatti(s, [("hc", "VCC")], [("hc", "GND"), ("buz", "−"), ("led", "GND")])
@@ -647,7 +712,7 @@ def sema_btev():
                        ["HC-06 TXD→D2, RXD→D3 (SoftwareSerial; kod yüklerken modülü sökmeye gerek yok).", "Röle 1 IN→D7, Röle 2 IN→D8. LED'ler 330 Ω ile: D4, D5, D6.",
                         "Telefonda Bluetooth terminal uygulamasıyla eşleşin (şifre 1234 / 0000).", "Komutlar kodda: 1/0 röle 1, 2/3 röle 2, K/Y/M LED'ler.", "Röle çıkışına 220 V bağlantı yalnız eğitmen gözetiminde."],
                        [("bt", "HC-06", "Bluetooth Modülü", ["VCC", "GND", "TXD", "RXD"]), ("r1", "Röle 1", "Lamba / cihaz", ["VCC", "IN", "GND"]),
-                        ("r2", "Röle 2", "Lamba / cihaz", ["VCC", "IN", "GND"]), ("led", "LED'ler", "330 Ω ile seri", ["KIRMIZI", "YEŞİL", "MAVİ", "GND"])],
+                        ("r2", "Röle 2", "Lamba / cihaz", ["VCC", "IN", "GND"]), ("led", "3 LED · her LED'e seri 330 Ω", "", ["KIRMIZI", "YEŞİL", "MAVİ", "GND"], "led")],
                        [("org", "D2", ("bt", "TXD")), ("cyan", "D3", ("bt", "RXD")), ("pnk", "D7", ("r1", "IN")), ("pur", "D8", ("r2", "IN")),
                         ("red", "D4", ("led", "KIRMIZI")), ("grn", "D5", ("led", "YEŞİL")), ("blu", "D6", ("led", "MAVİ"))])
     guc_hatti(s, [("bt", "VCC"), ("r1", "VCC"), ("r2", "VCC")], [("bt", "GND"), ("r1", "GND"), ("r2", "GND"), ("led", "GND")])
@@ -659,11 +724,11 @@ def sema_rfidlcd():
                        ["RC522: SDA→D10, SCK→D13, MOSI→D11, MISO→D12, RST→D9; 3.3V ile beslenir!", "LCD SDA→A4, SCL→A5. Servo→D6.",
                         "Buzzer (+)→D5; yeşil LED→D3, kırmızı LED→D4 (330 Ω ile).", "Kart UID'lerini Seri Monitör'den okuyup koddaki listeye isimle yazın.", "Kütüphaneler: MFRC522, LiquidCrystal I2C, Servo."],
                        [("rc", "RC522", "RFID Okuyucu", ["3.3V", "RST", "GND", "MISO", "MOSI", "SCK", "SDA"]), ("lcd", "16x2 LCD", "I2C Modüllü", ["GND", "VCC", "SDA", "SCL"]),
-                        ("sv", "SG90 Servo", "Kapı kilidi", ["SIG", "5V", "GND"]), ("uy", "Uyarı", "Buzzer + LED", ["BUZ +", "YEŞİL", "KIRMIZI", "GND"])],
+                        ("sv", "SG90 Servo", "Kapı kilidi", ["SIG", "5V", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"]), ("led", "2 LED · her LED'e seri 330 Ω", "", ["YEŞİL", "KIRMIZI", "GND"], "led")],
                        [("pur", "D9", ("rc", "RST")), ("grn", "D12", ("rc", "MISO")), ("pnk", "D11", ("rc", "MOSI")), ("blu", "D13", ("rc", "SCK")), ("org", "D10", ("rc", "SDA")),
                         ("cyan", "A4", ("lcd", "SDA")), ("brn", "A5", ("lcd", "SCL")), ("ylw", "D6", ("sv", "SIG")),
-                        ("pnk", "D5", ("uy", "BUZ +")), ("grn", "D3", ("uy", "YEŞİL")), ("red", "D4", ("uy", "KIRMIZI"))])
-    guc_hatti(s, [("lcd", "VCC"), ("sv", "5V")], [("rc", "GND"), ("lcd", "GND"), ("sv", "GND"), ("uy", "GND")], v33=[("rc", "3.3V")])
+                        ("pnk", "D5", ("buz", "+")), ("grn", "D3", ("led", "YEŞİL")), ("red", "D4", ("led", "KIRMIZI"))])
+    guc_hatti(s, [("lcd", "VCC"), ("sv", "5V")], [("rc", "GND"), ("lcd", "GND"), ("sv", "GND"), ("buz", "−"), ("led", "GND")], v33=[("rc", "3.3V")])
     return s
 
 
@@ -671,7 +736,7 @@ def sema_trafik():
     s = proje_kiti_oto("Trafik Lambası ve Yaya Butonu Kiti", "Arduino Nano + 5 LED + Buton + Buzzer — blogdaki kodla birebir uyumludur", "AETRAFIKPS",
                        ["Araç: kırmızı→D2, sarı→D3, yeşil→D4. Yaya: kırmızı→D5, yeşil→D6.", "Her LED 330 Ω dirençle seri; LED'in kısa bacağı GND'ye.",
                         "Buton D7 ile GND arasında: INPUT_PULLUP kullanıldığı için 10 kΩ direnç GEREKMEZ.", "Buzzer (+)→D8: yaya geçişinde sesli uyarı.", "Nano breadboard'un ortasına, iki yarıya basacak şekilde takılır."],
-                       [("arac", "Araç Lambası", "Kırmızı · Sarı · Yeşil", ["KIRMIZI", "SARI", "YEŞİL", "GND"]), ("yaya", "Yaya Lambası", "Kırmızı · Yeşil", ["KIRMIZI", "YEŞİL", "GND"]),
+                       [("arac", "Araç lambası · 3 LED + 3×330 Ω", "", ["KIRMIZI", "SARI", "YEŞİL", "GND"], "led"), ("yaya", "Yaya lambası · 2 LED + 2×330 Ω", "", ["KIRMIZI", "YEŞİL", "GND"], "led"),
                         ("btn", "Buton", "Yaya isteği", ["SİNYAL", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"])],
                        [("red", "D2", ("arac", "KIRMIZI")), ("ylw", "D3", ("arac", "SARI")), ("grn", "D4", ("arac", "YEŞİL")),
                         ("pnk", "D5", ("yaya", "KIRMIZI")), ("cyan", "D6", ("yaya", "YEŞİL")), ("blu", "D7", ("btn", "SİNYAL")), ("pur", "D8", ("buz", "+"))], kart="NANO")
@@ -690,7 +755,7 @@ def sema_esp_ev():
                         "Röle çıkışına 220 V bağlantı yalnız eğitmen gözetiminde."],
                        [("r1", "Röle 1", "Lamba", ["VCC", "IN", "GND"]), ("r2", "Röle 2", "Fan", ["VCC", "IN", "GND"]),
                         ("dht", "DHT11", "Sıcaklık-Nem", ["VCC", "DATA", "GND"]), ("pir", "HC-SR501", "Hareket (PIR)", ["VCC", "OUT", "GND"]),
-                        ("buz", "Buzzer", "Aktif", ["+", "−"]), ("led", "LED'ler", "330 Ω ile seri", ["KIRMIZI", "YEŞİL", "MAVİ", "GND"])],
+                        ("buz", "Buzzer", "Aktif", ["+", "−"]), ("led", "3 LED · her LED'e seri 330 Ω", "", ["KIRMIZI", "YEŞİL", "MAVİ", "GND"], "led")],
                        [("pnk", "G26", ("r1", "IN")), ("pur", "G27", ("r2", "IN")), ("org", "G4", ("dht", "DATA")), ("cyan", "G34", ("pir", "OUT")),
                         ("brn", "G25", ("buz", "+")), ("red", "G18", ("led", "KIRMIZI")), ("grn", "G19", ("led", "YEŞİL")), ("blu", "G21", ("led", "MAVİ"))],
                        kart="ESP32 DevKit · 30 pin", ust=ESP_UST)
@@ -705,7 +770,7 @@ def sema_esp_hava():
                         "LCD VIN'den (5V), DHT11 ve LDR 3V3'ten beslenir.", "LCD adresi 0x27 değilse 0x3F deneyin; yazı soluksa arkadaki mavi trimpotu çevirin.",
                         "Telefon: 'AtolyeHava' ağına bağlan (şifre 12345678), tarayıcıda 192.168.4.1."],
                        [("dht", "DHT11", "Sıcaklık-Nem", ["VCC", "DATA", "GND"]), ("lcd", "16x2 LCD", "I2C Modüllü", ["GND", "VCC", "SDA", "SCL"]),
-                        ("ldr", "LDR + 10 kΩ", "Işık (gerilim bölücü)", ["3V3", "ORTA", "GND"]), ("buz", "Buzzer", "Sıcaklık alarmı", ["+", "−"])],
+                        ("ldr", "LDR + 10 kΩ gerilim bölücü", "", ["3V3", "ORTA", "GND"], "ldr"), ("buz", "Buzzer", "Sıcaklık alarmı", ["+", "−"])],
                        [("org", "G4", ("dht", "DATA")), ("blu", "G21", ("lcd", "SDA")), ("grn", "G22", ("lcd", "SCL")), ("cyan", "G34", ("ldr", "ORTA")), ("pnk", "G25", ("buz", "+"))],
                        kart="ESP32 DevKit · 30 pin", ust=ESP_UST)
     guc_hatti(s, [("lcd", "VCC")], [("dht", "GND"), ("lcd", "GND"), ("ldr", "GND"), ("buz", "−")], v33=[("dht", "VCC"), ("ldr", "3V3")], v5ad="VIN", v33ad="3V3")
