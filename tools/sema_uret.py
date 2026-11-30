@@ -899,6 +899,17 @@ def sema_genel(ad):
     return s
 
 
+def py_temizle(svg: str) -> str:
+    """Pazaryeri sürümü: site adresi, IP/şifre, 'blogdaki kod', yasaklı 'bölücü', başka marka adı çıkar."""
+    import re as _re
+    for a, b in [(" · atolyeelektronik.com", ""), (" — blogdaki kodla birebir uyumludur", ""), (", blogdaki kodla birebir uyumludur", ""), (" — blogdaki kodla uyumlu", ""),
+                 ("gerilim bölücü", "bağlantısı"), ("bölücüyle", "direnç devresiyle"), ("bölücü", "direnç devresi"),
+                 ("Arduino UNO", "UNO R3"), ("Arduino Uno", "UNO R3"), ("Arduino Nano", "Nano"), ("Arduino'yu", "kartı"),
+                 (">Arduino<", ">Kontrol Kartı<"), ("Arduino ", "kart "), ("(şifre 1234 / 0000)", "(eşleşme kodu 1234 / 0000)")]:
+        svg = svg.replace(a, b)
+    return svg
+
+
 async def render(adlar):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
@@ -906,6 +917,16 @@ async def render(adlar):
         pg = await b.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
         global AA
         for ad in adlar:
+            PY = ad.endswith("-py")
+            if PY:
+                s = SEMALAR[ad[:-3]]()
+                s.notlar = [n for n in s.notlar if "192.168" not in n and "Telefon:" not in n]
+                svg = py_temizle(s.svg())
+                (OUT / f"{ad}.svg").write_text(svg, encoding="utf-8")
+                await pg.set_content(f'<html><body style="margin:0">{svg}</body></html>')
+                await pg.screenshot(path=str(OUT / f"{ad}.jpg"), type="jpeg", quality=92, clip={"x": 0, "y": 0, "width": W, "height": H})
+                print("OK", ad)
+                continue
             AA = ad.endswith("-aa")
             if ad.endswith("-4wd"):
                 svg = sema_4wd(ad[:-4]).svg()
