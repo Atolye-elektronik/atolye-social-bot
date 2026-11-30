@@ -650,6 +650,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b0d32a4-9a1b-9770-c6fa-9e9706060606",
+      "status": "Open",
+      "customerId": "5219d10b-a695-4af4-a950-7fefed1e893e",
+      "orderDate": "2026-11-30T11:24:02",
+      "dueDate": "2026-11-30T18:30:00",
+      "barcode": "62955515607740",
+      "packageNumber": "5551560774",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Özerli mahallesi özdal sokak no 12/2 ÖZERLİ DÖRTYOL Hatay",
+      "recipientName": "Sercan Yalçınkaya",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ÖZERLİ",
+      "shippingTown": "DÖRTYOL",
+      "shippingCity": "Hatay",
+      "email": "4631982608_5551560774@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "seralp yatırım inşaat danışmanlık sanayi ticaret limited şirketi ",
+      "billingAddress": "Bölükbaşı Sk. No:16/B SANAYİ DÖRTYOL Hatay",
+      "billingCity": "Hatay",
+      "billingTown": "DÖRTYOL",
+      "billingDistrict": "SANAYİ",
+      "billingPostalCode": "31600",
+      "billingCountryCode": "TR",
+      "taxOffice": "Dörtyol",
+      "taxNumber": "6091335947",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 149.8
+      },
+      "items": [
+        {
+          "lineItemId": "6b0d32a3-3635-3b04-4e6c-5a1106060606",
+          "listingId": "664c0e9a-ba3b-4214-b2f6-ddd55b88d577",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000IDZJXA",
+          "merchantSku": "AE9VPILSKT1",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 74.9
+          },
+          "vat": 24.97,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 149.8
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 13.48
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 74.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 149.8
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Dc Jack Çıkışlı 9V Pil Soketi - Arduino Uyumlu (1 Adet)",
+          "orderNumber": "4631982608",
+          "orderDate": "2026-11-30T11:24:02",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600094",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002112599314.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Sercan Yalçınkaya",
+      "estimatedArrivalDate": "2026-12-03T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
