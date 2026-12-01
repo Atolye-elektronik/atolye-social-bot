@@ -1,6 +1,372 @@
 [
   {
     "shipmentAddress": {
+      "id": 10178891870,
+      "firstName": "Hatice",
+      "lastName": "Avci",
+      "company": "",
+      "address1": "8. sokak No:16 Azizoğulları inşaat A Blok Daire 4",
+      "address2": "",
+      "city": "Sivas",
+      "cityCode": 58,
+      "district": "Merkez",
+      "districtId": 908,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "58000",
+      "countryCode": "TR",
+      "neighborhoodId": 66854,
+      "neighborhood": "Şeyh Şamil Mah",
+      "phone": null,
+      "fullAddress": "8. sokak No:16 Azizoğulları inşaat A Blok Daire 4     Merkez Sivas",
+      "fullName": "Hatice Avci"
+    },
+    "orderNumber": "11893501912",
+    "paymentMethod": "Kredi Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 878.5,
+    "packageGrossAmount": 878.5,
+    "totalDiscount": 59.57,
+    "packageSellerDiscount": 59.57,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 59.57,
+    "discountDisplays": [
+      {
+        "displayName": "5 Adet ve Üzeri %2 İndirim",
+        "discountAmount": 17.58
+      },
+      {
+        "displayName": "Atölye Elektronik - Ürüne Özel Kupon 🏷️",
+        "discountAmount": 41.989999999999995
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10178891862,
+      "firstName": "Hatice",
+      "lastName": "Avci",
+      "company": "",
+      "address1": "8. sokak No:16 Azizoğulları inşaat A Blok Daire 4",
+      "address2": "",
+      "city": "Sivas",
+      "cityCode": 58,
+      "district": "Merkez",
+      "districtId": 908,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "58000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 66854,
+      "neighborhood": "Şeyh Şamil Mah",
+      "phone": null,
+      "fullAddress": "8. sokak No:16 Azizoğulları inşaat A Blok Daire 4     Merkez Sivas",
+      "fullName": "Hatice Avci"
+    },
+    "customerFirstName": "Hatice",
+    "customerEmail": "pf+pkxyr5av@trendyolmail.com",
+    "customerId": 14554650,
+    "supplierId": 0,
+    "customerLastName": "Avci",
+    "id": 4405165808,
+    "channelId": 1,
+    "shipmentPackageId": 4405165808,
+    "cargoTrackingNumber": 7330039679908550,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 2,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEBB170P",
+        "sku": "ATELBB170P001",
+        "stockCode": "AEBB170P",
+        "productName": "Miniboy Breadboard - 170 pin AEBB170P, one size",
+        "productCode": 1595525763,
+        "contentId": 1595525763,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 74.9,
+        "lineGrossAmount": 74.9,
+        "discount": 5.08,
+        "lineTotalDiscount": 5.08,
+        "lineSellerDiscount": 5.08,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7198914913",
+            "lineItemPrice": 69.83,
+            "lineItemDiscount": 5.07,
+            "lineItemSellerDiscount": 5.07,
+            "lineItemTyDiscount": 0.0
+          },
+          {
+            "lineItemId": "7198914912",
+            "lineItemPrice": 69.82,
+            "lineItemDiscount": 5.08,
+            "lineItemSellerDiscount": 5.08,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6303622271,
+        "lineId": 6303622271,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELBB170P001",
+        "orderLineItemStatusName": "Picking",
+        "price": 69.83,
+        "lineUnitPrice": 69.83,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 3094,
+        "commission": 12,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      },
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEIRKMND",
+        "sku": "ATELIRKMND001",
+        "stockCode": "AEIRKMND",
+        "productName": "IR Alıcı Verici Kumanda Seti - Arduino Uyumlu AEIRKMND, one size",
+        "productCode": 1591372283,
+        "contentId": 1591372283,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 162.0,
+        "lineGrossAmount": 162.0,
+        "discount": 10.98,
+        "lineTotalDiscount": 10.98,
+        "lineSellerDiscount": 10.98,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7198914902",
+            "lineItemPrice": 151.02,
+            "lineItemDiscount": 10.98,
+            "lineItemSellerDiscount": 10.98,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6303622263,
+        "lineId": 6303622263,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELIRKMND001",
+        "orderLineItemStatusName": "Picking",
+        "price": 151.02,
+        "lineUnitPrice": 151.02,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 3094,
+        "commission": 12,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      },
+      {
+        "quantity": 3,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AE9VPILSKT1",
+        "sku": "2920000600094",
+        "stockCode": "AE9VPILSKT1",
+        "productName": "DC Jack Çıkışlı 9V Pil Soketi - Arduino Uyumlu (1 Adet) AE9VPILSKT1, one size",
+        "productCode": 1681158662,
+        "contentId": 1681158662,
+        "productOrigin": "CN",
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 39.9,
+        "lineGrossAmount": 39.9,
+        "discount": 2.71,
+        "lineTotalDiscount": 2.71,
+        "lineSellerDiscount": 2.71,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7198914914",
+            "lineItemPrice": 37.18,
+            "lineItemDiscount": 2.72,
+            "lineItemSellerDiscount": 2.72,
+            "lineItemTyDiscount": 0.0
+          },
+          {
+            "lineItemId": "7198914916",
+            "lineItemPrice": 37.2,
+            "lineItemDiscount": 2.7,
+            "lineItemSellerDiscount": 2.7,
+            "lineItemTyDiscount": 0.0
+          },
+          {
+            "lineItemId": "7198914915",
+            "lineItemPrice": 37.2,
+            "lineItemDiscount": 2.7,
+            "lineItemSellerDiscount": 2.7,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6303622272,
+        "lineId": 6303622272,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "2920000600094",
+        "orderLineItemStatusName": "Picking",
+        "price": 37.19,
+        "lineUnitPrice": 37.19,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 1841,
+        "commission": 15,
+        "businessUnit": "Stationery & Office",
+        "defectiveClaimListingInsight": ""
+      },
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEARNANOTC",
+        "sku": "TYBC5JZ1KPLH39GT14",
+        "stockCode": "AEARNANOTC",
+        "productName": "Arduino Nano Klon Ch340 Chipli - Type C type340, one size",
+        "productCode": 1335083443,
+        "contentId": 1335083443,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 447.0,
+        "lineGrossAmount": 447.0,
+        "discount": 30.32,
+        "lineTotalDiscount": 30.32,
+        "lineSellerDiscount": 30.32,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7198914917",
+            "lineItemPrice": 416.68,
+            "lineItemDiscount": 30.32,
+            "lineItemSellerDiscount": 30.32,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6303622273,
+        "lineId": 6303622273,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "TYBC5JZ1KPLH39GT14",
+        "orderLineItemStatusName": "Picking",
+        "price": 416.68,
+        "lineUnitPrice": 416.68,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 3094,
+        "commission": 12,
+        "businessUnit": "Electronic Accessories",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1796118200254,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1796107448329,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1796107452858,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1796107699901,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796158740000,
+    "estimatedDeliveryEndDate": 1796504340000,
+    "totalPrice": 818.93,
+    "packageTotalPrice": 818.93,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796158740000,
+    "fastDelivery": true,
+    "originShipmentDate": 1796107448324,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1796107707704,
+    "commercial": false,
+    "fastDeliveryType": "SameDayShipping",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": true,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11140438491,
+    "is4P": false
+  },
+  {
+    "shipmentAddress": {
       "id": 10177016515,
       "firstName": "YURDAGÜL",
       "lastName": "SEZGİN",
