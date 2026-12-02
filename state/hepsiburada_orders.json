@@ -390,6 +390,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b0f99c7-ef55-7200-8ff2-426b06060606",
+      "status": "Open",
+      "customerId": "52fa04de-1ef5-478c-b04c-d9a1036fd77f",
+      "orderDate": "2026-12-02T07:08:38",
+      "dueDate": "2026-12-02T18:30:00",
+      "barcode": "62955522538749",
+      "packageNumber": "5552253874",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "ALAEDDİN MAHALLESİ, KORE KAHRAMANLAR CADDESİ  NO:55 ALAEDDİN GELİBOLU Çanakkale",
+      "recipientName": "GELİBOLU BİLİM VE SANAT MERKEZİ OKUL AİLE BİRLİĞİ",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ALAEDDİN",
+      "shippingTown": "GELİBOLU",
+      "shippingCity": "Çanakkale",
+      "email": "4158419886_5552253874@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "GELİBOLU BİLİM VE SANAT MERKEZİ OKUL AİLE BİRLİĞİ ",
+      "billingAddress": "ALAEDDİN MAHALLESİ, KORE KAHRAMANLAR CADDESİ , NO:55 ALAEDDİN GELİBOLU Çanakkale",
+      "billingCity": "Çanakkale",
+      "billingTown": "GELİBOLU",
+      "billingDistrict": "ALAEDDİN",
+      "billingPostalCode": "17500",
+      "billingCountryCode": "TR",
+      "taxOffice": "GELİBOLU",
+      "taxNumber": "3901121552",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1767
+      },
+      "items": [
+        {
+          "lineItemId": "6b0f99c6-d86b-5091-5002-8bde06060606",
+          "listingId": "1bcb08cb-a9b8-4621-8733-0902592a6dec",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EUUT5T",
+          "merchantSku": "AEHCSR045",
+          "quantity": 3,
+          "price": {
+            "currency": "TRY",
+            "amount": 589
+          },
+          "vat": 294.5,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1767
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 106.02
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 589
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1767
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 5 Adet HC-SR04 Ultrasonik Mesafe Sensörü - Arduino Uyumlu Temassız Ölçüm Modülü",
+          "orderNumber": "4158419886",
+          "orderDate": "2026-12-02T07:08:38",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELHCSR04055",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001754824563.jpg",
+          "deci": 0.5
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "mehmet dağlı",
+      "estimatedArrivalDate": "2026-12-07T15:30:00Z",
+      "totalDeci": 1.5,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
