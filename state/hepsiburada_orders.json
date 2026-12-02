@@ -260,6 +260,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b10541e-dc29-1a2a-49f4-228406060606",
+      "status": "Open",
+      "customerId": "73fa2c36-7e2b-4b20-abf6-f4b4b587dc17",
+      "orderDate": "2026-12-02T20:23:41",
+      "dueDate": "2026-12-03T18:30:00",
+      "barcode": "62755524965851",
+      "packageNumber": "5552496585",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Talaytepe MH 4007. SK Sipan Zilan Sienna Sitesi D Blok no 28 Kayapınar Diyarbakır TALAYTEPE KAYAPINAR Diyarbakır",
+      "recipientName": "ismail koyuncu",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "TALAYTEPE",
+      "shippingTown": "KAYAPINAR",
+      "shippingCity": "Diyarbakır",
+      "email": "4207896060_5552496585@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "ismail koyuncu",
+      "billingAddress": "Bağcılar mh 1131. Sokak Kılıç 12 Life Sitesi E Blok no:15 Diyarbakır BAĞCILAR BAĞLAR Diyarbakır",
+      "billingCity": "Diyarbakır",
+      "billingTown": "BAĞLAR",
+      "billingDistrict": "BAĞCILAR",
+      "billingPostalCode": "21050",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1589
+      },
+      "items": [
+        {
+          "lineItemId": "6b10541e-e17b-8c64-396a-4f7606060606",
+          "listingId": "6199077c-97a2-42ee-a6f1-d4de25a86803",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RNCB8T",
+          "merchantSku": "AEESP4WD-LI",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1589
+          },
+          "vat": 264.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1589
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 286.02
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1589
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1589
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik ESP32 Wi-Fi Kontrollü 4WD Robot Araba Kiti - 18650 Pil Yuvalı (L298N + HC-SR04 + SG90) - Jumper Kablo Hediyeli",
+          "orderNumber": "4207896060",
+          "orderDate": "2026-12-02T20:23:41",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600353",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003337906011.jpg",
+          "deci": 3
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "İSMAİL KOYUNCU",
+      "estimatedArrivalDate": "2026-12-07T16:30:00Z",
+      "totalDeci": 3,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
