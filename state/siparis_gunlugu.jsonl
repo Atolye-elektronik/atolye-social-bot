@@ -1434,3 +1434,4 @@
 {"an": "2026-12-01T17:58", "kanal": "trendyol", "no": "11895949635", "kod": "AELM2596", "adet": 1, "dusum": {"AELM2596": 1}, "kuru": false}
 {"an": "2026-12-01T19:28", "kanal": "n11", "no": "212656726427", "kod": "AERADARPS", "adet": 1, "dusum": {"AEUNOR3": 1, "AEHCSR04": 1, "AESG90": 1, "AEBB170P": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
 {"an": "2026-12-01T19:33", "kanal": "hepsiburada", "no": "4149837204", "kod": "AENANOTC", "adet": 1, "dusum": {"AENANOTC": 1}, "kuru": false}
+{"an": "2026-12-02T04:13", "kanal": "hepsiburada", "no": "4158419886", "kod": "AEHCSR045", "adet": 3, "dusum": {"AEHCSR04": 15}, "kuru": false}
