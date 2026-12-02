@@ -130,6 +130,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b103b4f-7e05-98ab-8f31-45e006060606",
+      "status": "Open",
+      "customerId": "69d74cc7-703e-4852-9a97-6fa496e44c3d",
+      "orderDate": "2026-12-02T18:37:50",
+      "dueDate": "2026-12-03T18:30:00",
+      "barcode": "62755524704904",
+      "packageNumber": "5552470490",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Hava alanı kavşağı yeni zirve air sitesi 1148 sokak b blok no3 bağcılar diyarbakır BAĞCILAR BAĞLAR Diyarbakır",
+      "recipientName": "Şahin Akkaya",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "BAĞCILAR",
+      "shippingTown": "BAĞLAR",
+      "shippingCity": "Diyarbakır",
+      "email": "4127030511_5552470490@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "baver çınar Akkaya",
+      "billingAddress": "Ceylan Karavil Avm Atasun Optik Aş PEYAS KAYAPINAR Diyarbakır",
+      "billingCity": "Diyarbakır",
+      "billingTown": "KAYAPINAR",
+      "billingDistrict": "PEYAS",
+      "billingPostalCode": "21070",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1594
+      },
+      "items": [
+        {
+          "lineItemId": "6b103b4e-8350-d9b1-9304-81bc06060606",
+          "listingId": "56d6e81c-0f1b-4cb9-af58-089c21d3a5a3",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000P9AXW6",
+          "merchantSku": "AE4IN1ROBOT",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1594
+          },
+          "vat": 265.67,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1594
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 286.92
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1594
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1594
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 4'ü 1 Arada Robot Araba Kiti (Bluetooth + Ir Kumanda + Engelden Kaçan + Çizgi Izleyen) - Arduino Uyumlu",
+          "orderNumber": "4127030511",
+          "orderDate": "2026-12-02T18:37:50",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600155",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003268698510.jpg",
+          "deci": 2
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Sahin Akkaya",
+      "estimatedArrivalDate": "2026-12-07T16:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
