@@ -520,6 +520,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b1008e7-c773-5da4-c068-2c4606060606",
+      "status": "Open",
+      "customerId": "3af43b64-f072-4b88-9c26-c98a5193a5fc",
+      "orderDate": "2026-12-02T15:02:46",
+      "dueDate": "2026-12-03T18:30:00",
+      "barcode": "62955524098333",
+      "packageNumber": "5552409833",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Ahi Evran Üniversitesi AEÜ Merkez Yerleşkesi Saliha Sultan Kız Öğrenci Yurdu A Blok  BAĞBAŞI MERKEZ Kırşehir",
+      "recipientName": "Sümeyye Öcal",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "BAĞBAŞI",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Kırşehir",
+      "email": "4039231913_5552409833@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Sümeyye Öcal",
+      "billingAddress": "Ahi Evran Üniversitesi AEÜ Merkez Yerleşkesi Saliha Sultan Kız Öğrenci Yurdu A Blok  BAĞBAŞI MERKEZ Kırşehir",
+      "billingCity": "Kırşehir",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "BAĞBAŞI",
+      "billingPostalCode": "40100",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 359
+      },
+      "items": [
+        {
+          "lineItemId": "6b1008e7-dc29-1a2a-4905-2a9806060606",
+          "listingId": "07ec0d9b-2a64-4cb0-92cb-d5c3036a1d41",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EUVVDX",
+          "merchantSku": "AETMLELKDS",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 359
+          },
+          "vat": 59.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 359
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 64.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 359
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 359
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Temel Elektronik Deney Seti",
+          "orderNumber": "4039231913",
+          "orderDate": "2026-12-02T15:02:46",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELTMLELKDS1",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001754943110.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Sümeyye Öcal",
+      "estimatedArrivalDate": "2026-12-07T15:30:00Z",
+      "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
