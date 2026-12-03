@@ -1447,3 +1447,7 @@
 {"an": "2026-12-02T17:18", "kanal": "n11", "no": "216512526421", "kod": "AEACDMMR", "adet": 1, "dusum": {"AEACDMMR": 1}, "kuru": false}
 {"an": "2026-12-02T17:28", "kanal": "hepsiburada", "no": "4207896060", "kod": "AEESP4WD-LI", "adet": 1, "dusum": {"AET4WDRBT": 1, "AEPY18650": 1, "AEESP32-30": 1, "AEL298N": 1, "AEHCSR04": 1, "AESG90": 1, "AEDIR330": 3, "AEBB170P": 1, "AEJK2040DD": 1, "AEJK2040DE": 1}, "kuru": false}
 {"an": "2026-12-02T18:28", "kanal": "shopify", "no": "#1096", "kod": "AEDHT11PS", "adet": 1, "dusum": {"AEDHT11": 1, "AE16X2LCD": 1, "AEUNOR3": 1, "AEJK2040DE": 1}, "kuru": false}
+{"an": "2026-12-03T11:53", "kanal": "trendyol", "no": "11874820028", "iade": {"AET2WDRBT-P": 1, "AEBB170P": 1, "AEUNOR3": 1, "AEHCSR04": 1, "AESG90": 1, "AEL298N": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "durum": "iade talebi (Accepted)", "kuru": false}
+{"an": "2026-12-03T11:53", "kanal": "trendyol", "no": "11901769822", "kod": "AEPOT10K-6", "adet": 1, "dusum": {"AEPOT10K": 6}, "kuru": false}
+{"an": "2026-12-03T11:53", "kanal": "trendyol", "no": "11901275224", "kod": "AEJK2040DE", "adet": 1, "dusum": {"AEJK2040DE": 1}, "kuru": false}
+{"an": "2026-12-03T11:53", "kanal": "n11", "no": "235261526422", "kod": "AESG905", "adet": 2, "dusum": {"AESG90": 10}, "kuru": false}
