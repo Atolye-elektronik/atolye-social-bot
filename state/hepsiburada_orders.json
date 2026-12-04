@@ -130,6 +130,222 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b12e9e0-5569-6f02-0927-acf706060606",
+      "status": "Open",
+      "customerId": "76081ffa-a543-48b3-b9a2-a6592542128c",
+      "orderDate": "2026-12-04T19:27:11",
+      "dueDate": "2026-12-07T18:30:00",
+      "barcode": "62955531391335",
+      "packageNumber": "5553139133",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Kargı mah Rıhtımboyu Cad. No:8 KARGI TOSYA Kastamonu",
+      "recipientName": "MUSTAFA KÖK",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KARGI",
+      "shippingTown": "TOSYA",
+      "shippingCity": "Kastamonu",
+      "email": "4235922632_5553139133@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "MUSTAFA KÖK",
+      "billingAddress": "Kargı mah Rıhtımboyu Cad. No:8 KARGI TOSYA Kastamonu",
+      "billingCity": "Kastamonu",
+      "billingTown": "TOSYA",
+      "billingDistrict": "KARGI",
+      "billingPostalCode": "37300",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1283
+      },
+      "items": [
+        {
+          "lineItemId": "6b12e9df-9222-6d56-9f27-b48606060606",
+          "listingId": "28d4b7ea-e18d-4b82-80dc-1a959e8e9a89",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000GZW65D",
+          "merchantSku": "AEIRRAK",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1113.88
+          },
+          "vat": 185.65,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1113.88
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 200.5
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 65.12
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 65.12
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1113.88
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1113.88
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Ir Kumandalı Robot Araba Kiti (2WD + Arduino + Motor Sürücü + Kumanda) - Jumper Kablo Hediyeli",
+          "orderNumber": "4235922632",
+          "orderDate": "2026-12-04T19:27:11",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELIRRAK0001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003291811931.jpg",
+          "deci": 1.2
+        },
+        {
+          "lineItemId": "6b12e9df-9222-6d56-9f27-b48706060606",
+          "listingId": "5eb66012-85dd-4a5f-956a-7a49ab44c25f",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EBB0GS",
+          "merchantSku": "AESG90",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 169.12
+          },
+          "vat": 28.19,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 169.12
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 30.44
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 9.87999
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 9.87999
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 169.12
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 169.12
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik SG90 9gr Servo Motor 180 Derece Yüksek Performans ve Uzun Ömürlü Elektronik Proje Uyumlu",
+          "orderNumber": "4235922632",
+          "orderDate": "2026-12-04T19:27:11",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELSG9000001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001690458968.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "MUSTAFA KÖK",
+      "estimatedArrivalDate": "2026-12-09T15:30:00Z",
+      "totalDeci": 2.2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
