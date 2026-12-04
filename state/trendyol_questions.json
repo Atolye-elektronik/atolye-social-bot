@@ -1,22 +1,7 @@
 {
-  "content": [
-    {
-      "creationDate": 1796379869931,
-      "customerId": 249682018,
-      "id": 472204293,
-      "imageUrl": "https://cdn.dsmcdn.com//ty2034/prod/QC_ENRICHMENT/20261125/22/a38af232-afb6-3500-a7ba-f8b80c390a3b/1_org_zoom.jpg",
-      "productName": "Arduino 2WD Servolu Engelden Kaçan Robot Araba Kiti - Li-on 18650 Pil Yuvalı Set",
-      "public": true,
-      "showUserName": false,
-      "status": "WAITING_FOR_ANSWER",
-      "text": "Merhaba, bu robot araba kitinin içinde tornavida ve lehim malzemesi bulunuyor mu? Robotu kurmak için lehimleme yapmamız gerekiyor mu? Teşekkürler.",
-      "userName": "",
-      "webUrl": "https://www.trendyol.com/ty/ty-p-1186879717?merchantId=1258869",
-      "productMainId": "AE2WDEKRBT-LI"
-    }
-  ],
+  "content": [],
   "page": 0,
   "size": 50,
-  "totalElements": 1,
-  "totalPages": 1
+  "totalElements": 0,
+  "totalPages": 0
 }
