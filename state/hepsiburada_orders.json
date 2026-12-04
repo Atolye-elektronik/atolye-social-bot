@@ -346,6 +346,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b13112d-3a6f-a8f5-7631-6e9606060606",
+      "status": "Open",
+      "customerId": "967b4168-9500-4cd7-bfd6-45015a24283f",
+      "orderDate": "2026-12-04T22:14:53",
+      "dueDate": "2026-12-07T18:30:00",
+      "barcode": "62755531947224",
+      "packageNumber": "5553194722",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "131 sok. no:6/1 3.piyade tümen komutanlığı nizamiyesinden alınacaktır. İPEK YÜKSEKOVA Hakkari",
+      "recipientName": "mesut şahin",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "İPEK",
+      "shippingTown": "YÜKSEKOVA",
+      "shippingCity": "Hakkari",
+      "email": "4055646970_5553194722@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "mesut şahin",
+      "billingAddress": "131 sok. no:6/1 3.piyade tümen komutanlığı nizamiyesinden alınacaktır. İPEK YÜKSEKOVA Hakkari",
+      "billingCity": "Hakkari",
+      "billingTown": "YÜKSEKOVA",
+      "billingDistrict": "İPEK",
+      "billingPostalCode": "30300",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 189
+      },
+      "items": [
+        {
+          "lineItemId": "6b13112d-697f-8712-761c-7f6c06060606",
+          "listingId": "c760cc36-5d8a-4ebd-8bbd-0f76aa3159a5",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000L4O20X",
+          "merchantSku": "AEDCM3V-6",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 189
+          },
+          "vat": 31.5,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 189
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 34.02
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 189
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 189
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik DC Motor 3V Yuvarlak - Hobi ve Fen Deney Motoru - 6'lı Paket",
+          "orderNumber": "4055646970",
+          "orderDate": "2026-12-04T22:14:53",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901880000655",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003188345184.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Mesut Sahin",
+      "estimatedArrivalDate": "2026-12-11T16:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
