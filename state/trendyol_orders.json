@@ -1,1 +1,193 @@
-[]
+[
+  {
+    "shipmentAddress": {
+      "id": 10198969646,
+      "firstName": "atanur",
+      "lastName": "çelik",
+      "company": "",
+      "address1": "Yaşar Kemal CAD no15 k7 d27 lavie apt ",
+      "address2": "",
+      "city": "Bilecik",
+      "cityCode": 11,
+      "district": "Bozüyük",
+      "districtId": 256,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "11000",
+      "countryCode": "TR",
+      "neighborhoodId": 2183,
+      "neighborhood": "4 Eylül Mah",
+      "phone": null,
+      "fullAddress": "Yaşar Kemal CAD no15 k7 d27 lavie apt     Bozüyük Bilecik",
+      "fullName": "atanur çelik"
+    },
+    "orderNumber": "11904730810",
+    "paymentMethod": "Kredi Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 1188.0,
+    "packageGrossAmount": 1188.0,
+    "totalDiscount": 42.0,
+    "packageSellerDiscount": 42.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 42.0,
+    "discountDisplays": [
+      {
+        "displayName": "Atölye Elektronik - Ürüne Özel Kupon 🏷️",
+        "discountAmount": 42
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10198969645,
+      "firstName": "atanur",
+      "lastName": "çelik",
+      "company": "",
+      "address1": "Yaşar Kemal CAD no15 k7 d27 lavie apt ",
+      "address2": "",
+      "city": "Bilecik",
+      "cityCode": 11,
+      "district": "Bozüyük",
+      "districtId": 256,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "11000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 2183,
+      "neighborhood": "4 Eylül Mah",
+      "phone": null,
+      "fullAddress": "Yaşar Kemal CAD no15 k7 d27 lavie apt     Bozüyük Bilecik",
+      "fullName": "atanur çelik"
+    },
+    "customerFirstName": "atanur",
+    "customerEmail": "pf+xleax38l@trendyolmail.com",
+    "customerId": 3010848,
+    "supplierId": 0,
+    "customerLastName": "çelik",
+    "id": 4414856015,
+    "channelId": 1,
+    "shipmentPackageId": 4414856015,
+    "cargoTrackingNumber": 7330039779850933,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AE2WDEKRBT-LI",
+        "sku": "AE2WDEKRBT-LI",
+        "stockCode": "AE2WDEKRBT-LI",
+        "productName": "2WD Servolu Engelden Kaçan Robot Araba Kiti (Demonte Robot Araba Kiti) AE2WDEKRBT, one size",
+        "productCode": 1617156276,
+        "contentId": 1617156276,
+        "productOrigin": "TR",
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 1188.0,
+        "lineGrossAmount": 1188.0,
+        "discount": 42.0,
+        "lineTotalDiscount": 42.0,
+        "lineSellerDiscount": 42.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7214199481",
+            "lineItemPrice": 1146.0,
+            "lineItemDiscount": 42.0,
+            "lineItemSellerDiscount": 42.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6316685526,
+        "lineId": 6316685526,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "AE2WDEKRBT-LI",
+        "orderLineItemStatusName": "Picking",
+        "price": 1146.0,
+        "lineUnitPrice": 1146.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 3094,
+        "commission": 12,
+        "businessUnit": "Electronic Accessories",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1796387598133,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1796376799033,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1796376803331,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1796376828526,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796417940000,
+    "estimatedDeliveryEndDate": 1796677140000,
+    "totalPrice": 1146.0,
+    "packageTotalPrice": 1146.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796417940000,
+    "fastDelivery": true,
+    "originShipmentDate": 1796376799028,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1796376836540,
+    "commercial": false,
+    "fastDeliveryType": "SameDayShipping",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11151153781,
+    "is4P": false
+  }
+]
