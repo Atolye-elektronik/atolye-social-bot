@@ -1,5 +1,5 @@
 {
-  "kontrol": "2026-12-04T11:15:49.372248+00:00",
+  "kontrol": "2026-12-04T19:54:00.389338+00:00",
   "akislar": [
     {
       "dosya": "bayram.yml",
@@ -7,7 +7,7 @@
       "beklenen": "2026-12-04T05:00:00+00:00",
       "son_basarili": "2026-12-04T05:49:55+00:00",
       "son_kosu": "2026-12-04T05:49:55+00:00",
-      "gecikme_dk": 375,
+      "gecikme_dk": 894,
       "kacti": false,
       "hatali": false
     },
@@ -17,7 +17,7 @@
       "beklenen": "2026-12-04T01:00:00+00:00",
       "son_basarili": null,
       "son_kosu": "2026-12-04T01:51:22+00:00",
-      "gecikme_dk": 615,
+      "gecikme_dk": 1134,
       "kacti": false,
       "hatali": true
     },
@@ -27,18 +27,18 @@
       "beklenen": "2026-11-30T04:30:00+00:00",
       "son_basarili": "2026-11-30T15:58:53+00:00",
       "son_kosu": "2026-11-30T15:58:53+00:00",
-      "gecikme_dk": 6165,
+      "gecikme_dk": 6684,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "pazaryeri-sync.yml",
       "ad": "Pazaryeri siparis senkronu",
-      "beklenen": "2026-12-04T08:13:00+00:00",
-      "son_basarili": "2026-12-04T10:10:19+00:00",
-      "son_kosu": "2026-12-04T10:10:19+00:00",
-      "gecikme_dk": 182,
-      "kacti": false,
+      "beklenen": "2026-12-04T18:13:00+00:00",
+      "son_basarili": "2026-12-04T16:55:14+00:00",
+      "son_kosu": "2026-12-04T16:55:14+00:00",
+      "gecikme_dk": 101,
+      "kacti": true,
       "hatali": false
     },
     {
@@ -47,37 +47,37 @@
       "beklenen": "2026-12-03T18:37:00+00:00",
       "son_basarili": "2026-12-03T19:52:56+00:00",
       "son_kosu": "2026-12-03T19:52:56+00:00",
-      "gecikme_dk": 998,
+      "gecikme_dk": 1517,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "publish.yml",
       "ad": "Sosyal medya paylasimi",
-      "beklenen": "2026-12-04T09:00:00+00:00",
-      "son_basarili": "2026-12-04T09:08:33+00:00",
-      "son_kosu": "2026-12-04T09:08:33+00:00",
-      "gecikme_dk": 135,
+      "beklenen": "2026-12-04T17:30:00+00:00",
+      "son_basarili": "2026-12-04T17:45:01+00:00",
+      "son_kosu": "2026-12-04T17:45:01+00:00",
+      "gecikme_dk": 144,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "stok-siparis.yml",
       "ad": "Stok merkezi - siparis toplama",
-      "beklenen": "2026-12-04T10:50:00+00:00",
-      "son_basarili": "2026-12-04T11:12:05+00:00",
-      "son_kosu": "2026-12-04T11:12:05+00:00",
-      "gecikme_dk": 25,
+      "beklenen": "2026-12-04T19:30:00+00:00",
+      "son_basarili": "2026-12-04T19:52:06+00:00",
+      "son_kosu": "2026-12-04T19:52:06+00:00",
+      "gecikme_dk": 24,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "telegram-ozet.yml",
       "ad": "Telegram gunluk ozet",
-      "beklenen": "2026-12-03T20:55:00+00:00",
-      "son_basarili": "2026-12-04T10:26:45+00:00",
-      "son_kosu": "2026-12-04T10:26:45+00:00",
-      "gecikme_dk": 860,
+      "beklenen": "2026-12-04T11:00:00+00:00",
+      "son_basarili": "2026-12-04T19:36:53+00:00",
+      "son_kosu": "2026-12-04T19:36:53+00:00",
+      "gecikme_dk": 534,
       "kacti": false,
       "hatali": false
     },
@@ -87,17 +87,17 @@
       "beklenen": "2026-12-01T04:00:00+00:00",
       "son_basarili": "2026-11-01T10:53:15+00:00",
       "son_kosu": "2026-12-01T22:03:52+00:00",
-      "gecikme_dk": 4755,
+      "gecikme_dk": 5274,
       "kacti": false,
       "hatali": true
     },
     {
       "dosya": "tiktok-zamanla.yml",
       "ad": "TikTok kuyruk zamanlama",
-      "beklenen": "2026-12-03T17:23:00+00:00",
+      "beklenen": "2026-12-04T05:15:00+00:00",
       "son_basarili": "2026-12-04T05:58:26+00:00",
       "son_kosu": "2026-12-04T05:58:26+00:00",
-      "gecikme_dk": 1072,
+      "gecikme_dk": 879,
       "kacti": false,
       "hatali": false
     },
@@ -107,7 +107,7 @@
       "beklenen": "2026-12-04T05:30:00+00:00",
       "son_basarili": "2026-12-04T06:16:16+00:00",
       "son_kosu": "2026-12-04T06:16:16+00:00",
-      "gecikme_dk": 345,
+      "gecikme_dk": 864,
       "kacti": false,
       "hatali": false
     }
