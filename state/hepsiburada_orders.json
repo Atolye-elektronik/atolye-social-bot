@@ -130,6 +130,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b1444bb-ba25-b44b-8faf-71fa06060606",
+      "status": "Open",
+      "customerId": "b5cb1b59-44b9-4e3b-9125-7a56dedb9518",
+      "orderDate": "2026-12-05T20:07:06",
+      "dueDate": "2026-12-07T18:30:00",
+      "barcode": "62955534407035",
+      "packageNumber": "5553440703",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Yenişehir Mahallesi, Üniversite Yolu No:15 (Cumhuriyet Üniversitesi Yerleşkesi / Kayseri Caddesi No:142 civarı), Merkez  YENİŞEHİR MERKEZ Sivas",
+      "recipientName": "Sadettin Göksu",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "YENİŞEHİR",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Sivas",
+      "email": "4351917534_5553440703@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Sadettin Göksu",
+      "billingAddress": "Yenişehir Mahallesi, Üniversite Yolu No:15 (Cumhuriyet Üniversitesi Yerleşkesi / Kayseri Caddesi No:142 civarı), Merkez  YENİŞEHİR MERKEZ Sivas",
+      "billingCity": "Sivas",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "YENİŞEHİR",
+      "billingPostalCode": "58050",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 179
+      },
+      "items": [
+        {
+          "lineItemId": "6b1444bb-c84b-fb93-d6b7-24db06060606",
+          "listingId": "5eb66012-85dd-4a5f-956a-7a49ab44c25f",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EBB0GS",
+          "merchantSku": "AESG90",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 179
+          },
+          "vat": 29.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 179
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 32.22
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 179
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 179
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik SG90 9gr Servo Motor 180 Derece Yüksek Performans ve Uzun Ömürlü Elektronik Proje Uyumlu",
+          "orderNumber": "4351917534",
+          "orderDate": "2026-12-05T20:07:06",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELSG9000001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001690458968.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Sadettin Sadettin",
+      "estimatedArrivalDate": "2026-12-10T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
