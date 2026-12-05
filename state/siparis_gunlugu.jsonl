@@ -1470,3 +1470,6 @@
 {"an": "2026-12-05T06:28", "kanal": "n11", "no": "249438326428", "kod": "AEACDMMR", "adet": 1, "dusum": {"AEACDMMR": 1}, "kuru": false}
 {"an": "2026-12-05T06:47", "kanal": "trendyol", "no": "11907655829", "kod": "AE9VPILSKT1", "adet": 3, "dusum": {"AE9VPILSKT1": 3}, "kuru": false}
 {"an": "2026-12-05T08:12", "kanal": "trendyol", "no": "11895949635", "iade": {"AELM2596": 1}, "durum": "UnDelivered", "kuru": false}
+{"an": "2026-12-05T10:23", "kanal": "shopify", "no": "#1097", "kod": "AEHVYST6P", "adet": 1, "dusum": {"AEZD30C40W": 1, "AEHVYSHP": 1, "AELHMPMP": 1, "AETUPLEHIM": 1, "AELEHIMPASTA": 1, "AE6X13PLK": 1}, "kuru": false}
+{"an": "2026-12-05T10:23", "kanal": "shopify", "no": "#1097", "kod": "AEKRK5", "adet": 1, "dusum": {"AEKRK1": 5}, "kuru": false}
+{"an": "2026-12-05T10:23", "kanal": "shopify", "no": "#1097", "kod": "AE4IN1ROBOT-LI", "adet": 1, "dusum": {"AET2WDRBT-P": 1, "AEBB170P": 1, "AEPY18650": 1, "AEUNOR3": 1, "AEL298N": 1, "AEHC06BT": 1, "AEIRKMND": 1, "AEHCSR04": 1, "AESG90": 1, "AEJK2040DE": 1, "AEJK2040": 1, "AECIZGI4": 1}, "kuru": false}
