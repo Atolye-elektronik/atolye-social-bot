@@ -1469,3 +1469,4 @@
 {"an": "2026-12-04T19:33", "kanal": "pazarama", "no": "834406766", "kod": "AECIZGIRBT-LI", "adet": 1, "dusum": {"AET2WDRBT-P": 1, "AEBB170P": 1, "AEPY18650": 1, "AECIZGI4": 1, "AEUNOR3": 1, "AEL298N": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
 {"an": "2026-12-05T06:28", "kanal": "n11", "no": "249438326428", "kod": "AEACDMMR", "adet": 1, "dusum": {"AEACDMMR": 1}, "kuru": false}
 {"an": "2026-12-05T06:47", "kanal": "trendyol", "no": "11907655829", "kod": "AE9VPILSKT1", "adet": 3, "dusum": {"AE9VPILSKT1": 3}, "kuru": false}
+{"an": "2026-12-05T08:12", "kanal": "trendyol", "no": "11895949635", "iade": {"AELM2596": 1}, "durum": "UnDelivered", "kuru": false}
