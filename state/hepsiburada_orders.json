@@ -476,6 +476,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b141aec-dd0d-2243-06f1-488006060606",
+      "status": "Open",
+      "customerId": "abe47cdc-044d-49f6-afbb-7f07c3869eb9",
+      "orderDate": "2026-12-05T17:08:43",
+      "dueDate": "2026-12-07T18:30:00",
+      "barcode": "62955534037997",
+      "packageNumber": "5553403799",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "ismetpaşa Mahallesi 56/2sokak no3 daire 7 İSMETPAŞA DİKİLİ İzmir",
+      "recipientName": "ayşe aksoy",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "İSMETPAŞA",
+      "shippingTown": "DİKİLİ",
+      "shippingCity": "İzmir",
+      "email": "4360883894_5553403799@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "ayşe aksoy",
+      "billingAddress": "ismetpaşa Mahallesi 56/2sokak no3 daire 7 İSMETPAŞA DİKİLİ İzmir",
+      "billingCity": "İzmir",
+      "billingTown": "DİKİLİ",
+      "billingDistrict": "İSMETPAŞA",
+      "billingPostalCode": "35980",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 3054
+      },
+      "items": [
+        {
+          "lineItemId": "6b141aeb-730a-c2c7-a107-1cba06060606",
+          "listingId": "9dabd470-f0eb-4677-b862-d8f24b98fb65",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000E9OWRF",
+          "merchantSku": "AETCS18P",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 3054
+          },
+          "vat": 509,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 3054
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 549.72
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 3054
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 3054
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Meslek Lisesi Takım Çantası Seti - 17 Parça Full Set",
+          "orderNumber": "4360883894",
+          "orderDate": "2026-12-05T17:08:43",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELTCS18P001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002829904606.jpg",
+          "deci": 4.7
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Ayşe Aksoy",
+      "estimatedArrivalDate": "2026-12-09T15:30:00Z",
+      "totalDeci": 4.7,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
