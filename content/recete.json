@@ -18,7 +18,7 @@
   "AEKRK1": "Krokodil kablo (tekli)",
   "AELED5S": "LED 5mm Sari (22.11 trafik lambasi seti icin; Shopify DRAFT stok parcasi)",
   "AEDFPLAYER": "DFPlayer Mini MP3 modulu (06.12 Turnafor; Shopify DRAFT stok parcasi)",
-  "AEHOP3W4": "Hoparlor 3W 4 ohm (06.12 Turnafor; Shopify DRAFT stok parcasi)"
+  "AEHOP3W8": "Hoparlor 3W 8 ohm (06.12 Turnafor; Shopify DRAFT stok parcasi). Sette ayrica 1 adet 1k direnc var — stokta takip edilmiyor (ihmal edilebilir maliyet)."
  },
  "coklu_paket": {
   "AEKRK5": {
@@ -2103,7 +2103,7 @@
     1
    ],
    [
-    "AEHOP3W4",
+    "AEHOP3W8",
     1
    ]
   ]
