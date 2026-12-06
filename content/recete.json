@@ -16,7 +16,9 @@
   "AEIZOLE": "Izole Bant (tekli)",
   "AEPOT10K": "Potansiyometre 10K (TY'de var, Shopify'da urun karti yok)",
   "AEKRK1": "Krokodil kablo (tekli)",
-  "AELED5S": "LED 5mm Sari (22.11 trafik lambasi seti icin; Shopify DRAFT stok parcasi)"
+  "AELED5S": "LED 5mm Sari (22.11 trafik lambasi seti icin; Shopify DRAFT stok parcasi)",
+  "AEDFPLAYER": "DFPlayer Mini MP3 modulu (06.12 Turnafor; Shopify DRAFT stok parcasi)",
+  "AEHOP3W4": "Hoparlor 3W 4 ohm (06.12 Turnafor; Shopify DRAFT stok parcasi)"
  },
  "coklu_paket": {
   "AEKRK5": {
@@ -2092,6 +2094,16 @@
    ],
    [
     "AEJK2040DE",
+    1
+   ]
+  ],
+  "AEDFPSET": [
+   [
+    "AEDFPLAYER",
+    1
+   ],
+   [
+    "AEHOP3W4",
     1
    ]
   ]
