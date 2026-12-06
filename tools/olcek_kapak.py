@@ -12,6 +12,7 @@ MM = {
     "sasi2wd": 260, "sasi2wdli": 260, "cizgi4": 70, "irkmnd": 120, "srsg": 95,
     "led_k": 5.8, "led_y": 5.8, "led_m": 5.8, "led_s": 5.8, "led_rgb": 5.8,
     "r330": 2.6, "r10k": 2.6, "ldr": 7, "buton": 11, "jumper": 200,
+    "dfp": 24, "hop": 75, "rtc": 45,
 }
 KUCUK = {"led_k", "led_y", "led_m", "led_s", "led_rgb", "r330", "r10k", "buton", "ldr", "buzzer"}
 JUMPER = ("jumperde", "jumperee", "jumperdd")
