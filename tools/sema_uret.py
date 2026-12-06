@@ -508,7 +508,7 @@ def sema_cizgi():
 
 LED_AD = {"KIRMIZI": "Kırmızı", "YEŞİL": "Yeşil", "MAVİ": "Mavi", "SARI": "Sarı"}
 LED_RENK = {"KIRMIZI": "#e53935", "YEŞİL": "#2eaa4a", "MAVİ": "#3b6fc4", "SARI": "#f2c200"}
-BANT = {"330": ("#f39c35", "#f39c35", "#8d5524"), "10k": ("#8d5524", "#1a1a1a", "#f39c35")}
+BANT = {"330": ("#f39c35", "#f39c35", "#8d5524"), "10k": ("#8d5524", "#1a1a1a", "#f39c35"), "1k": ("#8d5524", "#1a1a1a", "#e53935")}
 
 
 def _direnc_yatay(s, x, y, deger="330"):
@@ -744,6 +744,27 @@ def sema_trafik():
     return s
 
 
+def sema_dfplayer():
+    """06.12.2026: DFPlayer Mini + 3W 8 ohm hoparlör + 1 kΩ direnç seti (AEDFPSET). Direnç D11→RX hattında gerçek parça olarak çizilir."""
+    s = proje_kiti_oto("DFPlayer Mini MP3 + Hoparlör Seti", "Arduino UNO + DFPlayer Mini + 3W 8Ω Hoparlör + 1 kΩ direnç — blogdaki kodla birebir uyumludur", "AEDFPSET",
+                       ["D11 → 1 kΩ direnç → DFPlayer RX; DFPlayer TX → D10.", "Hoparlör uçları SPK_1 ve SPK_2'ye; yönü önemsiz.",
+                        "Micro SD (FAT32) köküne 0001.mp3, 0002.mp3 … şeklinde adlandırıp kopyalayın. Micro SD kart ve UNO kartı sete dahil değildir.",
+                        "Kütüphane: DFRobotDFPlayerMini (Kütüphane Yöneticisi).", "Seri Port Ekranı 9600: n sonraki, p önceki, + / − ses, 1–9 parça seç."],
+                       [("dfp", "DFPlayer Mini", "MP3 Modülü", ["VCC", "RX", "TX", "GND", "SPK_1", "SPK_2"]),
+                        ("hop", "Hoparlör", "3W · 8Ω", ["+", "−"])],
+                       [("org", "D11", ("dfp", "RX")), ("cyan", "D10", ("dfp", "TX"))], y0=170)
+    guc_hatti(s, [("dfp", "VCC")], [("dfp", "GND")])
+    rx, ry, _ = s.pins[("dfp", "RX")]
+    _direnc_yatay(s, 660, ry, "1k"); s.yazi(685, ry - 16, "1 kΩ", RENK["baslik"], 16, True, "middle")
+    for (a1, b1, renk, vx) in (("SPK_1", "+", "pur", 765), ("SPK_2", "−", "brn", 752)):
+        ya = s.pins[("dfp", a1)][1]; yb = s.pins[("hop", b1)][1]
+        s.bagla(renk, ("dfp", a1), ("hop", b1), via=[(vx, ya), (vx, yb)])
+    hx, hy, _ = s.pins[("hop", "+")]
+    cy = (hy + s.pins[("hop", "−")][1]) / 2
+    s.parts.append(f'<circle cx="880" cy="{cy}" r="26" fill="#2b2f36" stroke="#8a949e" stroke-width="4"/><circle cx="880" cy="{cy}" r="9" fill="#5c6672"/>')
+    return s
+
+
 # ---------------- ESP32 Wi-Fi setleri (23.11) ----------------
 ESP_UST = (("VIN", 0.3), ("3V3", 0.52))
 
@@ -845,7 +866,7 @@ SEMALAR = {
     "dht11-lcd-kiti": sema_dht, "rtc-lcd-kiti": sema_rtc, "pir-alarm-kiti": sema_alarm,
     "rfid-kilit-kiti": sema_rfid, "step-motor-kiti": sema_step,
     "park-sensoru-kiti": sema_park, "radar-cop-kutusu-kiti": sema_radar, "akilli-fan-kiti": sema_fan,
-    "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik,
+    "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik, "dfplayer-hoparlor-seti": sema_dfplayer,
     "mini-vantilator-seti": sema_vantilator, "fen-deney-seti": sema_fen, "temel-devre-seti": sema_temel,
 }
 
