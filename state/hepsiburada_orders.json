@@ -260,6 +260,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b15a527-dd0d-2243-0687-b06806060606",
+      "status": "Open",
+      "customerId": "03fbe14d-5a28-4ec6-9b8f-ca933c3fee18",
+      "orderDate": "2026-12-06T21:10:45",
+      "dueDate": "2026-12-07T18:30:00",
+      "barcode": "62955537271963",
+      "packageNumber": "5553727196",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "94603.sok no:16/1 DOĞU ELAGÖZLÜ EREĞLİ Konya",
+      "recipientName": "Merve iniş Balcıoğlu",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "DOĞU ELAGÖZLÜ",
+      "shippingTown": "EREĞLİ",
+      "shippingCity": "Konya",
+      "email": "4325037097_5553727196@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Merve iniş Balcıoğlu",
+      "billingAddress": "Orhaniye mahallesi 94603. Sokak 16/1 ORHANİYE EREĞLİ Konya",
+      "billingCity": "Konya",
+      "billingTown": "EREĞLİ",
+      "billingDistrict": "ORHANİYE",
+      "billingPostalCode": "42340",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 441.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b15a525-8749-b461-467d-70ce06060606",
+          "listingId": "353b5f2f-e329-4cf2-86b0-2a536ededae2",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EATWVS",
+          "merchantSku": "AE3-6VMTR5",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 441.15
+          },
+          "vat": 73.52,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 441.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 93.42
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 77.84999
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 77.84999
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 518.99999
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 518.99999
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "3-6V Redüktörlü Dc Sarı Motor + Tekerlek / 4 Adet",
+          "orderNumber": "4325037097",
+          "orderDate": "2026-12-06T21:10:45",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATEL3-6VMTR45",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001688556195.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "merve iniş",
+      "estimatedArrivalDate": "2026-12-09T15:30:00Z",
+      "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
