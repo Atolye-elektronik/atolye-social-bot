@@ -1,5 +1,5 @@
 {
- "_aciklama": "Sanal set receteleri (05.09.2026, urun aciklamalarindaki kutu iceriklerinden birebir). Stok yalnizca parcalarda tutulur; set stogu = min(parca_stok // adet). Ic ice set desteklenir (bir setin parcasi baska bir set olabilir). 'yeni_parcalar': Shopify'da henuz urun karti olmayan, sadece stok takibi icin acilacak parcalar. 05.09 duzeltme: AET2WDRBT poset tek kalem; AEENDELK paket tek kalem, AEENDELKSET = kutu + 3 jumper + breadboard + paket (ayri kalemler). 06.12.2026: SESLI kitler <taban>-SES = taban kit + DFPlayer + 3W 8 ohm hoparlor (+1k direnc takipsiz; breadboardsuz kitlere AEBBKUCUK); AEDFPUNOSET = UNO + DFPlayer + hoparlor + kucuk breadboard + E-E jumper. 06.12: robot kitleri mini breadboard (AEBBKUCUK, Turnafor 'MİNİ BREADBOARD' @7-8) kullanır; AEBB170P = Turnafor 'BREADBOARD ORTA' (hazır proje kitleri), AEBB830P = büyük (Arduino setleri) — kullanıcı teyidi.",
+ "_aciklama": "Sanal set receteleri (05.09.2026, urun aciklamalarindaki kutu iceriklerinden birebir). Stok yalnizca parcalarda tutulur; set stogu = min(parca_stok // adet). Ic ice set desteklenir (bir setin parcasi baska bir set olabilir). 'yeni_parcalar': Shopify'da henuz urun karti olmayan, sadece stok takibi icin acilacak parcalar. 05.09 duzeltme: AET2WDRBT poset tek kalem; AEENDELK paket tek kalem, AEENDELKSET = kutu + 3 jumper + breadboard + paket (ayri kalemler). 06.12.2026: SESLI kitler <taban>-SES = taban kit + DFPlayer + 3W 8 ohm hoparlor (+1k direnc takipsiz; breadboardsuz kitlere AEBBKUCUK); AEDFPUNOSET = UNO + DFPlayer + hoparlor + kucuk breadboard + E-E jumper. 06.12: robot kitleri mini breadboard (AEBBKUCUK, Turnafor 'MİNİ BREADBOARD' @7-8) kullanır; AEBB170P = Turnafor 'BREADBOARD ORTA' (hazır proje kitleri), AEBB830P = büyük (Arduino setleri) — kullanıcı teyidi. 06.12: sesli kitler ve AEDFPUNOSET'te DFPlayer için ORTA breadboard (AEBB170P) — kullanıcı kararı.",
  "yeni_parcalar": {
   "AELED5K": "LED 5mm Kirmizi",
   "AELED5M": "LED 5mm Mavi",
@@ -2137,7 +2137,7 @@
     1
    ],
    [
-    "AEBBKUCUK",
+    "AEBB170P",
     1
    ]
   ],
@@ -2167,7 +2167,7 @@
     1
    ],
    [
-    "AEBBKUCUK",
+    "AEBB170P",
     1
    ]
   ],
@@ -2201,7 +2201,7 @@
     1
    ],
    [
-    "AEBBKUCUK",
+    "AEBB170P",
     1
    ]
   ],
@@ -2453,7 +2453,7 @@
     1
    ],
    [
-    "AEBBKUCUK",
+    "AEBB170P",
     1
    ],
    [
