@@ -765,6 +765,115 @@ def sema_dfplayer():
     return s
 
 
+# ---------------- SESLİ kitler (06.12.2026): kit + DFPlayer Mini + 3W 8Ω hoparlör + 1 kΩ ----------------
+DFP_MOD = [("dfp", "DFPlayer Mini", "MP3 Modülü", ["VCC", "RX", "TX", "GND", "SPK_1", "SPK_2"]), ("hop", "Hoparlör", "3W · 8Ω", ["+", "−"])]
+
+
+def sesli_kit(baslik, alt, model, notlar, moduller, teller, d_tx, d_rx, v5, gnd, v33=(), kart="UNO R3"):
+    """d_tx: Arduino'da DFPlayer RX'e (1 kΩ üzerinden) giden pin; d_rx: DFPlayer TX'in geldiği pin."""
+    teller = list(teller) + [("ylw", d_tx, ("dfp", "RX")), ("brn", d_rx, ("dfp", "TX"))]
+    s = proje_kiti_oto(baslik, alt, model, notlar, list(moduller) + DFP_MOD, teller, kart=kart, y0=150 if len(moduller) < 4 else 140)
+    guc_hatti(s, list(v5) + [("dfp", "VCC")], list(gnd) + [("dfp", "GND")], v33=v33)
+    # 1 kΩ direnç: D_tx -> RX hattında, en geniş yatay boşluğa
+    n = len(teller); serit = min(24, 215 / max(1, n)); lane = 540 + (n - 2) * serit
+    ax, ay, _ = s.pins[("ard", d_tx)]; mx, my, _ = s.pins[("dfp", "RX")]
+    if lane - ax >= 780 - lane:
+        x = (ax + lane) / 2 - 25; y = ay
+    else:
+        x = (lane + 780) / 2 - 25; y = my
+    _direnc_yatay(s, x, y, "1k"); s.yazi(x + 25, y - 15, "1 kΩ", RENK["baslik"], 15, True, "middle")
+    for (a1, b1, renk, vx) in (("SPK_1", "+", "pur", 768), ("SPK_2", "−", "pnk", 757)):
+        ya = s.pins[("dfp", a1)][1]; yb = s.pins[("hop", b1)][1]
+        s.bagla(renk, ("dfp", a1), ("hop", b1), via=[(vx, ya), (vx, yb)])
+    cy = (s.pins[("hop", "+")][1] + s.pins[("hop", "−")][1]) / 2
+    s.parts.append(f'<circle cx="890" cy="{cy}" r="17" fill="#2b2f36" stroke="#8a949e" stroke-width="3"/><circle cx="890" cy="{cy}" r="6" fill="#5c6672"/>')
+    return s
+
+
+SD_NOT = "Micro SD (FAT32) içinde 'mp3' klasörüne hazır ses dosyalarını kopyalayın; SD kart dahil değildir."
+
+
+def sema_alarm_ses():
+    return sesli_kit("SESLİ Hareket Algılayan Alarm Kiti", "Arduino UNO + PIR + Röle + Buzzer + DFPlayer Mini + Hoparlör — blogdaki kodla birebir uyumludur", "AEHSPS-SES",
+                     ["PIR OUT→D7, Röle IN→D8, Buzzer (+)→D9.", "DFPlayer: D11 → 1 kΩ → RX, TX → D10; hoparlör SPK_1/SPK_2.", SD_NOT,
+                      "PIR ilk açılışta ~30 sn ısınır; hazır olunca sesli bildirir.", "Kütüphane: DFRobotDFPlayerMini."],
+                     [("pir", "HC-SR501", "PIR Hareket Sensörü", ["VCC", "OUT", "GND"]), ("rol", "Röle Modülü", "Tek Kanal 5V", ["VCC", "IN", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"])],
+                     [("org", "D7", ("pir", "OUT")), ("blu", "D8", ("rol", "IN")), ("grn", "D9", ("buz", "+"))], "D11", "D10",
+                     [("pir", "VCC"), ("rol", "VCC")], [("pir", "GND"), ("rol", "GND"), ("buz", "−")])
+
+
+def sema_rtc_ses():
+    return sesli_kit("SESLİ Dijital Saat & Takvim Kiti", "Arduino UNO + DS1302 + 16x2 LCD (I2C) + DFPlayer Mini + Hoparlör — saat başı sesli anons", "AERTCPS-SES",
+                     ["DS1302: DAT→D4, CLK→D5, RST→D2. LCD SDA→A4, SCL→A5.", "DFPlayer: D11 → 1 kΩ → RX, TX → D10; hoparlör SPK_1/SPK_2.", SD_NOT,
+                      "Her saat başı saati sesli söyler; Seri Port'tan 's' ile anında söyletilir.", "Kütüphaneler: Rtc by Makuna, LiquidCrystal I2C, DFRobotDFPlayerMini."],
+                     [("rtc", "DS1302", "RTC Modülü", ["VCC", "GND", "CLK", "DAT", "RST"]), ("lcd", "16x2 LCD", "I2C Modüllü", ["GND", "VCC", "SDA", "SCL"])],
+                     [("pnk", "D2", ("rtc", "RST")), ("org", "D4", ("rtc", "DAT")), ("cyan", "D5", ("rtc", "CLK")), ("blu", "A4", ("lcd", "SDA")), ("grn", "A5", ("lcd", "SCL"))], "D11", "D10",
+                     [("rtc", "VCC"), ("lcd", "VCC")], [("rtc", "GND"), ("lcd", "GND")])
+
+
+def sema_rfid_ses():
+    return sesli_kit("SESLİ RFID Kartlı Akıllı Kilit Kiti", "Arduino UNO + RC522 + SG90 Servo + DFPlayer Mini + Hoparlör — blogdaki kodla birebir uyumludur", "AERFIDPS-SES",
+                     ["RC522: SDA→D10, SCK→D13, MOSI→D11, MISO→D12, RST→D9; 3.3V ile beslenir!", "Servo sinyal→D6. DFPlayer: D3 → 1 kΩ → RX, TX → D2.", SD_NOT,
+                      "Kart UID'sini Seri Port Ekranı'ndan okuyup koda yazın.", "Kütüphaneler: MFRC522, Servo, DFRobotDFPlayerMini."],
+                     [("rc", "RC522", "RFID Okuyucu", ["3.3V", "RST", "GND", "MISO", "MOSI", "SCK", "SDA"]), ("sv", "SG90 Servo", "Kilit Kolu", ["SIG", "5V", "GND"])],
+                     [("pur", "D9", ("rc", "RST")), ("grn", "D12", ("rc", "MISO")), ("pnk", "D11", ("rc", "MOSI")), ("blu", "D13", ("rc", "SCK")), ("org", "D10", ("rc", "SDA")), ("cyan", "D6", ("sv", "SIG"))], "D3", "D2",
+                     [("sv", "5V")], [("rc", "GND"), ("sv", "GND")], v33=[("rc", "3.3V")])
+
+
+def sema_park_ses():
+    return sesli_kit("SESLİ Park Sensörü Proje Kiti", "Arduino UNO + HC-SR04 + Buzzer + 3 LED + DFPlayer Mini + Hoparlör — blogdaki kodla birebir uyumludur", "AEPARKPS-SES",
+                     ["HC-SR04: TRIG→D9, ECHO→D10. Buzzer (+)→D8.", "LED'ler 330 Ω ile: yeşil→D5, mavi→D6, kırmızı→D7.", "DFPlayer: D3 → 1 kΩ → RX, TX → D2; hoparlör SPK_1/SPK_2.", SD_NOT,
+                      "Bölge değişince 'Engel yaklaşıyor' / 'Dur, çok yakın' der."],
+                     [("hc", "HC-SR04", "Mesafe Sensörü", ["VCC", "TRIG", "ECHO", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"]),
+                      ("led", "3 LED · her LED'e seri 330 Ω", "", ["YEŞİL", "MAVİ", "KIRMIZI", "GND"], "led")],
+                     [("org", "D9", ("hc", "TRIG")), ("cyan", "D10", ("hc", "ECHO")), ("pnk", "D8", ("buz", "+")),
+                      ("grn", "D5", ("led", "YEŞİL")), ("blu", "D6", ("led", "MAVİ")), ("red", "D7", ("led", "KIRMIZI"))], "D3", "D2",
+                     [("hc", "VCC")], [("hc", "GND"), ("buz", "−"), ("led", "GND")])
+
+
+def sema_radar_ses():
+    return sesli_kit("SESLİ Radar ve Akıllı Çöp Kutusu Kiti", "Arduino UNO + HC-SR04 + SG90 Servo + DFPlayer Mini + Hoparlör — konuşan çöp kutusu", "AERADARPS-SES",
+                     ["HC-SR04: TRIG→D10, ECHO→D11. Servo sinyal→D9.", "DFPlayer: D3 → 1 kΩ → RX, TX → D2; hoparlör SPK_1/SPK_2.", SD_NOT,
+                      "Çöp kutusu kapak açılırken ve kapanırken konuşur.", "Kütüphaneler: Servo, DFRobotDFPlayerMini."],
+                     [("hc", "HC-SR04", "Mesafe Sensörü", ["VCC", "TRIG", "ECHO", "GND"]), ("sv", "SG90 Servo", "Tarama / kapak", ["SIG", "5V", "GND"])],
+                     [("org", "D10", ("hc", "TRIG")), ("cyan", "D11", ("hc", "ECHO")), ("pnk", "D9", ("sv", "SIG"))], "D3", "D2",
+                     [("hc", "VCC"), ("sv", "5V")], [("hc", "GND"), ("sv", "GND")])
+
+
+def sema_btev_ses():
+    return sesli_kit("SESLİ Bluetooth Ev Otomasyonu Kiti", "Arduino UNO + HC-06 + 2 Röle + 3 LED + DFPlayer Mini + Hoparlör — sesli geri bildirim", "AEBTEVPS-SES",
+                     ["HC-06 TXD→D2, RXD→D3. Röle 1→D7, Röle 2→D8. LED'ler 330 Ω ile D4, D5, D6.", "DFPlayer: A1 → 1 kΩ → RX, TX → A0; hoparlör SPK_1/SPK_2.", SD_NOT,
+                      "Her komutta 'Lamba bir açıldı' gibi sesli geri bildirim verir.", "Röle çıkışına 220 V bağlantı yalnız eğitmen gözetiminde."],
+                     [("bt", "HC-06", "Bluetooth Modülü", ["VCC", "GND", "TXD", "RXD"]), ("r1", "Röle 1", "Lamba / cihaz", ["VCC", "IN", "GND"]),
+                      ("r2", "Röle 2", "Lamba / cihaz", ["VCC", "IN", "GND"]), ("led", "3 LED · her LED'e seri 330 Ω", "", ["KIRMIZI", "YEŞİL", "MAVİ", "GND"], "led")],
+                     [("org", "D2", ("bt", "TXD")), ("cyan", "D3", ("bt", "RXD")), ("pnk", "D7", ("r1", "IN")), ("pur", "D8", ("r2", "IN")),
+                      ("red", "D4", ("led", "KIRMIZI")), ("grn", "D5", ("led", "YEŞİL")), ("blu", "D6", ("led", "MAVİ"))], "A1", "A0",
+                     [("bt", "VCC"), ("r1", "VCC"), ("r2", "VCC")], [("bt", "GND"), ("r1", "GND"), ("r2", "GND"), ("led", "GND")])
+
+
+def sema_rfidlcd_ses():
+    return sesli_kit("SESLİ RFID Kartlı Geçiş ve Yoklama Kiti", "Arduino UNO + RC522 + LCD + Servo + Buzzer + LED + DFPlayer Mini + Hoparlör", "AERFIDLCD-SES",
+                     ["RC522: SDA→D10, SCK→D13, MOSI→D11, MISO→D12, RST→D9; 3.3V!", "LCD SDA→A4, SCL→A5. Servo→D6. Buzzer→D5. LED: yeşil D3, kırmızı D4.",
+                      "DFPlayer: D8 → 1 kΩ → RX, TX → D7.", SD_NOT],
+                     [("rc", "RC522", "RFID Okuyucu", ["3.3V", "RST", "GND", "MISO", "MOSI", "SCK", "SDA"]), ("lcd", "16x2 LCD", "I2C Modüllü", ["GND", "VCC", "SDA", "SCL"]),
+                      ("sv", "SG90 Servo", "Kapı kilidi", ["SIG", "5V", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"]), ("led", "2 LED · her LED'e seri 330 Ω", "", ["YEŞİL", "KIRMIZI", "GND"], "led")],
+                     [("pur", "D9", ("rc", "RST")), ("grn", "D12", ("rc", "MISO")), ("pnk", "D11", ("rc", "MOSI")), ("blu", "D13", ("rc", "SCK")), ("org", "D10", ("rc", "SDA")),
+                      ("cyan", "A4", ("lcd", "SDA")), ("brn", "A5", ("lcd", "SCL")), ("ylw", "D6", ("sv", "SIG")),
+                      ("pnk", "D5", ("buz", "+")), ("grn", "D3", ("led", "YEŞİL")), ("red", "D4", ("led", "KIRMIZI"))], "D8", "D7",
+                     [("lcd", "VCC"), ("sv", "5V")], [("rc", "GND"), ("lcd", "GND"), ("sv", "GND"), ("buz", "−"), ("led", "GND")], v33=[("rc", "3.3V")])
+
+
+def sema_trafik_ses():
+    return sesli_kit("SESLİ Trafik Lambası ve Yaya Butonu Kiti", "Arduino Nano + 5 LED + Buton + Buzzer + DFPlayer Mini + Hoparlör — sesli yaya geçidi", "AETRAFIKPS-SES",
+                     ["Araç: kırmızı D2, sarı D3, yeşil D4. Yaya: kırmızı D5, yeşil D6 (330 Ω ile).", "Buton D7–GND (INPUT_PULLUP). Buzzer (+)→D8.",
+                      "DFPlayer: D10 → 1 kΩ → RX, TX → D9; hoparlör SPK_1/SPK_2.", SD_NOT, "Görme engelli yayalar için 'Geçebilirsiniz' anonsu."],
+                     [("arac", "Araç lambası · 3 LED + 3×330 Ω", "", ["KIRMIZI", "SARI", "YEŞİL", "GND"], "led"), ("yaya", "Yaya lambası · 2 LED + 2×330 Ω", "", ["KIRMIZI", "YEŞİL", "GND"], "led"),
+                      ("btn", "Buton", "Yaya isteği", ["SİNYAL", "GND"]), ("buz", "Buzzer", "5V Aktif", ["+", "−"])],
+                     [("red", "D2", ("arac", "KIRMIZI")), ("ylw", "D3", ("arac", "SARI")), ("grn", "D4", ("arac", "YEŞİL")),
+                      ("pnk", "D5", ("yaya", "KIRMIZI")), ("cyan", "D6", ("yaya", "YEŞİL")), ("blu", "D7", ("btn", "SİNYAL")), ("pur", "D8", ("buz", "+"))], "D10", "D9",
+                     [], [("arac", "GND"), ("yaya", "GND"), ("btn", "GND"), ("buz", "−")], kart="NANO")
+
+
 # ---------------- ESP32 Wi-Fi setleri (23.11) ----------------
 ESP_UST = (("VIN", 0.3), ("3V3", 0.52))
 
@@ -867,6 +976,8 @@ SEMALAR = {
     "rfid-kilit-kiti": sema_rfid, "step-motor-kiti": sema_step,
     "park-sensoru-kiti": sema_park, "radar-cop-kutusu-kiti": sema_radar, "akilli-fan-kiti": sema_fan,
     "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik, "dfplayer-hoparlor-seti": sema_dfplayer,
+    "sesli-pir-alarm-kiti": sema_alarm_ses, "sesli-rtc-saat-kiti": sema_rtc_ses, "sesli-rfid-kilit-kiti": sema_rfid_ses, "sesli-park-sensoru-kiti": sema_park_ses,
+    "sesli-radar-cop-kutusu-kiti": sema_radar_ses, "sesli-bluetooth-ev-kiti": sema_btev_ses, "sesli-rfid-yoklama-kiti": sema_rfidlcd_ses, "sesli-trafik-lambasi-kiti": sema_trafik_ses,
     "mini-vantilator-seti": sema_vantilator, "fen-deney-seti": sema_fen, "temel-devre-seti": sema_temel,
 }
 
