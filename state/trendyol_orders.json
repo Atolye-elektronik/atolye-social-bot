@@ -74,10 +74,10 @@
     "id": 4422219468,
     "channelId": 1,
     "shipmentPackageId": 4422219468,
-    "cargoTrackingNumber": 7270039852149847,
+    "cargoTrackingNumber": 7330039852259806,
     "sellerDeliveryMethod": "",
     "sellerOtpCode": "",
-    "cargoProviderName": "Sürat Kargo Marketplace",
+    "cargoProviderName": "Trendyol Express Marketplace",
     "lines": [
       {
         "quantity": 1,
@@ -113,7 +113,7 @@
         "vatBaseAmount": 20.0,
         "vatRate": 20.0,
         "barcode": "ATELJKDE20401",
-        "orderLineItemStatusName": "ReadyToShip",
+        "orderLineItemStatusName": "Picking",
         "price": 175.0,
         "lineUnitPrice": 175.0,
         "fastDeliveryOptions": [
@@ -138,10 +138,14 @@
       {
         "createdDate": 1796587791469,
         "status": "Created"
+      },
+      {
+        "createdDate": 1796587948511,
+        "status": "Picking"
       }
     ],
-    "shipmentPackageStatus": "ReadyToShip",
-    "status": "Created",
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
     "deliveryType": "normal",
     "timeSlotId": 0,
     "estimatedDeliveryStartDate": 1796677140000,
@@ -154,7 +158,7 @@
     "originShipmentDate": 1796587787638,
     "isPacked": false,
     "packedDate": null,
-    "lastModifiedDate": 1796587791469,
+    "lastModifiedDate": 1796587958319,
     "commercial": false,
     "fastDeliveryType": "FastDelivery",
     "deliveredByService": false,

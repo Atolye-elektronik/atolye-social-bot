@@ -390,6 +390,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b15c21a-731d-6691-1ec4-b40d06060606",
+      "status": "Open",
+      "customerId": "7f6f108d-4713-4a0a-b189-a13811565e70",
+      "orderDate": "2026-12-06T23:14:17",
+      "dueDate": "2026-12-07T18:30:00",
+      "barcode": "62955537791306",
+      "packageNumber": "5553779130",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Rehber CAD Kısmet Apt.No.34/10 Bahçelievler Soğanlı CUMHURİYET BAHÇELİEVLER İstanbul",
+      "recipientName": "Elif Aydın",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "CUMHURİYET",
+      "shippingTown": "BAHÇELİEVLER",
+      "shippingCity": "İstanbul",
+      "email": "4191700288_5553779130@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "ELİF AYDIN",
+      "billingAddress": "REHBER CAD. KISMET APT. NO 34 / 9 CUMHURİYET BAHÇELİEVLER İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BAHÇELİEVLER",
+      "billingDistrict": "CUMHURİYET",
+      "billingPostalCode": "34180",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 287.3
+      },
+      "items": [
+        {
+          "lineItemId": "6b15c219-e601-a3dd-afec-0b7506060606",
+          "listingId": "f547a71a-a31e-4889-b8ef-730d67c7a7ab",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00003Z3U77",
+          "merchantSku": "AEACDMMR",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 143.65
+          },
+          "vat": 47.88,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 287.3
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 30.42
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 25.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 50.7
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 169
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 338
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Robo Dünya Robo AC 220V-2000W Dimmer Kontrol Devresi Özellikli Güç Kontrol Cihazı",
+          "orderNumber": "4191700288",
+          "orderDate": "2026-12-06T23:14:17",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "HBCC138FA6619",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/377/{size}/110000395869019.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "ELİF AYDIN",
+      "estimatedArrivalDate": "2026-12-10T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
