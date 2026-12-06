@@ -744,11 +744,18 @@ def sema_trafik():
     return s
 
 
-def sema_dfplayer():
-    """06.12.2026: DFPlayer Mini + 3W 8 ohm hoparlör + 1 kΩ direnç seti (AEDFPSET). Direnç D11→RX hattında gerçek parça olarak çizilir."""
-    s = proje_kiti_oto("DFPlayer Mini MP3 + Hoparlör Seti", "Arduino UNO + DFPlayer Mini + 3W 8Ω Hoparlör + 1 kΩ direnç — blogdaki kodla birebir uyumludur", "AEDFPSET",
+def sema_dfplayer(uno=False):
+    """06.12.2026: DFPlayer Mini + 3W 8 ohm hoparlör + 1 kΩ direnç seti (AEDFPSET). Direnç D11→RX hattında gerçek parça olarak çizilir.
+    uno=True: Arduino UNO dahil set (AEDFPUNOSET; UNO + DFPlayer + hoparlör + 1 kΩ + mini breadboard + jumper)."""
+    if uno:
+        baslik, alt, model = "Arduino UNO + DFPlayer Mini MP3 Seti", "Arduino UNO + DFPlayer Mini + 3W 8Ω Hoparlör + 1 kΩ + Breadboard + Kablolar", "AEDFPUNOSET"
+        sd = "Micro SD (FAT32) köküne 0001.mp3, 0002.mp3 … şeklinde adlandırıp kopyalayın. Arduino UNO sete dahildir; Micro SD kart dahil değildir."
+    else:
+        baslik, alt, model = "DFPlayer Mini MP3 + Hoparlör Seti", "Arduino UNO + DFPlayer Mini + 3W 8Ω Hoparlör + 1 kΩ direnç — blogdaki kodla birebir uyumludur", "AEDFPSET"
+        sd = "Micro SD (FAT32) köküne 0001.mp3, 0002.mp3 … şeklinde adlandırıp kopyalayın. Micro SD kart ve UNO kartı sete dahil değildir."
+    s = proje_kiti_oto(baslik, alt, model,
                        ["D11 → 1 kΩ direnç → DFPlayer RX; DFPlayer TX → D10.", "Hoparlör uçları SPK_1 ve SPK_2'ye; yönü önemsiz.",
-                        "Micro SD (FAT32) köküne 0001.mp3, 0002.mp3 … şeklinde adlandırıp kopyalayın. Micro SD kart ve UNO kartı sete dahil değildir.",
+                        sd,
                         "Kütüphane: DFRobotDFPlayerMini (Kütüphane Yöneticisi).", "Seri Port Ekranı 9600: n sonraki, p önceki, + / − ses, 1–9 parça seç."],
                        [("dfp", "DFPlayer Mini", "MP3 Modülü", ["VCC", "RX", "TX", "GND", "SPK_1", "SPK_2"]),
                         ("hop", "Hoparlör", "3W · 8Ω", ["+", "−"])],
@@ -975,7 +982,7 @@ SEMALAR = {
     "dht11-lcd-kiti": sema_dht, "rtc-lcd-kiti": sema_rtc, "pir-alarm-kiti": sema_alarm,
     "rfid-kilit-kiti": sema_rfid, "step-motor-kiti": sema_step,
     "park-sensoru-kiti": sema_park, "radar-cop-kutusu-kiti": sema_radar, "akilli-fan-kiti": sema_fan,
-    "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik, "dfplayer-hoparlor-seti": sema_dfplayer,
+    "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik, "dfplayer-hoparlor-seti": sema_dfplayer, "dfplayer-uno-seti": lambda: sema_dfplayer(uno=True),
     "sesli-pir-alarm-kiti": sema_alarm_ses, "sesli-rtc-saat-kiti": sema_rtc_ses, "sesli-rfid-kilit-kiti": sema_rfid_ses, "sesli-park-sensoru-kiti": sema_park_ses,
     "sesli-radar-cop-kutusu-kiti": sema_radar_ses, "sesli-bluetooth-ev-kiti": sema_btev_ses, "sesli-rfid-yoklama-kiti": sema_rfidlcd_ses, "sesli-trafik-lambasi-kiti": sema_trafik_ses,
     "mini-vantilator-seti": sema_vantilator, "fen-deney-seti": sema_fen, "temel-devre-seti": sema_temel,
