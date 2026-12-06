@@ -1,0 +1,15 @@
+---
+platforms: [instagram, tiktok_studio, youtube]
+media: posts/media/video-proje/step-motor-konumlandirma.mp4
+publish_at: 2026-12-15 15:30
+youtube_title: Step Motor ile Hassas Konum - Arduino
+---
+Motoru tam istediğin açıya çevir. ⚙️
+
+28BYJ-48 step motor adım adım döner, ULN2003 sürücüyle derece derece konumlanır. Kurulumu bu kutuda.
+
+✅ Step Motor Konumlandırma Kiti: bağlantı şeması ve hazır Arduino kodu kutuda.
+
+Sipariş 👉 https://atolyeelektronik.com/products/step-motor-ile-hassas-konumlandirma-kiti-28bjy-48-arduino
+
+#stepmotor #28byj48 #uln2003 #arduino #arduinoproje #kodlama #Shorts

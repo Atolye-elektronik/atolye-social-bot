@@ -255,5 +255,44 @@
       "Renkli bağlantı şeması, QR ile hazır kod"
     ],
     "etiketler": "#esp32 #robotik #wifi #robotkiti #4wd #arduino #kodlama #stem #tubitak #atolyeelektronik"
+  },
+  "rfid-kartli-akilli-kilit-sistemi-kiti-rc522-arduino-uno-servo-motor": {
+    "etiket": "HAZIR PROJE SETİ",
+    "kanca": "Kartını okut, kapı açılsın.",
+    "alt": "RC522 kartı tanır, servo kilidi açar; yetkisiz kartta kilit kapalı kalır. Kurulumu bu kutuda.",
+    "kisa_ad": "RFID Kartlı Akıllı Kilit Kiti",
+    "maddeler": [
+      "Arduino Uno + RC522 RFID okuyucu, kart ve anahtarlık",
+      "SG90 servo motor (kilit dili)",
+      "Erkek-erkek ve dişi-erkek jumper kablolar",
+      "Renkli bağlantı şeması, QR ile hazır Arduino kodu"
+    ],
+    "etiketler": "#rfid #rc522 #akillikilit #arduino #arduinoproje #kodlama #stem #tubitak #mesleklisesi #elektrikelektronik #atolyeelektronik"
+  },
+  "hareket-algilayan-alarm-sistemi-kiti-pir-role-arduino": {
+    "etiket": "HAZIR PROJE SETİ",
+    "kanca": "Odaya biri girince alarm çalsın.",
+    "alt": "PIR sensör hareketi algılar, röle ve buzzer anında devreye girer. Kurulumu bu kutuda.",
+    "kisa_ad": "Hareket Algılayan Alarm Kiti",
+    "maddeler": [
+      "Arduino Uno + HC-SR501 PIR hareket sensörü",
+      "Tek kanallı 5V röle modülü ve aktif buzzer",
+      "Dişi-erkek jumper kablolar",
+      "Renkli bağlantı şeması, QR ile hazır Arduino kodu"
+    ],
+    "etiketler": "#pir #hareketsensoru #alarm #arduino #arduinoproje #kodlama #stem #tubitak #mesleklisesi #elektrikelektronik #atolyeelektronik"
+  },
+  "step-motor-ile-hassas-konumlandirma-kiti-28bjy-48-arduino": {
+    "etiket": "HAZIR PROJE SETİ",
+    "kanca": "Motoru tam istediğin açıya çevir.",
+    "alt": "28BYJ-48 step motor adım adım döner, ULN2003 sürücüyle derece derece konumlanır. Kurulumu bu kutuda.",
+    "kisa_ad": "Step Motor Konumlandırma Kiti",
+    "maddeler": [
+      "Arduino Uno + 28BYJ-48 step motor",
+      "ULN2003 step motor sürücü kartı",
+      "Dişi-erkek jumper kablolar",
+      "Renkli bağlantı şeması, QR ile hazır Arduino kodu"
+    ],
+    "etiketler": "#stepmotor #28byj48 #uln2003 #arduino #arduinoproje #kodlama #stem #tubitak #mesleklisesi #elektrikelektronik #atolyeelektronik"
   }
 }
