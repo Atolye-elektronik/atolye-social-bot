@@ -1,6 +1,193 @@
 [
   {
     "shipmentAddress": {
+      "id": 10212252088,
+      "firstName": "ünzile",
+      "lastName": "güneş",
+      "company": "",
+      "address1": "Gündoğan sokak no:5 daire 2",
+      "address2": "",
+      "city": "Balıkesir",
+      "cityCode": 10,
+      "district": "Gömeç",
+      "districtId": 241,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "10000",
+      "countryCode": "TR",
+      "neighborhoodId": 7443,
+      "neighborhood": "Kemalpaşa Mah",
+      "phone": null,
+      "fullAddress": "Gündoğan sokak no:5 daire 2     Gömeç Balıkesir",
+      "fullName": "ünzile güneş"
+    },
+    "orderNumber": "11912869657",
+    "paymentMethod": "Kredi Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 2949.0,
+    "packageGrossAmount": 2949.0,
+    "totalDiscount": 42.0,
+    "packageSellerDiscount": 42.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 42.0,
+    "discountDisplays": [
+      {
+        "displayName": "Atölye Elektronik - Ürüne Özel Kupon 🏷️",
+        "discountAmount": 42
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10212252086,
+      "firstName": "ünzile",
+      "lastName": "güneş",
+      "company": "",
+      "address1": "Gündoğan sokak no:5 daire 2",
+      "address2": "",
+      "city": "Balıkesir",
+      "cityCode": 10,
+      "district": "Gömeç",
+      "districtId": 241,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "10000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 7443,
+      "neighborhood": "Kemalpaşa Mah",
+      "phone": null,
+      "fullAddress": "Gündoğan sokak no:5 daire 2     Gömeç Balıkesir",
+      "fullName": "ünzile güneş"
+    },
+    "customerFirstName": "ünzile",
+    "customerEmail": "pf+wpmq3myj@trendyolmail.com",
+    "customerId": 11716805,
+    "supplierId": 0,
+    "customerLastName": "güneş",
+    "id": 4421138321,
+    "channelId": 1,
+    "shipmentPackageId": 4421138321,
+    "cargoTrackingNumber": 7330039841542131,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AETCS18P",
+        "sku": "ATELTCS18P001",
+        "stockCode": "AETCS18P",
+        "productName": "Meslek Lisesi Takım Çantası Seti - 17 Parça Full Set AETCS18P, one size",
+        "productCode": 1587773511,
+        "contentId": 1587773511,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 2949.0,
+        "lineGrossAmount": 2949.0,
+        "discount": 42.0,
+        "lineTotalDiscount": 42.0,
+        "lineSellerDiscount": 42.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7224226203",
+            "lineItemPrice": 2907.0,
+            "lineItemDiscount": 42.0,
+            "lineItemSellerDiscount": 42.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6325307814,
+        "lineId": 6325307814,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELTCS18P001",
+        "orderLineItemStatusName": "Picking",
+        "price": 2907.0,
+        "lineUnitPrice": 2907.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 2538,
+        "commission": 20,
+        "businessUnit": "Bathroom Construction & Home Improvement",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1796580781710,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1796569982372,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1796569987556,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1796570160837,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796677140000,
+    "estimatedDeliveryEndDate": 1796936340000,
+    "totalPrice": 2907.0,
+    "packageTotalPrice": 2907.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796677140000,
+    "fastDelivery": true,
+    "originShipmentDate": 1796569982362,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1796570174837,
+    "commercial": false,
+    "fastDeliveryType": "FastDelivery",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11158234939,
+    "is4P": false
+  },
+  {
+    "shipmentAddress": {
       "id": 10211141596,
       "firstName": "ismail",
       "lastName": "can",
