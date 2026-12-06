@@ -1482,3 +1482,4 @@
 {"an": "2026-12-06T09:18", "kanal": "trendyol", "no": "11911463626", "kod": "AEESP32-30", "adet": 1, "dusum": {"AEESP32-30": 1}, "kuru": false}
 {"an": "2026-12-06T12:23", "kanal": "trendyol", "no": "11912125016", "kod": "AENANOTC", "adet": 1, "dusum": {"AENANOTC": 1}, "kuru": false}
 {"an": "2026-12-06T15:18", "kanal": "trendyol", "no": "11912869657", "kod": "AETCS18P", "adet": 1, "dusum": {"AETCS18P": 1}, "kuru": false}
+{"an": "2026-12-06T16:58", "kanal": "trendyol", "no": "11912869657", "iade": {"AETCS18P": 1}, "durum": "Cancelled", "kuru": false}
