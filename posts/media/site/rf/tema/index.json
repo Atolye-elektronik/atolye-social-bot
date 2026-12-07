@@ -1,0 +1,102 @@
+{
+  "sections": {
+    "robot_film": {
+      "type": "robot-film",
+      "settings": {}
+    },
+    "banner": {
+      "type": "showcase-banner",
+      "settings": {
+        "heading": "Arduino Eğitim Seti ve Meslek Lisesi Malzemeleri",
+        "text": "MEB müfredatına uygun Arduino kitleri, robot araba kitleri, temrin defterleri ve atölye ekipmanları — hepsi tek adreste.",
+        "rotate_count": 4,
+        "collection_1": "egitim-setleri",
+        "product_1": "arduino-uno-klon-ch340-kablolu",
+        "label_1": "Arduino ve Eğitim Setlerimiz",
+        "link_1": "shopify://collections/egitim-setleri",
+        "collection_2": "hazir-proje-setleri",
+        "product_2": "rfid-kartli-akilli-kilit-sistemi-kiti-rc522-arduino-uno-servo-motor",
+        "label_2": "Hazır Proje Setlerimiz",
+        "link_2": "shopify://collections/hazir-proje-setleri",
+        "collection_3": "defterler-ve-meslek-lisesi-setlerimiz",
+        "product_3": "temrin-defteri",
+        "label_3": "Defterler ve Meslek Lisesi Setlerimiz",
+        "link_3": "shopify://collections/defterler-ve-meslek-lisesi-setlerimiz",
+        "collection_4": "robot-araba-kitleri",
+        "product_4": "arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-demonte-robot-araba-kiti",
+        "label_4": "Robot Araba Kitlerimiz",
+        "link_4": "shopify://collections/robot-araba-kitleri"
+      }
+    },
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "kicker": "Meslek liseliler ve hobi elektronikçiler için",
+        "heading": "İlk devreni bugün kur, projen çalışsın",
+        "text": "Eğitim setleri, Arduino, sensörler ve atölye malzemeleri — hepsi MEB müfredatına uygun, hepsi tek adreste.",
+        "button_label": "Eğitim setlerini keşfet",
+        "button_link": "shopify://collections/egitim-setleri",
+        "button2_label": "Tüm ürünler",
+        "button2_link": "shopify://collections/all"
+      }
+    },
+    "categories": {
+      "type": "category-grid",
+      "blocks": {
+        "cat1": {"type": "collection", "settings": {"collection": "egitim-setleri", "description": "Sınıf ve müfredata uygun hazır setler"}},
+        "cat5": {"type": "collection", "settings": {"collection": "hazir-proje-setleri", "description": "Farklı proje kategorilerinde hazır kutudan-çık-kur setleri"}},
+        "cat2": {"type": "collection", "settings": {"collection": "elektronik", "description": "Modüller, sensörler, kartlar ve komponentler"}},
+        "cat3": {"type": "collection", "settings": {"collection": "hirdavat-malzemeleri", "description": "Atölyede lazım olan el aletlerimiz"}},
+        "cat4": {"type": "collection", "settings": {"collection": "defterler", "description": "Temrin ve Staj defterlerimiz"}}
+      },
+      "block_order": ["cat1", "cat5", "cat2", "cat3", "cat4"],
+      "disabled": true,
+      "settings": {"heading": "Ne arıyorsun?"}
+    },
+    "robot_kits": {
+      "type": "featured-products",
+      "settings": {"heading": "Hazır Proje Setleri", "collection": "hazir-proje-setleri", "limit": 10}
+    },
+    "featured": {
+      "type": "featured-products",
+      "settings": {"heading": "Öne çıkan ürünler", "collection": "tum-urunler", "limit": 10}
+    },
+    "blog": {
+      "type": "blog-preview",
+      "settings": {"heading": "Blog'dan son yazılar", "blog": "haberler", "limit": 3}
+    },
+    "trust": {
+      "type": "trust-badges",
+      "blocks": {
+        "b1": {"type": "badge", "settings": {"title": "Hızlı kargo", "text": "Saat 15:00'a kadar verilen siparişler aynı gün kargoda"}},
+        "b2": {"type": "badge", "settings": {"title": "KDV dahil fiyat", "text": "Gördüğün fiyat, ödediğin fiyat. Sürpriz yok."}},
+        "b3": {"type": "badge", "settings": {"title": "Kolay iade", "text": "14 gün içinde koşulsuz iade hakkı."}},
+        "b4": {"type": "badge", "settings": {"title": "WhatsApp destek", "text": "Set seçiminde kararsızsan yaz, birlikte bulalım."}}
+      },
+      "block_order": ["b1", "b2", "b3", "b4"],
+      "settings": {}
+    },
+    "testimonials": {"type": "testimonials", "settings": {}},
+    "bulk": {
+      "type": "bulk-orders",
+      "settings": {
+        "heading": "Öğretmen misin? Sınıfın için toplu sipariş ver",
+        "text": "Okullar ve kurslar için özel fiyatlarla eğitim seti, temrin defteri ve malzeme tedariki yapıyoruz. Sınıf mevcudunu yaz, sana özel teklif hazırlayalım.",
+        "button_label": "Teklif iste",
+        "button_link": "/pages/kurumsal-teklif-talebi"
+      }
+    },
+    "institutional": {
+      "type": "institutional-buyers",
+      "settings": {
+        "kicker": "Okullar ve Kurumlar İçin",
+        "heading": "Proforma Fatura Kesiyoruz, EKAP'a Kayıtlıyız",
+        "text": "Meslek liseleri, MESEM'ler ve kamu kurumları için temrinlik malzeme, eğitim seti ve atölye ekipmanı tedarik ediyoruz. Kurumunuzun satın alma sürecine uygun proforma fatura düzenleyebiliyoruz.",
+        "show_ekap": true,
+        "button_link": "https://wa.me/905468253210?text=Merhaba%2C%20kurumumuz%20i%C3%A7in%20proforma%20fatura%20almak%20istiyoruz.%20Temrinlik%20malzeme%20/%20e%C4%9Fitim%20seti%20al%C4%B1m%C4%B1%20yapmak%20istiyoruz%2C%20EKAP%20kayd%C4%B1n%C4%B1z%20var%20m%C4%B1%20diye%20de%20teyit%20almak%20istedim.",
+        "button_label": "WhatsApp'tan Proforma İste"
+      }
+    }
+  },
+  "order": ["robot_film", "banner", "hero", "categories", "robot_kits", "testimonials", "featured", "blog", "trust", "bulk", "institutional"]
+}
