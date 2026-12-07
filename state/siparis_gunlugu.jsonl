@@ -1487,3 +1487,5 @@
 {"an": "2026-12-06T18:13", "kanal": "hepsiburada", "no": "4325037097", "kod": "AE3-6VMTR4", "adet": 1, "dusum": {"AE3-6VMTR": 4}, "kuru": false}
 {"an": "2026-12-06T19:23", "kanal": "trendyol", "no": "11913980038", "kod": "AE2WDEKRBT", "adet": 1, "dusum": {"AET2WDRBT-P": 1, "AEBBKUCUK": 1, "AEUNOR3": 1, "AEHCSR04": 1, "AESG90": 1, "AEL298N": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
 {"an": "2026-12-06T19:53", "kanal": "trendyol", "no": "11914100775", "kod": "AE9VPILSKT1", "adet": 3, "dusum": {"AE9VPILSKT1": 3}, "kuru": false}
+{"an": "2026-12-07T00:39", "kanal": "trendyol", "no": "11914173628", "kod": "AEJK2040DE", "adet": 1, "dusum": {"AEJK2040DE": 1}, "kuru": false}
+{"an": "2026-12-07T00:39", "kanal": "hepsiburada", "no": "4191700288", "kod": "AEACDMMR", "adet": 2, "dusum": {"AEACDMMR": 2}, "kuru": false}
