@@ -163,7 +163,7 @@
   var frames = new Array(COUNT);
   // Klibin durağan ilk 82 karesinden yalnız her 4.'sü yüklenir (dosya sayısı az); eksik kare yerine en yakını çizilir.
   function has(i) { return i >= 82 || i % 4 === 0; }
-  function url(i) { return BASE.replace('{set}', set).replace('{n}', String(i + 1).padStart(3, '0')) + (set === 'm' ? (sec.dataset.mparam || '') : ''); }
+  function url(i) { return BASE.replace('SET', set).replace('NNN', String(i + 1).padStart(3, '0')) + (set === 'm' ? (sec.dataset.mparam || '') : ''); }
   function nearest(i) {
     if (frames[i]) return frames[i];
     for (var d = 1; d < COUNT; d++) { if (frames[i - d]) return frames[i - d]; if (frames[i + d]) return frames[i + d]; }

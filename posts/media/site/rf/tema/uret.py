@@ -13,7 +13,7 @@ URUN = {  # anahtar: (handle, onizleme fiyati)
 }
 
 # ---- 1) yerel onizleme
-on = s.replace("@@FRAMES@@", "frames/{set}/f{n}.webp").replace("@@MPARAM@@", "").replace("@@POSTER@@", "frames/d/f001.webp").replace("@@POSTER_M@@", "frames/m/f001.webp")
+on = s.replace("@@FRAMES@@", "frames/SET/fNNN.webp").replace("@@MPARAM@@", "").replace("@@POSTER@@", "frames/d/f001.webp").replace("@@POSTER_M@@", "frames/m/f001.webp")
 for k, (h, f) in URUN.items():
     on = on.replace(f"@@PRICE_{k}@@", f).replace(f"@@URL_{k}@@", f"https://atolyeelektronik.com/products/{h}")
 on = on.replace('href="/collections/', 'href="https://atolyeelektronik.com/collections/')
@@ -35,8 +35,8 @@ open(os.path.join(D, "index.html"), "w", encoding="utf-8").write(sayfa)
 li = s
 li = li.replace("@@FRAMES@@", "{{ section.settings.frame_base | escape }}")
 li = li.replace("@@MPARAM@@", "?width=640")
-li = li.replace("@@POSTER_M@@", "{{ section.settings.frame_base | replace: '{n}', '001' | escape }}?width=640")
-li = li.replace("@@POSTER@@", "{{ section.settings.frame_base | replace: '{n}', '001' | escape }}")
+li = li.replace("@@POSTER_M@@", "{{ section.settings.frame_base | replace: 'NNN', '001' | escape }}?width=640")
+li = li.replace("@@POSTER@@", "{{ section.settings.frame_base | replace: 'NNN', '001' | escape }}")
 on_ek = []
 for k, (h, f) in URUN.items():
     var = "rf_" + k.lower()
@@ -54,8 +54,8 @@ li += """
   "tag": "div",
   "class": "rf-wrap",
   "settings": [
-    {"type": "text", "id": "frame_base", "label": "Kare adresi ({n} = 001…193)",
-     "default": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/robot-film-d-f{n}.webp"}
+    {"type": "text", "id": "frame_base", "label": "Kare adresi (NNN = 001…193)",
+     "default": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/robot-film-d-fNNN.webp"}
   ],
   "presets": [{"name": "Robot kurulum filmi"}]
 }
