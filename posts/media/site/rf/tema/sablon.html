@@ -53,14 +53,14 @@
   .rf{--rf-ink:var(--ink,#17204D);--rf-soft:var(--ink-soft,#4A5378);--rf-paper:var(--paper,#fff);--rf-tint:var(--paper-tint,#F4F6FE);--rf-line:var(--line,#E3E7F4);--rf-acc:var(--wire-yellow,#FFC53D);
     --rf-display:var(--font-display,"Space Grotesk",sans-serif);--rf-body:var(--font-body,"IBM Plex Sans",sans-serif);--rf-mono:"IBM Plex Mono",ui-monospace,monospace;
     position:relative;height:400svh;background:var(--rf-paper);color:var(--rf-ink)}
-  .rf__pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;
+  .rf__pin{position:sticky;top:var(--rf-top,0px);height:calc(100svh - var(--rf-top,0px));overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;
     gap:clamp(16px,3vw,48px);max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
-  .rf__film{grid-column:2;grid-row:1;position:relative;justify-self:center;height:min(84svh,52vw);aspect-ratio:1000/1044}
+  .rf__film{grid-column:2;grid-row:1;position:relative;justify-self:center;height:min(calc((100svh - var(--rf-top,0px)) * .88),52vw);aspect-ratio:1000/1044}
   .rf__canvas,.rf__poster{position:absolute;inset:0;width:100%;height:100%;display:block}
   .rf__poster{object-fit:contain}
   .rf__film{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 5%,#000 95%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(180deg,transparent,#000 5%,#000 95%,transparent);mask-composite:intersect}
   html.rf-js .rf__poster{visibility:hidden}
-  .rf__copy{grid-column:1;grid-row:1;position:relative;height:min(84svh,640px)}
+  .rf__copy{grid-column:1;grid-row:1;position:relative;height:min(calc((100svh - var(--rf-top,0px)) * .88),640px)}
   .rf__panel{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:16px}
   html.rf-js .rf__panel{opacity:0;visibility:hidden;will-change:opacity,transform}
   html.rf-js .rf__panel--intro{opacity:1;visibility:visible}
@@ -102,7 +102,7 @@
   @media (max-width:799px){
     .rf{height:360svh}
     .rf__pin{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding:12px 20px 18px;gap:6px}
-    .rf__film{grid-column:1;grid-row:1;height:auto;width:min(100%,52svh);margin-top:8px}
+    .rf__film{grid-column:1;grid-row:1;height:auto;width:min(100%,calc((100svh - var(--rf-top,0px)) * .52));margin-top:8px}
     .rf__copy{grid-column:1;grid-row:2;height:100%}
     .rf__panel{justify-content:flex-start;gap:10px;padding-top:4px}
     .rf__title{font-size:clamp(28px,8.4vw,38px)}
@@ -216,9 +216,21 @@
   var BUILD = [0.20, 0.70];
 
   var target = 0, shown = 0, lastP = -1;
+  // Temanın yapışkan üst menüsü varsa sahne onun altına sabitlenir (menü filmi örtmesin).
+  var topOff = -1;
+  function headerOff() {
+    var h = document.querySelector('.sticky-top-group, .shopify-section-header-sticky, header[data-sticky], .header--sticky');
+    if (!h) return 0;
+    var ps = getComputedStyle(h).position;
+    if (ps !== 'sticky' && ps !== 'fixed') return 0;
+    var b = h.getBoundingClientRect();
+    return b.top > 1 ? 0 : Math.max(0, Math.min(Math.round(b.bottom), Math.round(window.innerHeight * 0.25)));
+  }
   function progress() {
+    var t = headerOff();
+    if (t !== topOff) { topOff = t; sec.style.setProperty('--rf-top', t + 'px'); }
     var r = sec.getBoundingClientRect(), vh = window.innerHeight;
-    return { p: clamp(-r.top / Math.max(1, r.height - vh), 0, 1), on: r.bottom > 0 && r.top < vh };
+    return { p: clamp((t - r.top) / Math.max(1, r.height - (vh - t)), 0, 1), on: r.bottom > 0 && r.top < vh };
   }
   function render(p) {
     for (var k = 0; k < panels.length; k++) {
