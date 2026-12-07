@@ -139,7 +139,7 @@
       "dueDate": "2026-12-08T18:30:00",
       "barcode": "62955542059268",
       "packageNumber": "5554205926",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Karaosman mahallesi 465 sokak No:12 KARAOSMAN ADAPAZARI Sakarya",
       "recipientName": "Eyüp Eker",
       "shippingCountryCode": "TR",
@@ -385,6 +385,136 @@
       "isCargoChangable": true,
       "customerName": "Furkan Düzgün",
       "estimatedArrivalDate": "2026-12-10T16:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b171d74-6545-8bbc-194f-41fa06060606",
+      "status": "Open",
+      "customerId": "d8333121-7fe3-46bd-a970-80506ed8ba73",
+      "orderDate": "2026-12-07T23:56:19",
+      "dueDate": "2026-12-08T18:30:00",
+      "barcode": "62755543210275",
+      "packageNumber": "5554321027",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "ANTALYA-KONYAALTI HepsiJET, Hurma Mah. 214 Sok. A blok No:18AA Konyaaltı Antalya HURMA KONYAALTI ANTALYA",
+      "recipientName": "yavuz sarıdede",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "HURMA",
+      "shippingTown": "KONYAALTI",
+      "shippingCity": "Antalya",
+      "email": "4703248713_5554321027@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Yavuz SARIDEDE ",
+      "billingAddress": "Bayındır Mah. Pınar cad. Coşkun Apt. No:39/a BAYINDIR MURATPAŞA Antalya",
+      "billingCity": "Antalya",
+      "billingTown": "MURATPAŞA",
+      "billingDistrict": "BAYINDIR",
+      "billingPostalCode": "07030",
+      "billingCountryCode": "TR",
+      "taxOffice": "Üçkapilar ",
+      "taxNumber": "51262802062",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 798.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b171d73-3a6f-a8f5-7606-103e06060606",
+          "listingId": "a9dfa0c7-24f9-4bfc-bbda-3d564e4bd0db",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RJBSZ6",
+          "merchantSku": "AERADARPS",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 798.15
+          },
+          "vat": 133.02,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 798.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 169.02
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 140.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 140.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 939
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 939
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Radar ve Akıllı Çöp Kutusu Proje Kiti (HC-SR04 + SG90 Servo + Arduino Uno) - Şemalı ve Kodlu",
+          "orderNumber": "4703248713",
+          "orderDate": "2026-12-07T23:56:19",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600186",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003256450791.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Yavuz SARIDEDE",
+      "estimatedArrivalDate": "2026-12-10T17:30:00Z",
       "totalDeci": 1,
       "warehouse": {
         "shippingModel": "Standard",
