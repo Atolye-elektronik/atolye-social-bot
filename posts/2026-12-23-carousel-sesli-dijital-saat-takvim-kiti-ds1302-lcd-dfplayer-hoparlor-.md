@@ -1,6 +1,6 @@
 ---
 platforms: [instagram, facebook, threads]
-media: [posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/01-kapak.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/02-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/03-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/04-kapanis.jpg]
+media: [posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/01-kapak.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/02-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/03-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/04-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/05-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/06-urun.jpg, posts/media/carousel/2026-12-23-carousel-sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-/07-kapanis.jpg]
 publish_at: 2026-12-23 19:10
 ---
 Arduino uyumlu, taktığın gibi çalışır 🔌

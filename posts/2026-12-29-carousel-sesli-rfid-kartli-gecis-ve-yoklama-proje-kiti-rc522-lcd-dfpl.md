@@ -1,6 +1,6 @@
 ---
 platforms: [instagram, facebook, threads]
-media: [posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/01-kapak.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/02-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/03-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/04-kapanis.jpg]
+media: [posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/01-kapak.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/02-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/03-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/04-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/05-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/06-urun.jpg, posts/media/carousel/2026-12-29-carousel-sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfpl/07-kapanis.jpg]
 publish_at: 2026-12-29 19:10
 ---
 Projeni tamamlayan parça burada 🔌

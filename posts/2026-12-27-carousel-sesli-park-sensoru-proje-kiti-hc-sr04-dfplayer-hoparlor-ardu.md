@@ -1,6 +1,6 @@
 ---
 platforms: [instagram, facebook, threads]
-media: [posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/01-kapak.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/02-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/03-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/04-kapanis.jpg]
+media: [posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/01-kapak.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/02-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/03-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/04-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/05-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/06-urun.jpg, posts/media/carousel/2026-12-27-carousel-sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-ardu/07-kapanis.jpg]
 publish_at: 2026-12-27 19:10
 ---
 Arduino uyumlu, taktığın gibi çalışır 🔌
