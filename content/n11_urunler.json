@@ -3130,5 +3130,27 @@
    "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/urun-foto/sesli/AEDFPSET-dfp-ust-kare.jpg",
    "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/urun-foto/sesli/AEDFPSET-hoparlor-arka-kare.jpg"
   ]
+ },
+ {
+  "tyStokKodu": "AEDFPUNOSET",
+  "stokKodu": "AEDFPUNOSET-N11",
+  "barkod": "2920000600537",
+  "ad": "Uno R3 + DFPlayer Mini MP3 + 3W 8Ω Hoparlör Seti - Sesli Proje Başlangıç Seti (Breadboard + Jumper)",
+  "aciklama": "<p><strong>Arduino ile ses projelerine hazır başlangıç!</strong> Uno R3 uyumlu kart, DFPlayer Mini MP3 modülü, 3W 8Ω hoparlör ve bağlantı malzemeleri tek pakette. Micro SD karttaki MP3 dosyalarını Arduino'dan komutla çalarsınız: konuşan robot, sesli alarm, okul zili, müzik kutusu.</p><h3>Pakette Neler Var?</h3><ul>\n<li>Uno R3 uyumlu geliştirme kartı (CH340, USB kablo dahil)</li>\n<li>DFPlayer Mini MP3 Çalar Modülü</li>\n<li>3W 8Ω Hoparlör (çap 7,5 cm, mıknatıs çapı 3 cm)</li>\n<li>1 kΩ direnç (DFPlayer RX hattı için)</li>\n<li>Orta boy breadboard</li>\n<li>Erkek-Erkek Jumper Kablo (40'lı, 20 cm)</li>\n</ul><p><strong>Önemli:</strong> Set <strong>Micro SD kart ile çalışır</strong>; MP3 dosyaları karttan okunur. Micro SD kart sete dahil değildir — 32 GB'a kadar, FAT32 biçimli herhangi bir kart kullanabilirsiniz.</p><h3>Bağlantı ve Kod</h3><ul>\n<li>DFPlayer VCC→5V, GND→GND; Arduino D11 → 1 kΩ → DFPlayer RX; DFPlayer TX → D10; hoparlör SPK_1/SPK_2.</li>\n<li>Bağlantı şeması ve derlenip test edilmiş hazır kod: parça çal, ileri/geri, ses aç/kıs, 1–9 numaralı parçayı seç.</li>\n<li>Kütüphane: DFRobotDFPlayerMini.</li>\n</ul><p><em>Not: Geliştirme kartı boş gelir.</em></p>",
+  "kategoriId": 1132100,
+  "tyKategori": "Elektronik Devre Elemanı",
+  "fiyat": 879,
+  "stok": 8,
+  "desi": 1,
+  "kdv": 20,
+  "buybox": false,
+  "tyFiyat": 959.0,
+  "gorseller": [
+   "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/urun-foto/sesli/AEDFPUNOSET-kare.jpg",
+   "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/sema/dfplayer-uno-seti-py.jpg",
+   "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/urun-foto/sesli/AEDFPSET-set-kare.jpg",
+   "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/urun-foto/sesli/AEDFPSET-dfp-ust-kare.jpg",
+   "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/629e98898e05fd00d488b57c5aceccd0362a83cb/posts/media/urun-foto/sesli/AEDFPSET-hoparlor-arka-kare.jpg"
+  ]
  }
 ]
