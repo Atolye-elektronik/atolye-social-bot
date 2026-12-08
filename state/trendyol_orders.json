@@ -1,1 +1,186 @@
-[]
+[
+  {
+    "shipmentAddress": {
+      "id": 10223676906,
+      "firstName": "Ömer ",
+      "lastName": "Adalı",
+      "company": "",
+      "address1": "yeni mah. tütüncüler cad. no 3/2 ",
+      "address2": "",
+      "city": "Çanakkale",
+      "cityCode": 17,
+      "district": "Yenice",
+      "districtId": 344,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "17000",
+      "countryCode": "TR",
+      "neighborhoodId": 23466,
+      "neighborhood": "Yeni Mah",
+      "phone": null,
+      "fullAddress": "yeni mah. tütüncüler cad. no 3/2     Yenice Çanakkale",
+      "fullName": "Ömer  Adalı"
+    },
+    "orderNumber": "11918701406",
+    "paymentMethod": "Kredi Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 1239.0,
+    "packageGrossAmount": 1239.0,
+    "totalDiscount": 0.0,
+    "packageSellerDiscount": 0.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 0.0,
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10223676905,
+      "firstName": "Ömer ",
+      "lastName": "Adalı",
+      "company": "",
+      "address1": "yeni mah. tütüncüler cad. no 3/2 ",
+      "address2": "",
+      "city": "Çanakkale",
+      "cityCode": 17,
+      "district": "Yenice",
+      "districtId": 344,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "17000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 23466,
+      "neighborhood": "Yeni Mah",
+      "phone": null,
+      "fullAddress": "yeni mah. tütüncüler cad. no 3/2     Yenice Çanakkale",
+      "fullName": "Ömer  Adalı"
+    },
+    "customerFirstName": "Ömer ",
+    "customerEmail": "pf+mr8j6mx5@trendyolmail.com",
+    "customerId": 14485015,
+    "supplierId": 0,
+    "customerLastName": "Adalı",
+    "id": 4426485172,
+    "channelId": 1,
+    "shipmentPackageId": 4426485172,
+    "cargoTrackingNumber": 7330039896385653,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEIRRAK",
+        "sku": "ATELIRRAK0001",
+        "stockCode": "AEIRRAK",
+        "productName": "IR Kumandalı Robot Araba Kiti (2WD + Arduino + Motor Sürücü + Kumanda) - Jumper Kablo Hediyeli AEIRRAK, one size",
+        "productCode": 1650825149,
+        "contentId": 1650825149,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 1239.0,
+        "lineGrossAmount": 1239.0,
+        "discount": 0.0,
+        "lineTotalDiscount": 0.0,
+        "lineSellerDiscount": 0.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7232859558",
+            "lineItemPrice": 1239.0,
+            "lineItemDiscount": 0.0,
+            "lineItemSellerDiscount": 0.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6332786064,
+        "lineId": 6332786064,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELIRRAK0001",
+        "orderLineItemStatusName": "Picking",
+        "price": 1239.0,
+        "lineUnitPrice": 1239.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "SameDayShipping"
+          },
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 4391,
+        "commission": 20,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1796722228866,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1796711430057,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1796711433549,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1796711677886,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1796763540000,
+    "estimatedDeliveryEndDate": 1797022740000,
+    "totalPrice": 1239.0,
+    "packageTotalPrice": 1239.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1796763540000,
+    "fastDelivery": true,
+    "originShipmentDate": 1796711430052,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1796711724124,
+    "commercial": false,
+    "fastDeliveryType": "SameDayShipping",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11164295347,
+    "is4P": false
+  }
+]
