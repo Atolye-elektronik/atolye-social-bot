@@ -2,28 +2,28 @@
   "newOrderItems": [],
   "packages": [
     {
-      "id": "6b183a08-3360-7066-ff7b-7a1606060606",
+      "id": "6b19583b-473f-0cea-f4c3-cc1c06060606",
       "status": "Open",
-      "customerId": "15d850ee-18ca-4f94-afac-4797cfc37578",
-      "orderDate": "2026-12-08T20:10:30",
-      "dueDate": "2026-12-09T18:30:00",
-      "barcode": "62955546809643",
-      "packageNumber": "5554680964",
+      "customerId": "63ed0012-7ef0-40f1-b7b1-76df860e72dc",
+      "orderDate": "2026-12-09T16:31:38",
+      "dueDate": "2026-12-10T18:30:00",
+      "barcode": "62955550252125",
+      "packageNumber": "5555025212",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "Benli Sk. Kardelen Apartmanı No:31 Kat: -2 Daire :1 BADEMLİK KEÇİÖREN Ankara",
-      "recipientName": "Adem Kaya",
+      "shippingAddressDetail": "ahimesut mah. 1903. Cad. 16/8 Ahi Mesut ETİMESGUT Ankara",
+      "recipientName": "ahmet hamdi alsat",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "BADEMLİK",
-      "shippingTown": "KEÇİÖREN",
+      "shippingDistrict": "Ahi Mesut",
+      "shippingTown": "ETİMESGUT",
       "shippingCity": "Ankara",
-      "email": "4268957009_5554680964@hepsifatura.com",
+      "email": "4161561442_5555025212@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "Adem Kaya",
-      "billingAddress": "Benli Sk. Kardelen Apartmanı No:31 Kat: -2 Daire :1 BADEMLİK KEÇİÖREN Ankara",
+      "companyName": "ahmet hamdi alsat",
+      "billingAddress": "ahimesut mah. 1903. Cad. 16/8 Ahi Mesut ETİMESGUT Ankara",
       "billingCity": "Ankara",
-      "billingTown": "KEÇİÖREN",
-      "billingDistrict": "BADEMLİK",
-      "billingPostalCode": "06300",
+      "billingTown": "ETİMESGUT",
+      "billingDistrict": "Ahi Mesut",
+      "billingPostalCode": "06794",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -32,37 +32,37 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 483.65
+        "amount": 177.65
       },
       "items": [
         {
-          "lineItemId": "6b183a07-5513-1da1-5d0b-078606060606",
-          "listingId": "be5f31a6-4571-4720-a486-1c8c81f84571",
+          "lineItemId": "6b19583b-bd39-4aef-aba6-78a406060606",
+          "listingId": "d9f1dcb0-a496-42a5-ae17-38ee8b01661f",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV0000EUUQKK",
-          "merchantSku": "AESG905",
+          "hbSku": "HBCV00000PLEY2",
+          "merchantSku": "AEACDMMR2",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 483.65
+            "amount": 177.65
           },
-          "vat": 80.61,
+          "vat": 29.61,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 483.65
+            "amount": 177.65
           },
           "commission": {
             "currency": "TRY",
-            "amount": 102.42
+            "amount": 37.61999
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 85.35
+            "amount": 31.35
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 85.35
+            "amount": 31.35
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -74,11 +74,11 @@
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 569
+            "amount": 209
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 569
+            "amount": 209
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -90,13 +90,13 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "Atölye Elektronik 5 Adet SG90 Servo Motor 9gr 180 Derece",
-          "orderNumber": "4268957009",
-          "orderDate": "2026-12-08T20:10:30",
+          "productName": "Cnl Ac 220V 2000W Motor Hız Kontrol Kartı Dimmer",
+          "orderNumber": "4161561442",
+          "orderDate": "2026-12-09T16:31:38",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
-          "gtip": "",
+          "gtip": "950300870000",
           "weight": 0,
           "vatRate": 20,
           "warehouse": {
@@ -109,7 +109,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "ATELSG9000055",
+          "productBarcode": "0000000CNL576",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -118,81 +118,81 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001754821286.jpg",
-          "deci": 0.5
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/121/{size}/110000071106017.jpg",
+          "deci": 1
         }
       ],
       "isCargoChangable": true,
-      "customerName": "adem kaya",
-      "estimatedArrivalDate": "2026-12-11T15:30:00Z",
-      "totalDeci": 0.5,
+      "customerName": "AHMET HAMDİ ALSAT",
+      "estimatedArrivalDate": "2026-12-15T15:30:00Z",
+      "totalDeci": 1,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
     },
     {
-      "id": "6b184704-3c65-e8ba-1813-151b06060606",
+      "id": "6b19a52a-d131-57fb-0a42-211c06060606",
       "status": "Open",
-      "customerId": "ccfc2550-1b01-4164-9937-6abbb73a0046",
-      "orderDate": "2026-12-08T21:05:55",
-      "dueDate": "2026-12-09T18:30:00",
-      "barcode": "62755547012778",
-      "packageNumber": "5554701277",
+      "customerId": "6f0c972e-0298-45f1-bb1b-0336c5e675cb",
+      "orderDate": "2026-12-09T21:59:53",
+      "dueDate": "2026-12-10T18:30:00",
+      "barcode": "62955551288987",
+      "packageNumber": "5555128898",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "Meşeli Sk. No:11J Lila Rose Sitesi E2 KIRKPINAR HASANPAŞA SAPANCA Sakarya",
-      "recipientName": "Duygu Yedekçi",
+      "shippingAddressDetail": "çamlıca mahallesi 1582 sokak meltem sitesi kat1 no 1 B blok ÇAMLICA BUCAK Burdur",
+      "recipientName": "rabia mete",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "KIRKPINAR HASANPAŞA",
-      "shippingTown": "SAPANCA",
-      "shippingCity": "Sakarya",
-      "email": "4086611314_5554701277@hepsifatura.com",
+      "shippingDistrict": "ÇAMLICA",
+      "shippingTown": "BUCAK",
+      "shippingCity": "Burdur",
+      "email": "4269611605_5555128898@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "TRIA FOCUS İNSAN KAYNAKLARI YÖNETİM DANIŞMANLIK LİMİTED ŞİRKETİ ",
-      "billingAddress": "ARABACIALANI MAH. ÇARK CAD. HILLORIA A B C BLOK NO:310/1 İÇ KAPI NO: 127 SERDİVAN SAKARYA\n\n ARABACIALANI SERDİVAN Sakarya",
-      "billingCity": "Sakarya",
-      "billingTown": "SERDİVAN",
-      "billingDistrict": "ARABACIALANI",
-      "billingPostalCode": "54050",
+      "companyName": "rabia mete",
+      "billingAddress": "çamlıca mahallesi 1582 sokak meltem sitesi kat1 no 1 B blok ÇAMLICA BUCAK Burdur",
+      "billingCity": "Burdur",
+      "billingTown": "BUCAK",
+      "billingDistrict": "ÇAMLICA",
+      "billingPostalCode": "15300",
       "billingCountryCode": "TR",
-      "taxOffice": "ALİ FUAT CEBESOY",
-      "taxNumber": "8591534066",
+      "taxOffice": null,
+      "taxNumber": "",
       "identityNo": "11111111111",
       "shippingTotalPrice": null,
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 1352.15
+        "amount": 1105.65
       },
       "items": [
         {
-          "lineItemId": "6b184703-4665-1975-872e-3fab06060606",
-          "listingId": "6199077c-97a2-42ee-a6f1-d4de25a86803",
+          "lineItemId": "6b19a52a-c75c-145e-1a1c-e64a06060606",
+          "listingId": "5abc1eac-4e06-4956-a1ea-fa6b1a7a3e1f",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV0000RNCB8T",
-          "merchantSku": "AEESP4WD-LI",
+          "hbSku": "HBCV0000HPB91L",
+          "merchantSku": "AE2WDEKRBT-LI",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 1352.15
+            "amount": 1105.65
           },
-          "vat": 225.36,
+          "vat": 184.28,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 1352.15
+            "amount": 1105.65
           },
           "commission": {
             "currency": "TRY",
-            "amount": 288.72
+            "amount": 236.52
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 251.85
+            "amount": 208.35
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 251.85
+            "amount": 208.35
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -204,11 +204,11 @@
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 1604
+            "amount": 1314
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 1604
+            "amount": 1314
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -220,9 +220,9 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "Atölye Elektronik ESP32 Wi-Fi Kontrollü 4WD Robot Araba Kiti - 18650 Pil Yuvalı (L298N + HC-SR04 + SG90) - Jumper Kablo Hediyeli",
-          "orderNumber": "4086611314",
-          "orderDate": "2026-12-08T21:05:55",
+          "productName": "Atölye Elektronik Arduino 2WD Servolu Engelden Kaçan Robot Araba Kiti - Li-On 18650 Pil Yuvalı Set",
+          "orderNumber": "4269611605",
+          "orderDate": "2026-12-09T21:59:53",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -239,7 +239,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "2920000600353",
+          "productBarcode": "2907696815230",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -248,14 +248,144 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003413107357.jpg",
-          "deci": 3
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003291811996.jpg",
+          "deci": 2
         }
       ],
       "isCargoChangable": true,
-      "customerName": "DUYGU YEDEKÇİ",
-      "estimatedArrivalDate": "2026-12-12T16:30:00Z",
-      "totalDeci": 3,
+      "customerName": "Rabia mete",
+      "estimatedArrivalDate": "2026-12-15T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b19a596-be30-6aec-32da-18b906060606",
+      "status": "Open",
+      "customerId": "a79727f7-3027-4f82-9661-ae4c8ceb2c45",
+      "orderDate": "2026-12-09T22:01:41",
+      "dueDate": "2026-12-10T18:30:00",
+      "barcode": "62955551295668",
+      "packageNumber": "5555129566",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "3043. Sk. Musa yaşam evleri, Kat:2 Daire:5 TÜRKSAT Kablo yanı, Nitof Tıp üstü CUMHURİYET MERKEZ Edirne",
+      "recipientName": "Merve Saytaş",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "CUMHURİYET",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Edirne",
+      "email": "4484407384_5555129566@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Merve Saytaş",
+      "billingAddress": "3043. Sk. Musa yaşam evleri, Kat:2 Daire:5 TÜRKSAT Kablo yanı, Nitof Tıp üstü CUMHURİYET MERKEZ Edirne",
+      "billingCity": "Edirne",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "CUMHURİYET",
+      "billingPostalCode": "22100",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 466.65
+      },
+      "items": [
+        {
+          "lineItemId": "6b19a596-d87d-7cc0-89b3-faa406060606",
+          "listingId": "ffbc7aa6-b9cf-4161-b7e1-8c4885bef696",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000E9FFKO",
+          "merchantSku": "AEL298NMTRT",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 466.65
+          },
+          "vat": 77.78,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 466.65
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 98.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 82.34999
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 82.34999
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 548.99999
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 548.99999
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "L298N Motor Sürücü ve 2 Adet 3-6V Dc Redüktörlü Motor + Tekerlek Seti",
+          "orderNumber": "4484407384",
+          "orderDate": "2026-12-09T22:01:41",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELL298NMTRT",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001683897302.jpg",
+          "deci": 0.5
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "MERVE EREMKERE",
+      "estimatedArrivalDate": "2026-12-15T15:30:00Z",
+      "totalDeci": 0.5,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
