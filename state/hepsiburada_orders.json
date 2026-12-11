@@ -2,28 +2,28 @@
   "newOrderItems": [],
   "packages": [
     {
-      "id": "6b1acc20-4a42-50d2-2685-6b6f06060606",
+      "id": "6b1c1987-bb36-ab81-7540-b0dd06060606",
       "status": "Open",
-      "customerId": "15190189-cbe3-4f8f-91cb-dee25ddccb96",
-      "orderDate": "2026-12-10T18:58:23",
-      "dueDate": "2026-12-11T18:30:00",
-      "barcode": "62755554647013",
-      "packageNumber": "5555464701",
+      "customerId": "e98a6a31-a35e-4716-ac6e-88a2d53b1f1f",
+      "orderDate": "2026-12-11T18:40:54",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62955558205202",
+      "packageNumber": "5555820520",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "Meydan MH İbrahim Karaoğlanoğlu CD no 54 A  31200 İskenderun/Hatay, Turkey MEYDAN İSKENDERUN Hatay",
-      "recipientName": "Önder Taşyürek",
+      "shippingAddressDetail": "Ebulula Mardin Cad. No:57 Akatlar / Beşiktaş (Selçuk Hukuk Bürosu) AKAT BEŞİKTAŞ İstanbul",
+      "recipientName": "Ozan Gökce",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "MEYDAN",
-      "shippingTown": "İSKENDERUN",
-      "shippingCity": "Hatay",
-      "email": "4139940068_5555464701@hepsifatura.com",
+      "shippingDistrict": "AKAT",
+      "shippingTown": "BEŞİKTAŞ",
+      "shippingCity": "İstanbul",
+      "email": "4042733243_5555820520@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "Önder Taşyürek",
-      "billingAddress": "Sanayi sitesi 315 sk.no:38 İskenderun ÇAY İSKENDERUN Hatay",
-      "billingCity": "Hatay",
-      "billingTown": "İSKENDERUN",
-      "billingDistrict": "ÇAY",
-      "billingPostalCode": "31300",
+      "companyName": "Ozan Gökce",
+      "billingAddress": "Ebulula Mardin Cd, No:57 Akatlar - Selçuk Hukuk Bürosu LEVENT BEŞİKTAŞ İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BEŞİKTAŞ",
+      "billingDistrict": "LEVENT",
+      "billingPostalCode": "34330",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -32,37 +32,37 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 1377.65
+        "amount": 995.15
       },
       "items": [
         {
-          "lineItemId": "6b1acc1f-7429-ec20-0ea4-afca06060606",
-          "listingId": "56d6e81c-0f1b-4cb9-af58-089c21d3a5a3",
+          "lineItemId": "6b1c1986-d509-9e69-f7cb-22bd06060606",
+          "listingId": "28d4b7ea-e18d-4b82-80dc-1a959e8e9a89",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV0000P9AXW6",
-          "merchantSku": "AE4IN1ROBOT",
+          "hbSku": "HBCV0000GZW65D",
+          "merchantSku": "AEIRRAK",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 1377.65
+            "amount": 995.15
           },
-          "vat": 229.61,
+          "vat": 165.86,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 1377.65
+            "amount": 995.15
           },
           "commission": {
             "currency": "TRY",
-            "amount": 294.12
+            "amount": 213.12
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 256.35
+            "amount": 188.85
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 256.35
+            "amount": 188.85
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -74,11 +74,11 @@
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 1634
+            "amount": 1184
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 1634
+            "amount": 1184
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -90,9 +90,9 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "Atölye Elektronik 4'ü 1 Arada Robot Araba Kiti (Bluetooth + Ir Kumanda + Engelden Kaçan + Çizgi Izleyen) - Arduino Uyumlu",
-          "orderNumber": "4139940068",
-          "orderDate": "2026-12-10T18:58:23",
+          "productName": "Atölye Elektronik Ir Kumandalı Robot Araba Kiti (2WD + Arduino + Motor Sürücü + Kumanda) - Jumper Kablo Hediyeli",
+          "orderNumber": "4042733243",
+          "orderDate": "2026-12-11T18:40:54",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -109,7 +109,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "2920000600155",
+          "productBarcode": "ATELIRRAK0001",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -118,14 +118,144 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003268698510.jpg",
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003291811931.jpg",
           "deci": 1.2
         }
       ],
       "isCargoChangable": true,
-      "customerName": "Önder Taşyürek",
-      "estimatedArrivalDate": "2026-12-14T16:30:00Z",
+      "customerName": "OZAN GÖKCE",
+      "estimatedArrivalDate": "2026-12-16T15:30:00Z",
       "totalDeci": 1.2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b1c306e-4a42-50d2-2664-a25e06060606",
+      "status": "Open",
+      "customerId": "923851f2-e6df-4b1a-a46f-f08c63548ba0",
+      "orderDate": "2026-12-11T20:18:37",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62755558449376",
+      "packageNumber": "5555844937",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "390. Sk. 6/8 KUŞCAĞIZ KEÇİÖREN Ankara",
+      "recipientName": "hasan çaliskan",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KUŞCAĞIZ",
+      "shippingTown": "KEÇİÖREN",
+      "shippingCity": "Ankara",
+      "email": "4475929872_5555844937@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "hasan çaliskan",
+      "billingAddress": "390. Sk. 6/8 KUŞCAĞIZ KEÇİÖREN Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "KEÇİÖREN",
+      "billingDistrict": "KUŞCAĞIZ",
+      "billingPostalCode": "06290",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 135.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b1c306e-d226-83d0-0ceb-a2e706060606",
+          "listingId": "4e1b6870-9f09-42b5-b908-8da3cf096ad2",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000L4NJS6",
+          "merchantSku": "AEPOT10K-6",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 135.15
+          },
+          "vat": 22.52,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 135.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 28.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 23.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 23.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 10K Potansiyometre 6'lı Paket B10K Arduino Uyumlu",
+          "orderNumber": "4475929872",
+          "orderDate": "2026-12-11T20:18:37",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901880000624",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002444593340.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "hasan ÇALIŞKAN",
+      "estimatedArrivalDate": "2026-12-16T16:30:00Z",
+      "totalDeci": 1,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
