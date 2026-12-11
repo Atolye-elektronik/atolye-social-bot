@@ -1,14 +1,14 @@
 {
-  "kontrol": "2026-12-10T10:48:36.874660+00:00",
+  "kontrol": "2026-12-11T04:45:09.661600+00:00",
   "akislar": [
     {
       "dosya": "bayram.yml",
       "ad": "Resmi bayram postu (otomatik kuyruk)",
       "beklenen": "2026-12-10T05:00:00+00:00",
-      "son_basarili": "2026-12-09T18:45:52+00:00",
-      "son_kosu": "2026-12-09T18:45:52+00:00",
-      "gecikme_dk": 348,
-      "kacti": true,
+      "son_basarili": "2026-12-10T20:42:58+00:00",
+      "son_kosu": "2026-12-10T20:42:58+00:00",
+      "gecikme_dk": 1425,
+      "kacti": false,
       "hatali": false
     },
     {
@@ -16,10 +16,10 @@
       "ad": "GitLab yedek aynasi",
       "beklenen": "2026-12-10T01:00:00+00:00",
       "son_basarili": null,
-      "son_kosu": "2026-12-09T12:27:42+00:00",
-      "gecikme_dk": 588,
-      "kacti": true,
-      "hatali": false
+      "son_kosu": "2026-12-10T15:09:44+00:00",
+      "gecikme_dk": 1665,
+      "kacti": false,
+      "hatali": true
     },
     {
       "dosya": "haftalik-rapor.yml",
@@ -27,57 +27,57 @@
       "beklenen": "2026-12-07T04:30:00+00:00",
       "son_basarili": "2026-12-07T15:59:47+00:00",
       "son_kosu": "2026-12-07T15:59:47+00:00",
-      "gecikme_dk": 4698,
+      "gecikme_dk": 5775,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "pazaryeri-sync.yml",
       "ad": "Pazaryeri siparis senkronu",
-      "beklenen": "2026-12-10T08:13:00+00:00",
-      "son_basarili": "2026-12-09T20:42:34+00:00",
-      "son_kosu": "2026-12-09T20:42:34+00:00",
-      "gecikme_dk": 155,
-      "kacti": true,
+      "beklenen": "2026-12-10T20:13:00+00:00",
+      "son_basarili": "2026-12-10T22:28:00+00:00",
+      "son_kosu": "2026-12-10T22:28:00+00:00",
+      "gecikme_dk": 512,
+      "kacti": false,
       "hatali": false
     },
     {
       "dosya": "pinterest-pin.yml",
       "ad": "Pinterest gunluk pin",
-      "beklenen": "2026-12-09T18:37:00+00:00",
+      "beklenen": "2026-12-10T18:37:00+00:00",
       "son_basarili": "2026-12-10T07:50:52+00:00",
       "son_kosu": "2026-12-10T07:50:52+00:00",
-      "gecikme_dk": 971,
-      "kacti": false,
+      "gecikme_dk": 608,
+      "kacti": true,
       "hatali": false
     },
     {
       "dosya": "publish.yml",
       "ad": "Sosyal medya paylasimi",
-      "beklenen": "2026-12-10T09:00:00+00:00",
-      "son_basarili": "2026-12-10T07:01:45+00:00",
-      "son_kosu": "2026-12-10T07:01:45+00:00",
-      "gecikme_dk": 108,
-      "kacti": true,
+      "beklenen": "2026-12-10T17:30:00+00:00",
+      "son_basarili": "2026-12-11T02:22:28+00:00",
+      "son_kosu": "2026-12-11T02:22:28+00:00",
+      "gecikme_dk": 675,
+      "kacti": false,
       "hatali": false
     },
     {
       "dosya": "stok-siparis.yml",
       "ad": "Stok merkezi - siparis toplama",
-      "beklenen": "2026-12-10T10:25:00+00:00",
-      "son_basarili": "2026-12-10T07:57:54+00:00",
-      "son_kosu": "2026-12-10T07:57:54+00:00",
-      "gecikme_dk": 23,
+      "beklenen": "2026-12-11T04:20:00+00:00",
+      "son_basarili": "2026-12-11T01:20:09+00:00",
+      "son_kosu": "2026-12-11T01:20:09+00:00",
+      "gecikme_dk": 25,
       "kacti": true,
       "hatali": false
     },
     {
       "dosya": "telegram-ozet.yml",
       "ad": "Telegram gunluk ozet",
-      "beklenen": "2026-12-09T20:55:00+00:00",
-      "son_basarili": "2026-12-10T09:04:23+00:00",
-      "son_kosu": "2026-12-10T09:04:23+00:00",
-      "gecikme_dk": 833,
+      "beklenen": "2026-12-10T20:55:00+00:00",
+      "son_basarili": "2026-12-11T04:11:05+00:00",
+      "son_kosu": "2026-12-11T04:11:05+00:00",
+      "gecikme_dk": 470,
       "kacti": false,
       "hatali": false
     },
@@ -87,17 +87,17 @@
       "beklenen": "2026-12-01T04:00:00+00:00",
       "son_basarili": "2026-11-01T10:53:15+00:00",
       "son_kosu": "2026-12-01T22:03:52+00:00",
-      "gecikme_dk": 13368,
+      "gecikme_dk": 14445,
       "kacti": false,
       "hatali": true
     },
     {
       "dosya": "tiktok-zamanla.yml",
       "ad": "TikTok kuyruk zamanlama",
-      "beklenen": "2026-12-09T17:23:00+00:00",
-      "son_basarili": "2026-12-10T06:58:59+00:00",
-      "son_kosu": "2026-12-10T06:58:59+00:00",
-      "gecikme_dk": 1045,
+      "beklenen": "2026-12-10T17:23:00+00:00",
+      "son_basarili": "2026-12-10T20:54:52+00:00",
+      "son_kosu": "2026-12-10T20:54:52+00:00",
+      "gecikme_dk": 682,
       "kacti": false,
       "hatali": false
     },
@@ -105,10 +105,10 @@
       "dosya": "yeni-urun-kanca.yml",
       "ad": "Yeni urun kanca postu",
       "beklenen": "2026-12-10T05:30:00+00:00",
-      "son_basarili": "2026-12-09T19:17:25+00:00",
-      "son_kosu": "2026-12-09T19:17:25+00:00",
-      "gecikme_dk": 318,
-      "kacti": true,
+      "son_basarili": "2026-12-10T21:13:04+00:00",
+      "son_kosu": "2026-12-10T21:13:04+00:00",
+      "gecikme_dk": 1395,
+      "kacti": false,
       "hatali": false
     }
   ]
