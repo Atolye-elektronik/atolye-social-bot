@@ -300,20 +300,20 @@ def sema_engel():
 def sema_3u1(dort=False):
     if dort:
         s = Sema("4'ü 1 Arada Robot Araba Kiti", "Bluetooth + IR Kumanda + Engelden Kaçan + Çizgi İzleyen — " + ("4'lü AA" if AA else "18650") + "; tek şasi, tek kod", "AE4IN1ROBOT" if AA else "AE4IN1ROBOT-LI",
-             ["L298N: IN1→D5, IN2→D6, IN3→D9, IN4→D10.",
+             ["ENA→D5, ENB→D6 (PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D12.",
               "HC-06: TXD→D0, RXD→D1 (yüklerken çıkarın). IR OUT→D11.",
-              "HC-SR04: TRIG→A0, ECHO→A1. Servo→D3.",
+              "HC-SR04: TRIG→A0, ECHO→A1. Servo→D3 (90 derecede sensör öne baksın).",
               "Çizgi sensörü: OUT1…OUT4 → A2…A5 (S1 en sol).",
               "Mod: telefon A/C/M, kumanda OK/*/#. GND'ler ortak."])
     else:
       s = Sema("3'ü 1 Arada Robot Araba Kiti", "Bluetooth + IR Kumanda + Engelden Kaçan — " + ("4'lü AA Pil Kutusu" if AA else "18650 Pil Yuvası") + "; tek şasi, tek kod", "AE3IN1ROBOT" if AA else "AE3IN1ROBOT-LI",
-             ["L298N: IN1→D5, IN2→D6, IN3→D9, IN4→D10 (ENA/ENB jumper takılı).",
+             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D12.",
               "HC-06: TXD→D0, RXD→D1 (kod yüklerken çıkarın). IR alıcı OUT→D11.",
               "HC-SR04: TRIG→A0, ECHO→A1. SG90 servo sinyal→D3.",
               "HC-06 ve IR alıcı Arduino 5V'tan; HC-SR04 ve servo L298N 5V çıkışından beslenir. Arduino VIN pilden (" + ("6V" if AA else "7.4V") + ").",
               "Tüm GND'ler ortak olmalı. Kod yüklerken pil şalteri kapalı.",
               "Blogdaki 3'ü 1 arada kod: IR tuşuyla ya da telefondan 'A' ile otonom mod."])
-    robot_govde(s, bes_kullan=True, ek_b=(("A2", 0.06), ("A3", 0.16), ("A4", 0.26), ("A5", 0.36)) if dort else ())
+    robot_govde(s, bes_kullan=True, ek_b=(("A2", 0.06), ("A3", 0.16), ("A4", 0.26), ("A5", 0.36)) if dort else (), pwm=True, in4="D12")
     s.kutu("sr", 40, 215, 170, 95, RENK["lacivert"], "HC-SR04", "TRIG A0 · ECHO A1", pins=(("", "r", 0.35), (" ", "r", 0.65), ("5V", "l", 0.5)), font=22)
     s.kutu("bt", 40, 345, 170, 95, RENK["lacivert"], "HC-06", "TXD D0 · RXD D1", pins=(("", "r", 0.35), (" ", "r", 0.65)), font=22)
     s.kutu("ir", 40, 475, 170, 90, RENK["lacivert"], "IR ALICI", "OUT D11", pins=(("", "r", 0.5),), font=22)
