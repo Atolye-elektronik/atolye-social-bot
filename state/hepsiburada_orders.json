@@ -2,28 +2,28 @@
   "newOrderItems": [],
   "packages": [
     {
-      "id": "6b1c306e-4a42-50d2-2664-a25e06060606",
+      "id": "6b1d4145-943c-b9a1-37cf-32ac06060606",
       "status": "Open",
-      "customerId": "923851f2-e6df-4b1a-a46f-f08c63548ba0",
-      "orderDate": "2026-12-11T20:18:37",
+      "customerId": "b1af24a6-65d1-48dd-84ab-c3ff3d4ba3f4",
+      "orderDate": "2026-12-12T15:42:43",
       "dueDate": "2026-12-14T18:30:00",
-      "barcode": "62755558449376",
-      "packageNumber": "5555844937",
+      "barcode": "62755560898238",
+      "packageNumber": "5556089823",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "390. Sk. 6/8 KUŞCAĞIZ KEÇİÖREN Ankara",
-      "recipientName": "hasan çaliskan",
+      "shippingAddressDetail": "Atisan sanayi sitesi 253 cadde no 11 OSTİM OSB YENİMAHALLE Ankara",
+      "recipientName": "Savaş Hakverdi İLHAN",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "KUŞCAĞIZ",
-      "shippingTown": "KEÇİÖREN",
+      "shippingDistrict": "OSTİM OSB",
+      "shippingTown": "YENİMAHALLE",
       "shippingCity": "Ankara",
-      "email": "4475929872_5555844937@hepsifatura.com",
+      "email": "4769547223_5556089823@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "hasan çaliskan",
-      "billingAddress": "390. Sk. 6/8 KUŞCAĞIZ KEÇİÖREN Ankara",
+      "companyName": "Savaş Hakverdi İLHAN",
+      "billingAddress": "ANKARA KENTBİRLİK SİTESİ 21. BLOK NO:3 İNÖNÜ YENİMAHALLE Ankara",
       "billingCity": "Ankara",
-      "billingTown": "KEÇİÖREN",
-      "billingDistrict": "KUŞCAĞIZ",
-      "billingPostalCode": "06290",
+      "billingTown": "YENİMAHALLE",
+      "billingDistrict": "İNÖNÜ",
+      "billingPostalCode": "",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -32,53 +32,53 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 135.15
+        "amount": 1454.15
       },
       "items": [
         {
-          "lineItemId": "6b1c306e-d226-83d0-0ceb-a2e706060606",
-          "listingId": "4e1b6870-9f09-42b5-b908-8da3cf096ad2",
+          "lineItemId": "6b1d4144-2c38-d6b3-d774-b33006060606",
+          "listingId": "f38fe6ca-716e-4e21-8049-3512cd6400d5",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV0000L4NJS6",
-          "merchantSku": "AEPOT10K-6",
+          "hbSku": "HBCV0000RL9ERC",
+          "merchantSku": "AE4WD3IN1-LI",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 135.15
+            "amount": 1454.15
           },
-          "vat": 22.52,
+          "vat": 242.36,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 135.15
+            "amount": 1454.15
           },
           "commission": {
             "currency": "TRY",
-            "amount": 28.62
+            "amount": 310.32
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 23.85
+            "amount": 269.85
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 23.85
+            "amount": 269.85
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
-            "amount": 0
+            "amount": 75
           },
           "totalMerchantDiscount": {
             "currency": "TRY",
-            "amount": 0
+            "amount": 75
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 159
+            "amount": 1724
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 159
+            "amount": 1724
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -90,9 +90,9 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "Atölye Elektronik 10K Potansiyometre 6'lı Paket B10K Arduino Uyumlu",
-          "orderNumber": "4475929872",
-          "orderDate": "2026-12-11T20:18:37",
+          "productName": "Atölye Elektronik 4WD 3'ü 1 Arada Robot Araba Kiti 18650 Pil Yuvalı - Bluetooth + Ir Kumanda + Engelden Kaçan",
+          "orderNumber": "4769547223",
+          "orderDate": "2026-12-12T15:42:43",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -109,7 +109,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "2901880000624",
+          "productBarcode": "2920000600315",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -118,14 +118,14 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002444593340.jpg",
-          "deci": 1
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003337897826.jpg",
+          "deci": 3
         }
       ],
       "isCargoChangable": true,
-      "customerName": "hasan ÇALIŞKAN",
+      "customerName": "Savaş Hakverdi İLHAN",
       "estimatedArrivalDate": "2026-12-16T16:30:00Z",
-      "totalDeci": 1,
+      "totalDeci": 3,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
