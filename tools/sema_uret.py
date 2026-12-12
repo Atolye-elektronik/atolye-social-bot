@@ -191,17 +191,24 @@ ARD_X = 300   # robot semalarinda Arduino sol kenari
 L298_X = 800
 
 
-def robot_govde(s, ek_l=(), bes_kullan=False, ek_b=()):
-    """IR/BT/engel ortak iskelet: Arduino + L298N + motorlar + pil"""
-    arduino(s, x=ARD_X, pins_r=(("D5", 0.2), ("D6", 0.31), ("D9", 0.42), ("D10", 0.53)) + tuple(ek_l),
-            pins_b=(("GND", 0.5),) + tuple(ek_b))
-    l298n(s, x=L298_X, bes_kullan=bes_kullan)
+def robot_govde(s, ek_l=(), bes_kullan=False, ek_b=(), pwm=False, in4="D9"):
+    """IR/BT/engel ortak iskelet: Arduino + L298N + motorlar + pil.
+    pwm=True: ENA/ENB jumper'ları çıkarılır, hız D5/D6 PWM ile; yön IN1-4 → D4, D7, D8, D9 (BT robot kodu, 12.12)."""
+    if pwm:   # pin konumları L298N sol pinleriyle aynı hizada (düz tel)
+        arduino(s, x=ARD_X, pins_r=(("D5", 0.083), ("D4", 0.209), ("D7", 0.318), ("D8", 0.429), (in4, 0.537), ("D6", 0.663)) + tuple(ek_l),
+                pins_b=(("GND", 0.5),) + tuple(ek_b))
+    else:
+        arduino(s, x=ARD_X, pins_r=(("D5", 0.2), ("D6", 0.31), ("D9", 0.42), ("D10", 0.53)) + tuple(ek_l),
+                pins_b=(("GND", 0.5),) + tuple(ek_b))
+    l298n(s, x=L298_X, bes_kullan=bes_kullan, en_jumper=not pwm)
     motorlar(s, x=L298_X + 430)
     if AA:
         s.pil("pil", 540, 745, 280, 125, "4'lü AA Pil Kutusu (seri) = 6V", hucre=("AA", "AA", "AA", "AA"), alt="Kırmızı kablo +, siyah kablo −")
     else:
         s.pil("pil", 540, 760, 280, 110, "18650 Pil Yuvası (2'li seri) = 7.4V", alt="2 x 18650 Li-Ion (pil dahil değildir)")
-    for i, (pin, inn, renk) in enumerate((("D5", "IN1", "org"), ("D6", "IN2", "grn"), ("D9", "IN3", "blu"), ("D10", "IN4", "pur"))):
+    eslesme = ((("D5", "ENA", "pnk"), ("D4", "IN1", "org"), ("D7", "IN2", "grn"), ("D8", "IN3", "blu"), (in4, "IN4", "pur"), ("D6", "ENB", "brn")) if pwm
+               else (("D5", "IN1", "org"), ("D6", "IN2", "grn"), ("D9", "IN3", "blu"), ("D10", "IN4", "pur")))
+    for pin, inn, renk in eslesme:
         s.bagla(renk, ("ard", pin), ("l298", inn), via=[])
     # motorlar
     s.bagla("red", ("l298", "OUT1"), ("mA", ""), via=[]); s.bagla("blk", ("l298", "OUT2"), ("mA", " "), via=[])
@@ -245,14 +252,13 @@ def sema_ir():
 
 def sema_bt():
     s = Sema("Bluetooth Kontrollü Robot Araba Kiti", "2WD Şasi + Arduino UNO + L298N + HC-06 Bluetooth + " + ("4'lü AA Pil Kutusu" if AA else "18650 Pil Yuvası") + " — blogdaki hazır kodla birebir uyumludur", "AEHC06RAK" if AA else "AEHC06RAK-LI",
-             ["Kod pinleri: IN1→D5, IN2→D6, IN3→D9, IN4→D10; HC-06 TXD→D0 (RX), RXD→D1 (TX).",
-              "KOD YÜKLERKEN HC-06'nın TX/RX kablolarını çıkarın (USB ile çakışır).",
-              "HC-06 RXD 3.3V'tur: D1→RXD hattına 1kΩ + 2kΩ gerilim bölücü önerilir.",
-              "Arduino pilden VIN ile beslenir (" + ("6V" if AA else "7.4V") + "); 5V pinine güç verilmez.",
-              "ENA, ENB ve L298N 5V jumper'ları takılı kalmalı; GND'ler ortak olmalı.",
-              "Telefonda 'Arduino Bluetooth Controller' ile F/B/L/R/S komutları gönderin.",
+             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D9.",
+              "HC-06 TXD→D0 (RX), RXD→D1 (TX). Kod yüklerken bu iki kabloyu çıkarın.",
+              "Hız koddaki HIZ değeri (0-255): AA pilde ~200, 18650'de 120-150.",
+              "Arduino pilden VIN ile beslenir (" + ("6V" if AA else "7.4V") + "); L298N 5V jumper'ı takılı, GND'ler ortak.",
+              "Telefonda 'BT Car Control' uygulamasıyla F/B/L/R/S komutları gönderilir.",
               "Eşleştirme şifresi genelde 1234."])
-    robot_govde(s, ek_l=())
+    robot_govde(s, ek_l=(), pwm=True)
     s.kutu("bt", 40, 300, 170, 150, RENK["lacivert"], "", "", pins=(("VCC", "t", 0.5), ("GND", "b", 0.5), ("TXD", "r", 0.6), ("RXD", "r", 0.82)), font=26)
     s.yazi(125, 335, "HC-06", "#fff", 26, True, "middle"); s.yazi(125, 360, "Bluetooth", "#cfd8e3", 18, anchor="middle")
     # ekstra arduino pinleri
@@ -270,13 +276,12 @@ def sema_bt():
 
 def sema_engel():
     s = Sema("Engelden Kaçan Robot Araba Kiti", "2WD Şasi + Arduino UNO + L298N + HC-SR04 + SG90 Servo + " + ("4'lü AA Pil Kutusu" if AA else "18650 Pil Yuvası") + " — blogdaki kodla uyumludur", "AE2WDEKRBT" if AA else "AE2WDEKRBT-LI",
-             ["Kod pinleri: IN1→D5, IN2→D6, IN3→D9, IN4→D10; TRIG→A0, ECHO→A1; Servo→D3.",
-              "HC-SR04 ve servo, L298N'in 5V çıkışından beslenir (Arduino regülatörü yorulmaz); GND ortak.",
-              "Servo sinyal kablosu (turuncu) D3'e, kırmızı 5V'a, kahverengi GND'ye.",
+             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D12.",
+              "HC-SR04 TRIG→A0, ECHO→A1. Servo (turuncu)→D3; servo 90 derecede sensör tam öne baksın.",
+              "HC-SR04 ve servo L298N'in 5V çıkışından beslenir; L298N 5V jumper'ı takılı, GND'ler ortak.",
               "Arduino pilden VIN ile beslenir (" + ("6V" if AA else "7.4V") + "). 5V pinine güç verilmez.",
-              "ENA, ENB ve L298N 5V jumper'ları takılı kalmalı.",
-              "Kod yüklerken pil şalterini kapatın; motor ters dönerse OUT uçlarını değiştirin."])
-    robot_govde(s, bes_kullan=True)
+              "Hız koddaki ILERI/GERI/DONUS_HIZ: AA pilde ~200, 18650'de 120-150."])
+    robot_govde(s, bes_kullan=True, pwm=True, in4="D12")
     s.kutu("sr", 30, 290, 190, 140, RENK["lacivert"], "HC-SR04", "Ultrasonik", pins=(("VCC", "r", 0.2), ("TRIG", "r", 0.45), ("ECHO", "r", 0.7), ("GND", "t", 0.75)), font=22, hiza="sol")
     s.kutu("sv", 30, 520, 190, 120, RENK["lacivert"], "SG90", "Servo", pins=(("SIG", "r", 0.3), ("5V", "r", 0.55), ("GND", "r", 0.8)), font=24, hiza="sol")
     for n, o in (("A0", 0.62), ("A1", 0.72), ("D3", 0.85)):
@@ -1041,10 +1046,10 @@ def sema_genel(ad):
 def py_temizle(svg: str) -> str:
     """Pazaryeri sürümü: site adresi, IP/şifre, 'blogdaki kod', yasaklı 'bölücü', başka marka adı çıkar."""
     import re as _re
-    for a, b in [(" · atolyeelektronik.com", ""), (" — blogdaki kodla birebir uyumludur", ""), (", blogdaki kodla birebir uyumludur", ""), (" — blogdaki kodla uyumlu", ""),
+    for a, b in [(" · atolyeelektronik.com", ""), (" — blogdaki kodla birebir uyumludur", ""), (", blogdaki kodla birebir uyumludur", ""), (" — blogdaki kodla uyumludur", ""), (" — blogdaki kodla uyumlu", ""),
                  ("gerilim bölücü", "bağlantısı"), ("bölücüyle", "direnç devresiyle"), ("bölücü", "direnç devresi"),
                  ("Arduino UNO", "UNO R3"), ("Arduino Uno", "UNO R3"), ("Arduino Nano", "Nano"), ("Arduino'yu", "kartı"),
-                 (">Arduino<", ">Kontrol Kartı<"), ("Arduino ", "kart "), ("(şifre 1234 / 0000)", "(eşleşme kodu 1234 / 0000)")]:
+                 (">Arduino<", ">Kart<"), ("Arduino ", "kart "), ("(şifre 1234 / 0000)", "(eşleşme kodu 1234 / 0000)")]:
         svg = svg.replace(a, b)
     svg = _re.sub(r"\s*—\s*blog[^<]*", "", svg)
     for a, b in [("Arduino Bluetooth Controller", "Bluetooth Controller"), ("• Arduino", "• Kart"), ("Arduino'dan", "karttan"), ("Arduino'ya", "karta"), ("Arduino'nun", "kartın"), ("Arduino,", "Kart,"),
