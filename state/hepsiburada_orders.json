@@ -130,6 +130,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b1da99a-ca55-4fb5-81c0-d04e06060606",
+      "status": "Open",
+      "customerId": "52c7f23e-f74a-4fd0-95f6-9ff95c8148cf",
+      "orderDate": "2026-12-12T23:07:52",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62955562024987",
+      "packageNumber": "5556202498",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Siteler Mah. 9Eylül Cad. no 13 Mayıs sitesi C blok Kat 3 Daire 11 Aliağa  SİTELER ALİAĞA İzmir",
+      "recipientName": "Tarık Öğütçü",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SİTELER",
+      "shippingTown": "ALİAĞA",
+      "shippingCity": "İzmir",
+      "email": "4574703460_5556202498@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Tarık Öğütçü",
+      "billingAddress": "Siteler Mah. 9Eylül Cad. no 13 Mayıs sitesi C blok Kat 3 Daire 11 Aliağa  SİTELER ALİAĞA İzmir",
+      "billingCity": "İzmir",
+      "billingTown": "ALİAĞA",
+      "billingDistrict": "SİTELER",
+      "billingPostalCode": "35800",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 209
+      },
+      "items": [
+        {
+          "lineItemId": "6b1da999-7429-ec20-0e08-f39806060606",
+          "listingId": "d9f1dcb0-a496-42a5-ae17-38ee8b01661f",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00000PLEY2",
+          "merchantSku": "AEACDMMR2",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "vat": 34.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 37.61999
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Cnl Ac 220V 2000W Motor Hız Kontrol Kartı Dimmer",
+          "orderNumber": "4574703460",
+          "orderDate": "2026-12-12T23:07:52",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "950300870000",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0000000CNL576",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/121/{size}/110000071106017.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Tarık Öğütçü",
+      "estimatedArrivalDate": "2026-12-16T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
