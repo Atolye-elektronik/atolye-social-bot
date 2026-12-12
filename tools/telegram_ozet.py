@@ -54,7 +54,7 @@ IDX_KAPALI = ("shipped", "cargo", "transit", "deliver", "cancel", "return", "ref
 
 
 def acik_mi(o):
-    d = str(o.get("durum") or "").lower()
+    d = siparis._kucuk(o.get("durum"))
     # "unfulfilled" icinde "fulfil" gectigi icin once bunlara bakiyoruz (aksi halde
     # Shopify'in kargolanmamis siparisi "kapali" sayiliyordu).
     if any(a in d for a in ACIK_ZORLA):
@@ -144,7 +144,7 @@ def metin_kargo():
         sat.append("\n<b>%s (%d)</b>" % (KANAL_AD.get(k, k), len(liste)))
         for o in sorted(liste, key=lambda x: str(x.get("tarih")))[:20]:
             t = siparis._zaman(o.get("tarih"))
-            d = str(o.get("durum") or "").lower()
+            d = siparis._kucuk(o.get("durum"))
             aciklama = DURUM_AD.get(d, o.get("durum") or "")
             sat.append("• %s %s — %s <i>(%s)</i>" % (t.strftime("%d.%m") if t else "", o.get("no"),
                                                      kalem_metni(o)[:70], aciklama))

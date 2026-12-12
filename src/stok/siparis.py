@@ -65,9 +65,15 @@ KANAL_KOD = _kanal_kod()
 IPTAL ={"cancelled", "canceled", "iptal", "returned", "unsupplied", "undelivered", "iade"}
 
 
+def _kucuk(s):
+    """13.12.2026: Turkce buyuk 'İ' Python lower() ile 'i' + birlesik nokta (U+0307) oluyor; Pazarama
+    'İptal Edildi' durumu 'iptal' ile eslesmiyor, iptal siparis Telegram'da 'kargoya verilmedi' kaliyordu."""
+    return str(s or "").replace("İ", "i").lower().replace("\u0307", "")
+
+
 def _iptal_mi(durum):
     """15.09.2026: HB kalem durumu "CancelledByCustomer" gibi bilesik geliyor; tam eslesme kaciriyordu."""
-    s = str(durum or "").lower()
+    s = _kucuk(durum)
     return s in IPTAL or "cancel" in s
 
 
@@ -87,7 +93,7 @@ def _kalemler(o):
             for x in L:
                 if not isinstance(x, dict):
                     continue
-                durum = str(_ilk(x, "orderLineItemStatusName", "status", "lineStatus", vars="") or "").lower()
+                durum = _kucuk(_ilk(x, "orderLineItemStatusName", "status", "lineStatus", vars=""))
                 if _iptal_mi(durum):
                     continue
                 # 06.10.2026: Pazarama kalemde kodu ic nesnede veriyor (product.stockCode / product.code);
@@ -239,7 +245,7 @@ def _pazarama_durum(o):
     """07.10.2026: Pazarama ust 'orderStatus' kargolandiktan sonra da 3 (alindi) kaliyor; gercek durum
     kalemlerde (orderItemStatusName: 'Siparisiniz Kargoya Verildi' vb.). Telegram 624556031'i kargolanmis
     oldugu halde 'verilmedi' gosteriyordu; iptal de bu yuzden hic algilanmiyordu."""
-    adlar = [str(it.get("orderItemStatusName") or "").lower() for it in (o.get("items") or [])]
+    adlar = [_kucuk(it.get("orderItemStatusName")) for it in (o.get("items") or [])]
     if not adlar:
         return _ilk(o, "orderStatus", "status")
     if all("iptal" in a for a in adlar):
@@ -331,12 +337,12 @@ def topla_pttavm(gun=14):
     out = []
     for no, o in tum.items():
         U = o.get("siparisUrunler") or []
-        durumlar = [str(u.get("siparisDurumu") or "").lower() for u in U]
+        durumlar = [_kucuk(u.get("siparisDurumu")) for u in U]
         if any("odeme" in d for d in durumlar):
             continue                                   # odemesi beklenen: sonraki turda gelir
         iptal = bool(durumlar) and all("iptal" in d or "iade" in d or _iptal_mi(d) for d in durumlar)
         kl = [{"kod": u.get("urunBarkod") or u.get("variantBarkod"), "barkod": None, "adet": int(u.get("toplamIslemAdedi") or 1)}
-              for u in U if not ("iptal" in str(u.get("siparisDurumu")).lower() or "iade" in str(u.get("siparisDurumu")).lower())]
+              for u in U if not ("iptal" in _kucuk(u.get("siparisDurumu")) or "iade" in _kucuk(u.get("siparisDurumu")))]
         out.append({"no": no, "tarih": o.get("islemTarihi"), "durum": "iptal" if iptal else ",".join(sorted(set(durumlar))),
                     "kalemler": kl, "tutar": round(sum(float(u.get("kdvDahilToplamTutar") or 0) for u in U), 2),
                     "musteri": ""})
