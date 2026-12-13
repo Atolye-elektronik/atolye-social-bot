@@ -33,7 +33,7 @@
             ["void", "kw", " loop() {"], ["  RtcDateTime", "ty", " an = Rtc.GetDateTime();"],
             ["  lcd", "", ".setCursor(0, 0);"], ["  lcd", "", ".print(an.Hour()); lcd.print(':');"], ["  lcd", "", ".print(an.Minute());"], ["  delay", "fn", "(1000);"], ["}", "", ""]],
     "vurgu_satir": 8, "alt_kod1": "Kütüphane hazır, sen sadece pinleri yaz.", "alt_kod2": "Sırrı tek satırda: Rtc.GetDateTime()",
-    "sonuc": [["rtc", 1.3], ["lcd", 2.2]], "olcum": ["10:17:01", "31/10/2026"], "alt_sonuc": "Saat ve tarih saniye saniye ekranda.",
+    "sonuc": [["rtc", 1.3], ["lcd", 2.2]], "olcum": ["Saat + tarih", "Pil yedekli"], "alt_sonuc": "Saat ve tarih saniye saniye ekranda.",
     "urun_adi": "Dijital Saat & Takvim Projesi Kiti",
     "maddeler": ["Arduino Uno R3 + DS1302 (pil dahil) + 16x2 LCD", "A4 renkli şema kutuda, lehim yok", "Kod ve Türkçe anlatım QR kodda"],
     "youtube_title": "Arduino ile Dijital Saat ve Takvim - DS1302 + LCD | Arduino Proje 02",

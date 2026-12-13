@@ -36,15 +36,9 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 
 
 def indir(url: str) -> bytes:
-    import time
-    for deneme in range(4):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                return r.read()
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or deneme == 3:
-                raise
-            time.sleep(15 * (deneme + 1))
+    """Shopify mağaza uç noktaları urllib'i 429 ile kesiyor; curl sorunsuz."""
+    r = subprocess.run(["curl", "-sfL", "--retry", "3", "-A", UA["User-Agent"], url], capture_output=True, check=True)
+    return r.stdout
 
 
 def canli_fiyat(handle: str):
