@@ -75,7 +75,7 @@ _REHBER = [
     ("Temrin defteri ve iş dosyası rehberi: " + _SITE + "temrin-defteri-is-dosyasi-nereden-alinir",
      ("defter", "temrin", "is dosyasi", "staj")),
     ("Arduino setlerinin karşılaştırması: " + _SITE + "arduino-baslangic-seti-nereden-alinir",
-     ("46 parca", "56 parca", "88 parca", "baslangic seti", "egitim seti", "proje seti", "ileri seviye")),
+     ("46 parca", "56 parca", "88 parca", "46 56 88", "arduino seti", "baslangic seti", "egitim seti", "proje seti", "ileri seviye")),
     ("Hangi robot kitini seçmeli? " + _SITE + "arduino-robot-kiti-nereden-alinir",
      ("robot", "sasi", "2wd", "4wd")),
     ("Hangi proje kitini seçmeli? " + _SITE + "arduino-proje-kiti-nereden-alinir",
