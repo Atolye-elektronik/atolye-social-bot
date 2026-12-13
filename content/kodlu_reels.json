@@ -1,0 +1,42 @@
+{
+  "01": {
+    "slug": "sicaklik-nem", "handle": "sicaklik-nem-izleme-ekran-kiti-dht11-lcd-arduino", "fiyat_beklenen": "669 TL",
+    "sema": "sema_dht", "ino": "sicaklik_nem.ino", "zorluk": 1,
+    "kaynak_video": "D:/Masaustu/URUN-VIDEOLARI/sicaklik-nem-25sn-pazaryeri.mp4", "kirp_y": 590,
+    "kesitler": {"hook": [19.2, 3.0], "mont": [3.0, 3.6], "dht": [16.0, 1.4], "lcd": [22.6, 2.2]},
+    "hook": "Odanın sıcaklığını <em>ekrana</em> yazdır.", "alt_hook": "Arduino ile 2 dakikada kurulur, lehim yok.",
+    "cipler": ["Arduino Uno R3", "DHT11", "16x2 LCD (I2C)", "Jumper kablo"], "alt_mont": "Kart, sensör, ekran ve kablolar kutuda.",
+    "kablo_baslik": "5 kablo",
+    "kablolar": [[["org"], "DHT11 DATA ucu D7 pinine."], [["blu", "grn"], "LCD SDA A4, SCL A5 pinine."], [["red", "blk"], "5V ve GND ortak hatta. Bitti."]],
+    "kod": [["#include", "kw", " <DHT.h>"], ["#include", "kw", " <LiquidCrystal_I2C.h>"], ["", "", ""],
+            ["DHT", "ty", " dht(7, DHT11);          // DATA → D7"], ["LiquidCrystal_I2C", "ty", " lcd(0x27, 16, 2);"], ["", "", ""],
+            ["void", "kw", " loop() {"], ["  float", "kw", " sicaklik = dht.readTemperature();"], ["  float", "kw", " nem = dht.readHumidity();"],
+            ["  lcd", "", ".setCursor(0, 0); lcd.print(sicaklik);"], ["  lcd", "", ".setCursor(0, 1); lcd.print(nem);"], ["  delay", "fn", "(2000);"], ["}", "", ""]],
+    "vurgu_satir": 7, "alt_kod1": "Kütüphane hazır, sen sadece pini yaz.", "alt_kod2": "Sırrı tek satırda: dht.readTemperature()",
+    "sonuc": [["dht", 1.4], ["lcd", 2.2]], "olcum": ["23,5 °C", "%51 nem"], "alt_sonuc": "Sıcaklık ve nem her 2 saniyede ekranda.",
+    "urun_adi": "Sıcaklık-Nem İzleme Ekran Kiti",
+    "maddeler": ["Arduino Uno R3 + DHT11 + 16x2 LCD (I2C)", "A4 renkli şema kutuda, lehim yok", "Kod ve Türkçe anlatım QR kodda"],
+    "youtube_title": "Arduino ile Sıcaklık ve Nem Ölçme - DHT11 + LCD | Arduino Proje 01",
+    "aciklama": "(01 yayında: posts/2026-12-14-video-kodlu-01-sicaklik-nem.md)"
+  },
+  "02": {
+    "slug": "dijital-saat", "handle": "dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino", "fiyat_beklenen": "659 TL",
+    "sema": "sema_rtc", "ino": "dijital_saat.ino", "zorluk": 1,
+    "kaynak_video": "D:/Masaustu/URUN-VIDEOLARI/takvim-saat-25sn-pazaryeri.mp4", "kirp_y": 590,
+    "kesitler": {"hook": [0.3, 3.0], "mont": [3.6, 3.6], "rtc": [11.6, 1.3], "lcd": [18.2, 2.3]},
+    "hook": "Kendi <em>dijital saatini</em> yap.", "alt_hook": "Elektrik kesilse bile saati unutmaz.",
+    "cipler": ["Arduino Uno R3", "DS1302 RTC + pil", "16x2 LCD (I2C)", "Jumper kablo"], "alt_mont": "Kart, saat modülü, ekran ve kablolar kutuda.",
+    "kablo_baslik": "7 kablo",
+    "kablolar": [[["org", "cyan", "pnk"], "DS1302: DAT D4, CLK D5, RST D2."], [["blu", "grn"], "LCD SDA A4, SCL A5 pinine."], [["red", "blk"], "5V ve GND ortak hatta. Bitti."]],
+    "kod": [["#include", "kw", " <RtcDS1302.h>"], ["#include", "kw", " <LiquidCrystal_I2C.h>"], ["", "", ""],
+            ["ThreeWire", "ty", " tel(4, 5, 2);   // DAT, CLK, RST"], ["RtcDS1302<ThreeWire>", "ty", " Rtc(tel);"], ["LiquidCrystal_I2C", "ty", " lcd(0x27, 16, 2);"], ["", "", ""],
+            ["void", "kw", " loop() {"], ["  RtcDateTime", "ty", " an = Rtc.GetDateTime();"],
+            ["  lcd", "", ".setCursor(0, 0);"], ["  lcd", "", ".print(an.Hour()); lcd.print(':');"], ["  lcd", "", ".print(an.Minute());"], ["  delay", "fn", "(1000);"], ["}", "", ""]],
+    "vurgu_satir": 8, "alt_kod1": "Kütüphane hazır, sen sadece pinleri yaz.", "alt_kod2": "Sırrı tek satırda: Rtc.GetDateTime()",
+    "sonuc": [["rtc", 1.3], ["lcd", 2.2]], "olcum": ["10:17:01", "31/10/2026"], "alt_sonuc": "Saat ve tarih saniye saniye ekranda.",
+    "urun_adi": "Dijital Saat & Takvim Projesi Kiti",
+    "maddeler": ["Arduino Uno R3 + DS1302 (pil dahil) + 16x2 LCD", "A4 renkli şema kutuda, lehim yok", "Kod ve Türkçe anlatım QR kodda"],
+    "youtube_title": "Arduino ile Dijital Saat ve Takvim - DS1302 + LCD | Arduino Proje 02",
+    "aciklama": "Kendi dijital saatini yap. Elektrik kesilse bile saati unutmaz. ⏰\n\nArduino Proje serisinin 2. bölümü. Gerekenler: Arduino Uno R3, DS1302 gerçek zamanlı saat modülü (pili dahil), 16x2 LCD (I2C), jumper kablo.\n\nBağlantı: DS1302 DAT → D4, CLK → D5, RST → D2 · LCD SDA → A4, SCL → A5 · 5V ve GND ortak hat.\n\nDS1302 kendi pilinden beslenen bir saat çipidir; Arduino kapansa da zamanı saymaya devam eder. Kodda Rtc.GetDateTime() o anki saati ve tarihi okur, LCD her saniye yenilenir. İlk yüklemede kod saati bilgisayardan alır. Lehim yok.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 Dijital Saat & Takvim Projesi Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino\n\nSıradaki bölüm: yakında 🔧\n\n#arduino #arduinoprojeleri #elektronik #ds1302 #kodlama #atolyeelektronik #Shorts"
+  }
+}
