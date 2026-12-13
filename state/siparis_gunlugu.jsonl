@@ -1572,3 +1572,5 @@
 {"an": "2026-12-13T19:41", "kanal": "trendyol", "no": "11939248179", "kod": "AEL298NMTRT", "adet": 2, "dusum": {"AEL298N": 2, "AE3-6VMTR": 4}, "kuru": false}
 {"an": "2026-12-13T19:41", "kanal": "hepsiburada", "no": "4094006733", "kod": "AEACDMMR", "adet": 1, "dusum": {"AEACDMMR": 1}, "kuru": false}
 {"an": "2026-12-13T20:41", "kanal": "shopify", "no": "#1109", "kod": "AE4WDHC06-LI", "adet": 1, "dusum": {"AET4WDRBT": 1, "AEPY18650": 1, "AEHC06BT": 1, "AEUNOR3": 1, "AEL298N": 1, "AEJK2040DE": 1, "AEBBKUCUK": 1}, "kuru": false}
+{"an": "2026-12-13T21:11", "kanal": "shopify", "no": "#1110", "kod": "AE4IN1ROBOT", "adet": 1, "dusum": {"AET2WDRBT-P": 1, "AEBBKUCUK": 1, "AEUNOR3": 1, "AEL298N": 1, "AEHC06BT": 1, "AEIRKMND": 1, "AEHCSR04": 1, "AESG90": 1, "AEJK2040DE": 1, "AEJK2040": 1, "AECIZGI4": 1}, "kuru": false}
+{"an": "2026-12-13T21:11", "kanal": "idefix", "no": "IDE6b1f05e8cecfb", "kod": "AEDFPSET", "adet": 1, "dusum": {"AEDFPLAYER": 1, "AEHOP3W8": 1}, "kuru": false}
