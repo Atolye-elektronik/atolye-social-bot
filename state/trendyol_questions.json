@@ -1,22 +1,7 @@
 {
-  "content": [
-    {
-      "creationDate": 1797156680795,
-      "customerId": 161720909,
-      "id": 474583766,
-      "imageUrl": "https://cdn.dsmcdn.com//ty1703/prod/QC_ENRICHMENT/20250701/12/9e1a4e40-f107-3b13-8560-9144f61f7afa/1_org_zoom.jpg",
-      "productName": "18650 Lityum Iyon Pil Batarya Yuvası Ikili Seri Bağlatı Şarj Kiti",
-      "public": false,
-      "showUserName": false,
-      "status": "WAITING_FOR_ANSWER",
-      "text": "bu hafta satışlarım azdı, trend takiipçi favori aratıp bakınca durgunluğumu geçirdim",
-      "userName": "",
-      "webUrl": "https://www.trendyol.com/ty/ty-p-97001130?merchantId=1258869",
-      "productMainId": "AB 0281"
-    }
-  ],
+  "content": [],
   "page": 0,
   "size": 50,
-  "totalElements": 1,
-  "totalPages": 1
+  "totalElements": 0,
+  "totalPages": 0
 }
