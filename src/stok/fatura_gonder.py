@@ -31,7 +31,7 @@ import smtplib
 import time
 import uuid
 from email.message import EmailMessage
-from email.utils import formataddr, make_msgid
+from email.utils import formataddr, formatdate, make_msgid
 
 import requests
 
@@ -131,6 +131,7 @@ def mesaj_kur(o, pdf, alici, gonderen, guncel=False):
     m["To"] = alici
     m["Reply-To"] = gonderen
     m["Message-ID"] = make_msgid(domain=gonderen.split("@")[-1])
+    m["Date"] = formatdate(localtime=True)
     duz = (
         "%s\n\n#%s numaralı siparişinizin %s ektedir.\n\n"
         "Faturanıza dilediğiniz zaman sipariş sayfanızdan da ulaşabilirsiniz:\n%s\n"
