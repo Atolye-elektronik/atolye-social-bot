@@ -235,8 +235,8 @@ def stok_bas_idefix(hedef, kuru=True):
     gonderilen = {i["barcode"] for i in items}
     try:
         v_id = os.environ["IDEFIX_SATICI_ID"]
-        for pg in range(10):
-            pr = ix.get(f"/pim/pool/{v_id}/list", page=pg, size=100).json().get("products") or []
+        for pg in range(1, 10):
+            pr = ix.get(f"/pim/pool/{v_id}/list", page=pg, limit=100).json().get("products") or []
             for x in pr:
                 kod, bar = x.get("vendorStockCode") or "", x.get("barcode")
                 if kod in istek and bar and bar not in gonderilen and not (kod in bk and bk[kod].get("ean")):
