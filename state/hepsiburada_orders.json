@@ -9,7 +9,7 @@
       "dueDate": "2026-12-14T18:30:00",
       "barcode": "62755560898238",
       "packageNumber": "5556089823",
-      "cargoCompany": "hepsiJET",
+      "cargoCompany": "Sürat Kargo",
       "shippingAddressDetail": "Atisan sanayi sitesi 253 cadde no 11 OSTİM OSB YENİMAHALLE Ankara",
       "recipientName": "Savaş Hakverdi İLHAN",
       "shippingCountryCode": "TR",
@@ -399,7 +399,7 @@
       "dueDate": "2026-12-14T18:30:00",
       "barcode": "62755562749352",
       "packageNumber": "5556274935",
-      "cargoCompany": "hepsiJET",
+      "cargoCompany": "Sürat Kargo",
       "shippingAddressDetail": "19 Mayıs Mahallesi, Gülay Sokak No:4, Suadiye Sitesi B Blok Daire 6 19 MAYIS KADIKÖY İstanbul",
       "recipientName": "Mert Kaya",
       "shippingCountryCode": "TR",
@@ -645,6 +645,266 @@
       "isCargoChangable": true,
       "customerName": "Ahmet Rasim Terziakın",
       "estimatedArrivalDate": "2026-12-16T16:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b1ee275-a95a-6d57-b698-417806060606",
+      "status": "Open",
+      "customerId": "99a62389-7a37-4b26-b502-a5ac5d145249",
+      "orderDate": "2026-12-13T21:22:43",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62755564540597",
+      "packageNumber": "5556454059",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Arap Hasan Mahallesi 235.Sokak no.77 M.sezer apartmanı kat 8 daire 25 Karabağlar/İzmir ARAP HASAN KARABAĞLAR İzmir",
+      "recipientName": "Yade Sezer",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ARAP HASAN",
+      "shippingTown": "KARABAĞLAR",
+      "shippingCity": "İzmir",
+      "email": "4423046012_5556454059@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Yade SEZER",
+      "billingAddress": "Yaşar Kemal Mahallesi 6000.sokak doğa sitesi doğa apartmani c1 blok kat 1 daire 11     Karabağlar/İZMİR  Limontepe toki YAŞAR KEMAL KARABAĞLAR İzmir",
+      "billingCity": "İzmir",
+      "billingTown": "KARABAĞLAR",
+      "billingDistrict": "YAŞAR KEMAL",
+      "billingPostalCode": "35120",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1377.64
+      },
+      "items": [
+        {
+          "lineItemId": "6b1ee274-ca55-4fb5-81ff-a0a206060606",
+          "listingId": "56d6e81c-0f1b-4cb9-af58-089c21d3a5a3",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000P9AXW6",
+          "merchantSku": "AE4IN1ROBOT",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1377.64
+          },
+          "vat": 229.61,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1377.64
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 294.12
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 256.36
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 256.36
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1634
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1634
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 4'ü 1 Arada Robot Araba Kiti (Bluetooth + Ir Kumanda + Engelden Kaçan + Çizgi Izleyen) - Arduino Uyumlu",
+          "orderNumber": "4423046012",
+          "orderDate": "2026-12-13T21:22:43",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600155",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003268698510.jpg",
+          "deci": 1.2
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Yade Sezer",
+      "estimatedArrivalDate": "2026-12-16T16:30:00Z",
+      "totalDeci": 1.2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b1eef45-6849-eb79-5880-709b06060606",
+      "status": "Open",
+      "customerId": "3ecce540-d1a5-4697-a28d-7967a577bf08",
+      "orderDate": "2026-12-13T22:17:24",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62955564815532",
+      "packageNumber": "5556481553",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "kültür caddesi GÜVENDI Sk. no 1 A SARIYER KAYNAŞLI Düzce",
+      "recipientName": "çetin güvendi",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SARIYER",
+      "shippingTown": "KAYNAŞLI",
+      "shippingCity": "Düzce",
+      "email": "4094006733_5556481553@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "çetin güvendi",
+      "billingAddress": "GÜVENDI Sk. SARIYER KAYNAŞLI Düzce",
+      "billingCity": "Düzce",
+      "billingTown": "KAYNAŞLI",
+      "billingDistrict": "SARIYER",
+      "billingPostalCode": "81900",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 209
+      },
+      "items": [
+        {
+          "lineItemId": "6b1eef44-215b-909a-0422-f39106060606",
+          "listingId": "d9f1dcb0-a496-42a5-ae17-38ee8b01661f",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00000PLEY2",
+          "merchantSku": "AEACDMMR2",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "vat": 34.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 37.61999
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 209
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Cnl Ac 220V 2000W Motor Hız Kontrol Kartı Dimmer",
+          "orderNumber": "4094006733",
+          "orderDate": "2026-12-13T22:17:24",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "950300870000",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0000000CNL576",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/121/{size}/110000071106017.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "çetin Güvendi",
+      "estimatedArrivalDate": "2026-12-17T15:30:00Z",
       "totalDeci": 1,
       "warehouse": {
         "shippingModel": "Standard",

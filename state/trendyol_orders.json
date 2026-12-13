@@ -1,6 +1,200 @@
 [
   {
     "shipmentAddress": {
+      "id": 10258741789,
+      "firstName": "Zeynep",
+      "lastName": "Tunç",
+      "company": "",
+      "address1": "coruh mah. gazi mehmet yazici sok. 9A01 kat 2 daire 15 (hastane ustu carfursa karsisi)",
+      "address2": "",
+      "city": "Artvin",
+      "cityCode": 8,
+      "district": "Yusufeli",
+      "districtId": 197,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "08000",
+      "countryCode": "TR",
+      "neighborhoodId": 116476,
+      "neighborhood": "Çoruh Mah",
+      "phone": null,
+      "fullAddress": "coruh mah. gazi mehmet yazici sok. 9A01 kat 2 daire 15 (hastane ustu carfursa karsisi)     Yusufeli Artvin",
+      "fullName": "Zeynep Tunç"
+    },
+    "orderNumber": "11939248179",
+    "paymentMethod": "Banka Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 1034.0,
+    "packageGrossAmount": 1034.0,
+    "totalDiscount": 40.0,
+    "packageSellerDiscount": 40.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 40.0,
+    "discountDisplays": [
+      {
+        "displayName": " Mağazasını Takip Ettin, Kuponun Hazır! 🧑‍🤝‍🧑🌟",
+        "discountAmount": 40
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10258741781,
+      "firstName": "Zeynep",
+      "lastName": "Tunç",
+      "company": "",
+      "address1": "coruh mah. gazi mehmet yazici sok. 9A01 kat 2 daire 15 (hastane ustu carfursa karsisi)",
+      "address2": "",
+      "city": "Artvin",
+      "cityCode": 8,
+      "district": "Yusufeli",
+      "districtId": 197,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "08000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 116476,
+      "neighborhood": "Çoruh Mah",
+      "phone": null,
+      "fullAddress": "coruh mah. gazi mehmet yazici sok. 9A01 kat 2 daire 15 (hastane ustu carfursa karsisi)     Yusufeli Artvin",
+      "fullName": "Zeynep Tunç"
+    },
+    "customerFirstName": "Zeynep",
+    "customerEmail": "pf+mrlk4n6v@trendyolmail.com",
+    "customerId": 81553627,
+    "supplierId": 0,
+    "customerLastName": "Tunç",
+    "id": 4443277124,
+    "channelId": 1,
+    "shipmentPackageId": 4443277124,
+    "cargoTrackingNumber": 7330040061931506,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Trendyol Express Marketplace",
+    "lines": [
+      {
+        "quantity": 2,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEL298NMTRT",
+        "sku": "ATELL298NMTRT",
+        "stockCode": "AEL298NMTRT",
+        "productName": "L298N Motor Sürücü ve 2 adet 3-6V DC Redüktörlü Motor + Tekerlek Seti AEL298NMTRT, one size",
+        "productCode": 1589546868,
+        "contentId": 1589546868,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 517.0,
+        "lineGrossAmount": 517.0,
+        "discount": 20.0,
+        "lineTotalDiscount": 20.0,
+        "lineSellerDiscount": 20.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7259323476",
+            "lineItemPrice": 497.0,
+            "lineItemDiscount": 20.0,
+            "lineItemSellerDiscount": 20.0,
+            "lineItemTyDiscount": 0.0
+          },
+          {
+            "lineItemId": "7259323475",
+            "lineItemPrice": 497.0,
+            "lineItemDiscount": 20.0,
+            "lineItemSellerDiscount": 20.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6355470867,
+        "lineId": 6355470867,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELL298NMTRT",
+        "orderLineItemStatusName": "Picking",
+        "price": 497.0,
+        "lineUnitPrice": 497.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 3094,
+        "commission": 12,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1797200050806,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1797189282159,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1797189287447,
+        "status": "Created"
+      },
+      {
+        "createdDate": 1797189703553,
+        "status": "Picking"
+      }
+    ],
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1797281940000,
+    "estimatedDeliveryEndDate": 1797713940000,
+    "totalPrice": 994.0,
+    "packageTotalPrice": 994.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1797281999999,
+    "fastDelivery": true,
+    "originShipmentDate": 1797189282151,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1797189721339,
+    "commercial": false,
+    "fastDeliveryType": "FastDelivery",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11182881852,
+    "is4P": false
+  },
+  {
+    "shipmentAddress": {
       "id": 10255120210,
       "firstName": "serdar",
       "lastName": "Çakırsemerci",
