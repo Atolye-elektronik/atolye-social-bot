@@ -260,6 +260,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b1de054-9d67-e56e-b87a-e00f06060606",
+      "status": "Open",
+      "customerId": "ac9ea17d-1ef4-4886-8739-b48ed54cf671",
+      "orderDate": "2026-12-13T03:01:21",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62955562365741",
+      "packageNumber": "5556236574",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "505/1 sokak uygun rezidans a blok kat 3 daire 9  KADINLAR DENİZİ KUŞADASI Aydın",
+      "recipientName": "mert can manavak",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KADINLAR DENİZİ",
+      "shippingTown": "KUŞADASI",
+      "shippingCity": "Aydın",
+      "email": "4651920304_5556236574@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "mert can manavak",
+      "billingAddress": "505/1 sokak uygun rezidans a blok kat 3 daire 9  KADINLAR DENİZİ KUŞADASI Aydın",
+      "billingCity": "Aydın",
+      "billingTown": "KUŞADASI",
+      "billingDistrict": "KADINLAR DENİZİ",
+      "billingPostalCode": "09400",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 305.14999
+      },
+      "items": [
+        {
+          "lineItemId": "6b1de052-b035-4c9e-a176-2ea006060606",
+          "listingId": "8be24673-889d-446a-bfa4-10461f2772da",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EUARTF",
+          "merchantSku": "ATELJKEE20403",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 305.14999
+          },
+          "vat": 50.86,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 305.14999
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 64.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 53.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 53.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 359
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 359
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 20CM Jumper Kablo Seti 40'lı - 3'lü Kablo Seti Çok Renkli Bağlantı Elemanları (1x Dişi Erkek / 1x Dişi Dişi / 1x Erkek Erkek)",
+          "orderNumber": "4651920304",
+          "orderDate": "2026-12-13T03:01:21",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELJKEE20403",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001753319286.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Mert can Manavak",
+      "estimatedArrivalDate": "2026-12-16T15:30:00Z",
+      "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
