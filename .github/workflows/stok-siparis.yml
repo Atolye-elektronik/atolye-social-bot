@@ -101,11 +101,22 @@ jobs:
         continue-on-error: true
         run: python -m stok.havale_indirim --uygula
 
+      # 13.12.2026: siparise "Fatura (PDF)" (custom.fatura) yuklenince musteriye PDF ekli
+      # e-posta + siparis sayfasinda "Faturayi indir" linki (src/stok/fatura_gonder.py).
+      - name: Fatura e-postalari
+        continue-on-error: true
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: python -m stok.fatura_gonder --gonder
+
       - name: Durumu kaydet
         run: |
           git config user.name "stok-bot"
           git config user.email "stok-bot@users.noreply.github.com"
-          git add state/siparis_gorulen.json state/siparis_gunlugu.jsonl state/stok_dagitim.json state/siparis_iade.json state/havale_indirim.json 2>/dev/null || true
+          git add state/siparis_gorulen.json state/siparis_gunlugu.jsonl state/stok_dagitim.json state/siparis_iade.json state/havale_indirim.json state/fatura_gonderilen.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "stok: siparis dusumu $(date -u +%Y-%m-%dT%H:%M)"
           # 24.11.2026: calisma agacinda baska degisen dosya varken "pull --rebase" reddediliyor,
           # push da "fetch first" ile dusuyordu -> siparis_gorulen.json kaybolup ayni siparisler
