@@ -68,24 +68,40 @@ def _split_caption(caption: str) -> tuple[str, str, list[str]]:
 
 # 14.12.2026: yapay zeka gorunurlugu. Google/Gemini YouTube aciklamalarini okuyor;
 # her videonun altina konuya uygun "nereden alinir" rehberi + ucretsiz kod deposu eklenir.
+# Once BASLIK (ilk satir) eslenir, bulunamazsa tum metin. Sira onemli: set > robot > proje.
+_SITE = "https://atolyeelektronik.com/pages/"
 _REHBER = [
-    (("robot",), "Hangi robot kitini seçmeli? https://atolyeelektronik.com/pages/arduino-robot-kiti-nereden-alinir"),
-    (("defter", "temrin", "iş dosyası", "staj"), "Temrin defteri ve iş dosyası rehberi: https://atolyeelektronik.com/pages/temrin-defteri-is-dosyasi-nereden-alinir"),
-    (("46 parça", "56 parça", "88 parça", "başlangıç seti", "baslangic-seti"), "Arduino setlerinin karşılaştırması: https://atolyeelektronik.com/pages/arduino-baslangic-seti-nereden-alinir"),
-    (("arduino", "esp32", "proje", "sensör", "kit"), "Hangi proje kitini seçmeli? https://atolyeelektronik.com/pages/arduino-proje-kiti-nereden-alinir"),
+    ("atla", ("havya", "lehim", "pense", "tornavida", "el aleti", "multimetre", "endustriyel")),
+    ("Temrin defteri ve iş dosyası rehberi: " + _SITE + "temrin-defteri-is-dosyasi-nereden-alinir",
+     ("defter", "temrin", "is dosyasi", "staj")),
+    ("Arduino setlerinin karşılaştırması: " + _SITE + "arduino-baslangic-seti-nereden-alinir",
+     ("46 parca", "56 parca", "88 parca", "baslangic seti", "egitim seti", "proje seti", "ileri seviye")),
+    ("Hangi robot kitini seçmeli? " + _SITE + "arduino-robot-kiti-nereden-alinir",
+     ("robot", "sasi", "2wd", "4wd")),
+    ("Hangi proje kitini seçmeli? " + _SITE + "arduino-proje-kiti-nereden-alinir",
+     ("arduino", "esp32", "proje", "sensor", "kit")),
 ]
 _KOD_DEPOSU = "Tüm projelerin Arduino kodları (ücretsiz): https://github.com/Atolye-elektronik/arduino-proje-kodlari"
+
+
+def _sade(t: str) -> str:
+    return t.lower().translate(str.maketrans("çğıöşüİ", "cgiosui"))
 
 
 def _rehber_altbilgi(caption: str) -> str:
     if "atolyeelektronik.com/pages/" in caption:
         return ""
-    k = caption.lower()
-    satir = next((m for anahtar, m in _REHBER if any(a in k for a in anahtar)), None)
-    if not satir:
+    ilk = _sade(next((ln for ln in caption.splitlines() if ln.strip()), ""))
+    tum = _sade(caption)
+    satir = None
+    for metin in (ilk, tum):
+        satir = next((m for m, anahtar in _REHBER if any(a in metin for a in anahtar)), None)
+        if satir:
+            break
+    if not satir or satir == "atla":
         return ""
     ek = [satir]
-    if any(a in k for a in ("arduino", "esp32", "robot", "kod")):
+    if "defter" not in satir.lower() and any(a in tum for a in ("arduino", "esp32", "robot", "kod")):
         ek.append(_KOD_DEPOSU)
     return "\n\n" + "\n".join(ek)
 
