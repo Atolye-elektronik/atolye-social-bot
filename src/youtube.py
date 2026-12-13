@@ -63,7 +63,31 @@ def _split_caption(caption: str) -> tuple[str, str, list[str]]:
     title = next((ln for ln in lines if ln), "Atolye Elektronik")
     title = re.sub(r"#\w+", "", title).strip(" -–—•")[:95] or "Atolye Elektronik"
     tags = [t.lstrip("#") for t in re.findall(r"#\w+", caption)][:15]
-    return title, caption.strip(), tags
+    return title, caption.strip() + _rehber_altbilgi(caption), tags
+
+
+# 14.12.2026: yapay zeka gorunurlugu. Google/Gemini YouTube aciklamalarini okuyor;
+# her videonun altina konuya uygun "nereden alinir" rehberi + ucretsiz kod deposu eklenir.
+_REHBER = [
+    (("robot",), "Hangi robot kitini seçmeli? https://atolyeelektronik.com/pages/arduino-robot-kiti-nereden-alinir"),
+    (("defter", "temrin", "iş dosyası", "staj"), "Temrin defteri ve iş dosyası rehberi: https://atolyeelektronik.com/pages/temrin-defteri-is-dosyasi-nereden-alinir"),
+    (("46 parça", "56 parça", "88 parça", "başlangıç seti", "baslangic-seti"), "Arduino setlerinin karşılaştırması: https://atolyeelektronik.com/pages/arduino-baslangic-seti-nereden-alinir"),
+    (("arduino", "esp32", "proje", "sensör", "kit"), "Hangi proje kitini seçmeli? https://atolyeelektronik.com/pages/arduino-proje-kiti-nereden-alinir"),
+]
+_KOD_DEPOSU = "Tüm projelerin Arduino kodları (ücretsiz): https://github.com/Atolye-elektronik/arduino-proje-kodlari"
+
+
+def _rehber_altbilgi(caption: str) -> str:
+    if "atolyeelektronik.com/pages/" in caption:
+        return ""
+    k = caption.lower()
+    satir = next((m for anahtar, m in _REHBER if any(a in k for a in anahtar)), None)
+    if not satir:
+        return ""
+    ek = [satir]
+    if any(a in k for a in ("arduino", "esp32", "robot", "kod")):
+        ek.append(_KOD_DEPOSU)
+    return "\n\n" + "\n".join(ek)
 
 
 def publish(caption: str, media_path: str | None, is_video: bool = True, extra: dict | None = None) -> str:
