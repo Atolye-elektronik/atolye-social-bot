@@ -1,0 +1,24 @@
+name: YouTube aciklama guncelle (tek seferlik)
+on:
+  workflow_dispatch:
+    inputs:
+      uygula:
+        description: "Gercekten guncelle (false = sadece listele)"
+        type: boolean
+        default: false
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Aciklamalari guncelle
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+        run: python tools/youtube_aciklama_guncelle.py ${{ inputs.uygula && '--uygula' || '' }}
