@@ -95,11 +95,17 @@ jobs:
             python -m stok.siparis --kuru
           fi
 
+      # 13.12.2026: sitede Havale/EFT ("Money Order") ile verilip odemesi bekleyen
+      # siparislere %2 indirim (src/stok/havale_indirim.py). Hata stok isini durdurmasin.
+      - name: Havale/EFT %2 indirimi
+        continue-on-error: true
+        run: python -m stok.havale_indirim --uygula
+
       - name: Durumu kaydet
         run: |
           git config user.name "stok-bot"
           git config user.email "stok-bot@users.noreply.github.com"
-          git add state/siparis_gorulen.json state/siparis_gunlugu.jsonl state/stok_dagitim.json state/siparis_iade.json 2>/dev/null || true
+          git add state/siparis_gorulen.json state/siparis_gunlugu.jsonl state/stok_dagitim.json state/siparis_iade.json state/havale_indirim.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "stok: siparis dusumu $(date -u +%Y-%m-%dT%H:%M)"
           # 24.11.2026: calisma agacinda baska degisen dosya varken "pull --rebase" reddediliyor,
           # push da "fetch first" ile dusuyordu -> siparis_gorulen.json kaybolup ayni siparisler
