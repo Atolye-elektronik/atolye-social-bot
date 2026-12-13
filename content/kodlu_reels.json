@@ -1,42 +1,650 @@
 {
-  "01": {
-    "slug": "sicaklik-nem", "handle": "sicaklik-nem-izleme-ekran-kiti-dht11-lcd-arduino", "fiyat_beklenen": "669 TL",
-    "sema": "sema_dht", "ino": "sicaklik_nem.ino", "zorluk": 1,
-    "kaynak_video": "D:/Masaustu/URUN-VIDEOLARI/sicaklik-nem-25sn-pazaryeri.mp4", "kirp_y": 590,
-    "kesitler": {"hook": [19.2, 3.0], "mont": [3.0, 3.6], "dht": [16.0, 1.4], "lcd": [22.6, 2.2]},
-    "hook": "Odanın sıcaklığını <em>ekrana</em> yazdır.", "alt_hook": "Arduino ile 2 dakikada kurulur, lehim yok.",
-    "cipler": ["Arduino Uno R3", "DHT11", "16x2 LCD (I2C)", "Jumper kablo"], "alt_mont": "Kart, sensör, ekran ve kablolar kutuda.",
-    "kablo_baslik": "5 kablo",
-    "kablolar": [[["org"], "DHT11 DATA ucu D7 pinine."], [["blu", "grn"], "LCD SDA A4, SCL A5 pinine."], [["red", "blk"], "5V ve GND ortak hatta. Bitti."]],
-    "kod": [["#include", "kw", " <DHT.h>"], ["#include", "kw", " <LiquidCrystal_I2C.h>"], ["", "", ""],
-            ["DHT", "ty", " dht(7, DHT11);          // DATA → D7"], ["LiquidCrystal_I2C", "ty", " lcd(0x27, 16, 2);"], ["", "", ""],
-            ["void", "kw", " loop() {"], ["  float", "kw", " sicaklik = dht.readTemperature();"], ["  float", "kw", " nem = dht.readHumidity();"],
-            ["  lcd", "", ".setCursor(0, 0); lcd.print(sicaklik);"], ["  lcd", "", ".setCursor(0, 1); lcd.print(nem);"], ["  delay", "fn", "(2000);"], ["}", "", ""]],
-    "vurgu_satir": 7, "alt_kod1": "Kütüphane hazır, sen sadece pini yaz.", "alt_kod2": "Sırrı tek satırda: dht.readTemperature()",
-    "sonuc": [["dht", 1.4], ["lcd", 2.2]], "olcum": ["23,5 °C", "%51 nem"], "alt_sonuc": "Sıcaklık ve nem her 2 saniyede ekranda.",
-    "urun_adi": "Sıcaklık-Nem İzleme Ekran Kiti",
-    "maddeler": ["Arduino Uno R3 + DHT11 + 16x2 LCD (I2C)", "A4 renkli şema kutuda, lehim yok", "Kod ve Türkçe anlatım QR kodda"],
-    "youtube_title": "Arduino ile Sıcaklık ve Nem Ölçme - DHT11 + LCD | Arduino Proje 01",
-    "aciklama": "(01 yayında: posts/2026-12-14-video-kodlu-01-sicaklik-nem.md)"
+ "01": {
+  "slug": "sicaklik-nem",
+  "handle": "sicaklik-nem-izleme-ekran-kiti-dht11-lcd-arduino",
+  "fiyat_beklenen": "669 TL",
+  "sema": "sema_dht",
+  "ino": "sicaklik_nem.ino",
+  "zorluk": 1,
+  "kaynak_video": "D:/Masaustu/URUN-VIDEOLARI/sicaklik-nem-25sn-pazaryeri.mp4",
+  "kirp_y": 590,
+  "kesitler": {
+   "hook": [
+    19.2,
+    3.0
+   ],
+   "mont": [
+    3.0,
+    3.6
+   ],
+   "dht": [
+    16.0,
+    1.4
+   ],
+   "lcd": [
+    22.6,
+    2.2
+   ]
   },
-  "02": {
-    "slug": "dijital-saat", "handle": "dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino", "fiyat_beklenen": "659 TL",
-    "sema": "sema_rtc", "ino": "dijital_saat.ino", "zorluk": 1,
-    "kaynak_video": "D:/Masaustu/URUN-VIDEOLARI/takvim-saat-25sn-pazaryeri.mp4", "kirp_y": 590,
-    "kesitler": {"hook": [0.3, 3.0], "mont": [3.6, 3.6], "rtc": [11.6, 1.3], "lcd": [18.2, 2.3]},
-    "hook": "Kendi <em>dijital saatini</em> yap.", "alt_hook": "Elektrik kesilse bile saati unutmaz.",
-    "cipler": ["Arduino Uno R3", "DS1302 RTC + pil", "16x2 LCD (I2C)", "Jumper kablo"], "alt_mont": "Kart, saat modülü, ekran ve kablolar kutuda.",
-    "kablo_baslik": "7 kablo",
-    "kablolar": [[["org", "cyan", "pnk"], "DS1302: DAT D4, CLK D5, RST D2."], [["blu", "grn"], "LCD SDA A4, SCL A5 pinine."], [["red", "blk"], "5V ve GND ortak hatta. Bitti."]],
-    "kod": [["#include", "kw", " <RtcDS1302.h>"], ["#include", "kw", " <LiquidCrystal_I2C.h>"], ["", "", ""],
-            ["ThreeWire", "ty", " tel(4, 5, 2);   // DAT, CLK, RST"], ["RtcDS1302<ThreeWire>", "ty", " Rtc(tel);"], ["LiquidCrystal_I2C", "ty", " lcd(0x27, 16, 2);"], ["", "", ""],
-            ["void", "kw", " loop() {"], ["  RtcDateTime", "ty", " an = Rtc.GetDateTime();"],
-            ["  lcd", "", ".setCursor(0, 0);"], ["  lcd", "", ".print(an.Hour()); lcd.print(':');"], ["  lcd", "", ".print(an.Minute());"], ["  delay", "fn", "(1000);"], ["}", "", ""]],
-    "vurgu_satir": 8, "alt_kod1": "Kütüphane hazır, sen sadece pinleri yaz.", "alt_kod2": "Sırrı tek satırda: Rtc.GetDateTime()",
-    "sonuc": [["rtc", 1.3], ["lcd", 2.2]], "olcum": ["Saat + tarih", "Pil yedekli"], "alt_sonuc": "Saat ve tarih saniye saniye ekranda.",
-    "urun_adi": "Dijital Saat & Takvim Projesi Kiti",
-    "maddeler": ["Arduino Uno R3 + DS1302 (pil dahil) + 16x2 LCD", "A4 renkli şema kutuda, lehim yok", "Kod ve Türkçe anlatım QR kodda"],
-    "youtube_title": "Arduino ile Dijital Saat ve Takvim - DS1302 + LCD | Arduino Proje 02",
-    "aciklama": "Kendi dijital saatini yap. Elektrik kesilse bile saati unutmaz. ⏰\n\nArduino Proje serisinin 2. bölümü. Gerekenler: Arduino Uno R3, DS1302 gerçek zamanlı saat modülü (pili dahil), 16x2 LCD (I2C), jumper kablo.\n\nBağlantı: DS1302 DAT → D4, CLK → D5, RST → D2 · LCD SDA → A4, SCL → A5 · 5V ve GND ortak hat.\n\nDS1302 kendi pilinden beslenen bir saat çipidir; Arduino kapansa da zamanı saymaya devam eder. Kodda Rtc.GetDateTime() o anki saati ve tarihi okur, LCD her saniye yenilenir. İlk yüklemede kod saati bilgisayardan alır. Lehim yok.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 Dijital Saat & Takvim Projesi Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino\n\nSıradaki bölüm: yakında 🔧\n\n#arduino #arduinoprojeleri #elektronik #ds1302 #kodlama #atolyeelektronik #Shorts"
-  }
+  "hook": "Odanın sıcaklığını <em>ekrana</em> yazdır.",
+  "alt_hook": "Arduino ile 2 dakikada kurulur, lehim yok.",
+  "cipler": [
+   "Arduino Uno R3",
+   "DHT11",
+   "16x2 LCD (I2C)",
+   "Jumper kablo"
+  ],
+  "alt_mont": "Kart, sensör, ekran ve kablolar kutuda.",
+  "kablo_baslik": "5 kablo",
+  "kablolar": [
+   [
+    [
+     "org"
+    ],
+    "DHT11 DATA ucu D7 pinine."
+   ],
+   [
+    [
+     "blu",
+     "grn"
+    ],
+    "LCD SDA A4, SCL A5 pinine."
+   ],
+   [
+    [
+     "red",
+     "blk"
+    ],
+    "5V ve GND ortak hatta. Bitti."
+   ]
+  ],
+  "kod": [
+   [
+    "#include",
+    "kw",
+    " <DHT.h>"
+   ],
+   [
+    "#include",
+    "kw",
+    " <LiquidCrystal_I2C.h>"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "DHT",
+    "ty",
+    " dht(7, DHT11);          // DATA → D7"
+   ],
+   [
+    "LiquidCrystal_I2C",
+    "ty",
+    " lcd(0x27, 16, 2);"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "void",
+    "kw",
+    " loop() {"
+   ],
+   [
+    "  float",
+    "kw",
+    " sicaklik = dht.readTemperature();"
+   ],
+   [
+    "  float",
+    "kw",
+    " nem = dht.readHumidity();"
+   ],
+   [
+    "  lcd",
+    "",
+    ".setCursor(0, 0); lcd.print(sicaklik);"
+   ],
+   [
+    "  lcd",
+    "",
+    ".setCursor(0, 1); lcd.print(nem);"
+   ],
+   [
+    "  delay",
+    "fn",
+    "(2000);"
+   ],
+   [
+    "}",
+    "",
+    ""
+   ]
+  ],
+  "vurgu_satir": 7,
+  "alt_kod1": "Kütüphane hazır, sen sadece pini yaz.",
+  "alt_kod2": "Sırrı tek satırda: dht.readTemperature()",
+  "sonuc": [
+   [
+    "dht",
+    1.4
+   ],
+   [
+    "lcd",
+    2.2
+   ]
+  ],
+  "olcum": [
+   "23,5 °C",
+   "%51 nem"
+  ],
+  "alt_sonuc": "Sıcaklık ve nem her 2 saniyede ekranda.",
+  "urun_adi": "Sıcaklık-Nem İzleme Ekran Kiti",
+  "maddeler": [
+   "Arduino Uno R3 + DHT11 + 16x2 LCD (I2C)",
+   "A4 renkli şema kutuda, lehim yok",
+   "Kod ve Türkçe anlatım QR kodda"
+  ],
+  "youtube_title": "Arduino ile Sıcaklık ve Nem Ölçme - DHT11 + LCD | Arduino Proje 01",
+  "aciklama": "(01 yayında: posts/2026-12-14-video-kodlu-01-sicaklik-nem.md)"
+ },
+ "02": {
+  "slug": "dijital-saat",
+  "handle": "dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino",
+  "fiyat_beklenen": "659 TL",
+  "sema": "sema_rtc",
+  "ino": "dijital_saat.ino",
+  "zorluk": 1,
+  "kaynak_video": "D:/Masaustu/URUN-VIDEOLARI/takvim-saat-25sn-pazaryeri.mp4",
+  "kirp_y": 590,
+  "kesitler": {
+   "hook": [
+    0.3,
+    3.0
+   ],
+   "mont": [
+    3.6,
+    3.6
+   ],
+   "rtc": [
+    11.6,
+    1.3
+   ],
+   "lcd": [
+    18.2,
+    2.3
+   ]
+  },
+  "hook": "Kendi <em>dijital saatini</em> yap.",
+  "alt_hook": "Elektrik kesilse bile saati unutmaz.",
+  "cipler": [
+   "Arduino Uno R3",
+   "DS1302 RTC + pil",
+   "16x2 LCD (I2C)",
+   "Jumper kablo"
+  ],
+  "alt_mont": "Kart, saat modülü, ekran ve kablolar kutuda.",
+  "kablo_baslik": "7 kablo",
+  "kablolar": [
+   [
+    [
+     "org",
+     "cyan",
+     "pnk"
+    ],
+    "DS1302: DAT D4, CLK D5, RST D2."
+   ],
+   [
+    [
+     "blu",
+     "grn"
+    ],
+    "LCD SDA A4, SCL A5 pinine."
+   ],
+   [
+    [
+     "red",
+     "blk"
+    ],
+    "5V ve GND ortak hatta. Bitti."
+   ]
+  ],
+  "kod": [
+   [
+    "#include",
+    "kw",
+    " <RtcDS1302.h>"
+   ],
+   [
+    "#include",
+    "kw",
+    " <LiquidCrystal_I2C.h>"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "ThreeWire",
+    "ty",
+    " tel(4, 5, 2);   // DAT, CLK, RST"
+   ],
+   [
+    "RtcDS1302<ThreeWire>",
+    "ty",
+    " Rtc(tel);"
+   ],
+   [
+    "LiquidCrystal_I2C",
+    "ty",
+    " lcd(0x27, 16, 2);"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "void",
+    "kw",
+    " loop() {"
+   ],
+   [
+    "  RtcDateTime",
+    "ty",
+    " an = Rtc.GetDateTime();"
+   ],
+   [
+    "  lcd",
+    "",
+    ".setCursor(0, 0);"
+   ],
+   [
+    "  lcd",
+    "",
+    ".print(an.Hour()); lcd.print(':');"
+   ],
+   [
+    "  lcd",
+    "",
+    ".print(an.Minute());"
+   ],
+   [
+    "  delay",
+    "fn",
+    "(1000);"
+   ],
+   [
+    "}",
+    "",
+    ""
+   ]
+  ],
+  "vurgu_satir": 8,
+  "alt_kod1": "Kütüphane hazır, sen sadece pinleri yaz.",
+  "alt_kod2": "Sırrı tek satırda: Rtc.GetDateTime()",
+  "sonuc": [
+   [
+    "rtc",
+    1.3
+   ],
+   [
+    "lcd",
+    2.2
+   ]
+  ],
+  "olcum": [
+   "Saat + tarih",
+   "Pil yedekli"
+  ],
+  "alt_sonuc": "Saat ve tarih saniye saniye ekranda.",
+  "urun_adi": "Dijital Saat & Takvim Projesi Kiti",
+  "maddeler": [
+   "Arduino Uno R3 + DS1302 (pil dahil) + 16x2 LCD",
+   "A4 renkli şema kutuda, lehim yok",
+   "Kod ve Türkçe anlatım QR kodda"
+  ],
+  "youtube_title": "Arduino ile Dijital Saat ve Takvim - DS1302 + LCD | Arduino Proje 02",
+  "aciklama": "Kendi dijital saatini yap. Elektrik kesilse bile saati unutmaz. ⏰\n\nArduino Proje serisinin 2. bölümü. Gerekenler: Arduino Uno R3, DS1302 gerçek zamanlı saat modülü (pili dahil), 16x2 LCD (I2C), jumper kablo.\n\nBağlantı: DS1302 DAT → D4, CLK → D5, RST → D2 · LCD SDA → A4, SCL → A5 · 5V ve GND ortak hat.\n\nDS1302 kendi pilinden beslenen bir saat çipidir; Arduino kapansa da zamanı saymaya devam eder. Kodda Rtc.GetDateTime() o anki saati ve tarihi okur, LCD her saniye yenilenir. İlk yüklemede kod saati bilgisayardan alır. Lehim yok.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 Dijital Saat & Takvim Projesi Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino\n\nSıradaki bölüm: yakında 🔧\n\n#arduino #arduinoprojeleri #elektronik #ds1302 #kodlama #atolyeelektronik #Shorts"
+ },
+ "03": {
+  "slug": "engelden-kacan-robot",
+  "handle": "arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set",
+  "fiyat_beklenen": "1.059 TL",
+  "sema": "sema_engel",
+  "viewbox": "0 118 1095 981",
+  "ino": "engelden_kacan.ino",
+  "zorluk": 2,
+  "kaynak_video": "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid07.mp4",
+  "kesitler": {
+   "hook": [
+    4.0,
+    3.0,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid07.mp4",
+    0.42
+   ],
+   "mont": [
+    0,
+    1,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/secilen/engel-robot-18650-1.jpg",
+    0.5
+   ],
+   "kac": [
+    8.0,
+    1.6,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid07.mp4",
+    0.6
+   ],
+   "don": [
+    10.0,
+    1.9,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid07.mp4",
+    0.6
+   ]
+  },
+  "hook": "Duvara <em>çarpmayan</em> robot yap.",
+  "alt_hook": "Engeli görür, sağa sola bakar, boş tarafa döner.",
+  "cipler": [
+   "Arduino Uno R3",
+   "L298N",
+   "HC-SR04",
+   "SG90 servo",
+   "2WD şasi",
+   "18650 pil yuvası"
+  ],
+  "alt_mont": "Gövde, kart, sürücü, sensör ve servo kutuda.",
+  "kablo_baslik": "3 adım",
+  "kablolar": [
+   [
+    [
+     "ylw",
+     "cyan"
+    ],
+    "Göz: HC-SR04 TRIG A0, ECHO A1."
+   ],
+   [
+    [
+     "pnk",
+     "org",
+     "grn",
+     "blu",
+     "pur",
+     "brn"
+    ],
+    "L298N: ENA D5, ENB D6, IN D4-D7-D8-D12. Servo D3."
+   ],
+   [
+    [
+     "red",
+     "blk"
+    ],
+    "Pil, 5V ve GND hattı. Bitti."
+   ]
+  ],
+  "kod": [
+   [
+    "#include",
+    "kw",
+    " <Servo.h>"
+   ],
+   [
+    "#define",
+    "kw",
+    " TRIG A0   // HC-SR04"
+   ],
+   [
+    "#define",
+    "kw",
+    " ECHO A1"
+   ],
+   [
+    "int",
+    "kw",
+    " ILERI_HIZ = 125;   // 18650 için"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "void",
+    "kw",
+    " loop() {"
+   ],
+   [
+    "  if",
+    "kw",
+    " (mesafe() > 25) { ileri(); return; }"
+   ],
+   [
+    "  dur",
+    "fn",
+    "(); geri(); delay(300);"
+   ],
+   [
+    "  servoTara",
+    "fn",
+    "(150); long sol = mesafe();"
+   ],
+   [
+    "  servoTara",
+    "fn",
+    "(30);  long sag = mesafe();"
+   ],
+   [
+    "  servoTara",
+    "fn",
+    "(90);"
+   ],
+   [
+    "  if",
+    "kw",
+    " (sol > sag) sola(); else saga();"
+   ],
+   [
+    "}",
+    "",
+    ""
+   ]
+  ],
+  "vurgu_satir": 6,
+  "alt_kod1": "Önü boşsa ileri, değilse dur, geri çekil, bak.",
+  "alt_kod2": "Sırrı tek satırda: mesafe() > 25",
+  "sonuc": [
+   [
+    "kac",
+    1.6
+   ],
+   [
+    "don",
+    1.9
+   ]
+  ],
+  "olcum": [
+   "25 cm'de durur",
+   "Boş tarafa döner"
+  ],
+  "alt_sonuc": "Engel gördü, baktı, boş tarafa döndü.",
+  "urun_adi": "2WD Servolu Engelden Kaçan Robot Kiti (18650 yuvalı)",
+  "maddeler": [
+   "Arduino Uno R3 + L298N + HC-SR04 + SG90",
+   "A4 renkli şema kutuda (pil hariç)",
+   "Kod ve Türkçe anlatım QR kodda"
+  ],
+  "youtube_title": "Engelden Kaçan Robot Araba - Arduino Kodu ve Bağlantı | Arduino Proje 03",
+  "aciklama": "Duvara çarpmayan robot yap. 🤖\n\nArduino Proje serisinin 3. bölümü. Gerekenler: 2WD robot şasi, Arduino Uno R3, L298N motor sürücü, HC-SR04 mesafe sensörü, SG90 servo, 18650 pil yuvası, jumper kablo.\n\nBağlantı: HC-SR04 TRIG → A0, ECHO → A1 · Servo → D3 · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D12 (ENA/ENB jumper'ları çıkarılır) · pil + → VIN, GND'ler ortak.\n\nKodun mantığı: önü 25 cm'den uzaksa ileri gider. Engel görünce durur, biraz geri çekilir, servo kafayı sağa ve sola çevirip iki tarafı ölçer, hangisi boşsa oraya döner.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 2WD Servolu Engelden Kaçan Robot Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set\n\nSıradaki bölüm: Bluetooth ile telefondan sürülen robot 📱\n\n#arduino #robotik #robotaraba #engeldenkacanrobot #kodlama #atolyeelektronik #Shorts"
+ },
+ "04": {
+  "slug": "bluetooth-robot",
+  "handle": "bluetooth-kontrollu-robot-kiti-3-7v-li-ion-sarjli-tam-set-arduino-motor-surucu-dahil",
+  "fiyat_beklenen": "1.099 TL",
+  "sema": "sema_bt",
+  "viewbox": "0 118 1095 981",
+  "ino": "bluetooth_robot.ino",
+  "zorluk": 2,
+  "kaynak_video": "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid09.mp4",
+  "kesitler": {
+   "hook": [
+    24.5,
+    3.0,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid09.mp4",
+    0.62
+   ],
+   "mont": [
+    5.5,
+    3.6,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid09.mp4",
+    0.45
+   ],
+   "sur": [
+    29.0,
+    1.6,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid09.mp4",
+    0.6
+   ],
+   "don": [
+    33.0,
+    1.9,
+    "D:/Masaustu/TAHIR-ROBOT-07ARALIK/vid09.mp4",
+    0.62
+   ]
+  },
+  "hook": "Robotu <em>telefonla</em> sür.",
+  "alt_hook": "Bluetooth ile ileri, geri, sağa, sola.",
+  "cipler": [
+   "Arduino Uno R3",
+   "L298N",
+   "HC-06 Bluetooth",
+   "2WD şasi",
+   "18650 pil yuvası"
+  ],
+  "alt_mont": "Gövde, kart, sürücü ve Bluetooth modülü kutuda.",
+  "kablo_baslik": "3 adım",
+  "kablolar": [
+   [
+    [
+     "ylw",
+     "cyan"
+    ],
+    "HC-06: TXD → D0, RXD → D1."
+   ],
+   [
+    [
+     "pnk",
+     "org",
+     "grn",
+     "blu",
+     "pur",
+     "brn"
+    ],
+    "L298N: ENA D5, ENB D6, IN D4-D7-D8-D9."
+   ],
+   [
+    [
+     "red",
+     "blk"
+    ],
+    "Pil, 5V ve GND hattı. Bitti."
+   ]
+  ],
+  "kod": [
+   [
+    "#define",
+    "kw",
+    " IN1 4    // sol motor"
+   ],
+   [
+    "#define",
+    "kw",
+    " IN3 8    // sağ motor"
+   ],
+   [
+    "#define",
+    "kw",
+    " ENA 5    // hız (PWM)"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "void",
+    "kw",
+    " setup() { Serial.begin(9600); }"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "void",
+    "kw",
+    " loop() {"
+   ],
+   [
+    "  if",
+    "kw",
+    " (!Serial.available()) return;"
+   ],
+   [
+    "  char",
+    "kw",
+    " k = toUpperCase(Serial.read());"
+   ],
+   [
+    "  if",
+    "kw",
+    " (k == 'F') ileri();  if (k == 'B') geri();"
+   ],
+   [
+    "  if",
+    "kw",
+    " (k == 'L') sol();    if (k == 'R') sag();"
+   ],
+   [
+    "  if",
+    "kw",
+    " (k == 'S') dur();"
+   ],
+   [
+    "}",
+    "",
+    ""
+   ]
+  ],
+  "vurgu_satir": 8,
+  "alt_kod1": "HC-06 telefondan gelen harfi Arduino'ya iletir.",
+  "alt_kod2": "Telefon harf yollar: F, B, L, R, S",
+  "sonuc": [
+   [
+    "sur",
+    1.6
+   ],
+   [
+    "don",
+    1.9
+   ]
+  ],
+  "olcum": [
+   "İleri · Geri",
+   "Sağ · Sol"
+  ],
+  "alt_sonuc": "Uygulamadan bas, robot anında döner.",
+  "urun_adi": "Bluetooth Kontrollü Robot Kiti (18650 yuvalı)",
+  "maddeler": [
+   "Arduino Uno R3 + L298N + HC-06 + 2WD şasi",
+   "A4 renkli şema kutuda (pil hariç)",
+   "Kod ve Türkçe anlatım QR kodda"
+  ],
+  "youtube_title": "Bluetooth Kontrollü Robot Araba - Telefonla Sür | Arduino Proje 04",
+  "aciklama": "Robotu telefonla sür. 📱🤖\n\nArduino Proje serisinin 4. bölümü. Gerekenler: 2WD robot şasi, Arduino Uno R3, L298N motor sürücü, HC-06 Bluetooth modülü, 18650 pil yuvası, jumper kablo.\n\nBağlantı: HC-06 TXD → D0, RXD → D1 (1k+2k bölücüyle) · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D9 (ENA/ENB jumper'ları çıkarılır) · pil + → VIN, GND'ler ortak. Kod yüklerken D0/D1 kablolarını çıkarın.\n\nKodun mantığı: telefondaki uygulama her tuşta bir harf yollar (F ileri, B geri, L sol, R sağ, S dur). HC-06 bu harfi Arduino'ya iletir, Arduino da motorları ona göre çevirir.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 Bluetooth Kontrollü Robot Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/bluetooth-kontrollu-robot-kiti-3-7v-li-ion-sarjli-tam-set-arduino-motor-surucu-dahil\n\n#arduino #robotik #robotaraba #bluetooth #kodlama #atolyeelektronik #Shorts"
+ }
 }

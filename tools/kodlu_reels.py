@@ -47,12 +47,23 @@ def canli_fiyat(handle: str):
     return f"{tl:,.0f}".replace(",", ".") + " TL", d
 
 
-def kareler(kaynak: str, kirp_y: int, t0: float, sure: float, hedef: Path) -> list[str]:
+def kareler(kaynak: str, kirp_y: int, t0: float, sure: float, hedef: Path, cx: float = 0.5) -> list[str]:
+    """Çekimden sahne kutusuna kare üretir. Dikey (9:16) kaynak: 1080x740 bant (kirp_y'den).
+    Yatay kaynak: 1080x972'ye ölçekle, cx (0-1) yatay odak. Fotoğraf (jpg/png): tek kare."""
     hedef.mkdir(parents=True, exist_ok=True)
     for f in hedef.glob("*.jpg"):
         f.unlink()
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(t0), "-t", str(sure), "-i", kaynak,
-                    "-vf", f"crop=1080:740:0:{kirp_y},fps={FPS}", "-q:v", "3", str(hedef / "%04d.jpg")], check=True)
+    if kaynak.lower().endswith((".jpg", ".jpeg", ".png")):
+        from PIL import Image, ImageOps
+        ImageOps.fit(Image.open(kaynak).convert("RGB"), (1080, 972), centering=(cx, 0.5)).save(hedef / "0001.jpg", quality=92)
+    else:
+        wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                             "-of", "csv=p=0", kaynak], capture_output=True, text=True, check=True).stdout.strip().split(",")
+        w, h = int(wh[0]), int(wh[1])
+        vf = (f"scale=-2:972,crop=1080:972:(iw-1080)*{cx}:0,fps={FPS}" if w > h
+              else f"scale=1080:-2,crop=1080:740:0:{kirp_y},fps={FPS}")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(t0), "-t", str(sure), "-i", kaynak,
+                        "-vf", vf, "-q:v", "3", str(hedef / "%04d.jpg")], check=True)
     return sorted(f"{hedef.name}/{x.name}" for x in hedef.glob("*.jpg"))
 
 
@@ -168,8 +179,9 @@ def uret(no: str, test: bool = False, post_tarih: str | None = None):
     if cfg.get("fiyat_beklenen") and cfg["fiyat_beklenen"] != fiyat:
         print(f"UYARI: canlı fiyat {fiyat}, ayardaki {cfg['fiyat_beklenen']} — videoda canlı fiyat kullanılıyor")
     seg = {}
-    for ad, (t0, sure) in cfg["kesitler"].items():
-        seg[ad] = kareler(cfg["kaynak_video"], cfg.get("kirp_y", 590), t0, sure, is_dir / ad)
+    for ad, k in cfg["kesitler"].items():   # [t0, süre] ya da [t0, süre, kaynak, yatay_odak]
+        kaynak = k[2] if len(k) > 2 else cfg["kaynak_video"]
+        seg[ad] = kareler(kaynak, cfg.get("kirp_y", 590), k[0], k[1], is_dir / ad, k[3] if len(k) > 3 else 0.5)
     shutil.copy(ROOT / "posts" / "media" / "marka" / "logo.png", is_dir / "logo.png")
     gorsel = cfg.get("urun_gorsel") or ("https:" + urun["featured_image"] if urun["featured_image"].startswith("//") else urun["featured_image"])
     (is_dir / "urun.png").write_bytes(indir(gorsel + ("&" if "?" in gorsel else "?") + "width=900"))
