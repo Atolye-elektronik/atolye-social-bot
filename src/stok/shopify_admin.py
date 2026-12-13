@@ -8,6 +8,7 @@ Stok haritasi: content/shopify_sku.json (sku -> inventoryItem id). Yeni SKU'lar
 """
 import json
 import os
+import uuid
 
 import requests
 
@@ -16,7 +17,11 @@ MAGAZA = os.environ.get("SHOPIFY_STORE", "a3pnna-xy").strip()
 TOKEN = os.environ.get("SHOPIFY_ADMIN_TOKEN", "").strip()
 CLIENT_ID = os.environ.get("SHOPIFY_CLIENT_ID", "").strip()
 CLIENT_SECRET = os.environ.get("SHOPIFY_CLIENT_SECRET", "").strip()
-SURUM = "2025-07"
+# 13.12.2026: 2025-07 -> 2026-10.
+# 2026-04'ten itibaren inventorySetQuantities'te ignoreCompareQuantity KALDIRILDI;
+# Dev Dashboard "1 Ocak'a kadar guncelleyin" uyarisi verdi. Ayrica 2026-04+ envanter mutasyonlarinda
+# @idempotent(key) ve changeFromQuantity ZORUNLU (None = karsilastirmasiz).
+SURUM = "2026-10"
 URL = "https://%s.myshopify.com/admin/api/%s/graphql.json" % (MAGAZA, SURUM)
 HARITA = os.path.join(KOK, "content", "shopify_sku.json")
 # Ayni SKU'yu paylasan renk varyantlari: harita yalniz ilk varyanti tutar, digerleri
@@ -101,16 +106,20 @@ def stok_yaz(degisiklikler, sebep="correction"):
     """degisiklikler: {sku: yeni_adet}. inventorySetQuantities ile mutlak yazar."""
     S = json.load(open(HARITA, encoding="utf-8"))["sku"]
     loc = lokasyon_id()
-    q = """mutation($input: InventorySetQuantitiesInput!){ inventorySetQuantities(input:$input){
+    # 2026-04+: @idempotent anahtari ZORUNLU. Her parti icin yeni UUID (ayni istegin tekrari cift yazmaz).
+    q = """mutation($input: InventorySetQuantitiesInput!, $key: String!){ inventorySetQuantities(input:$input) @idempotent(key:$key){
       userErrors{ field message } inventoryAdjustmentGroup{ changes{ name delta } } } }"""
     sonuc = []
+    # changeFromQuantity: None = karsilastirma yapmadan mutlak yaz (eski ignoreCompareQuantity:True ile ayni davranis).
     kalemler = [{"inventoryItemId": "gid://shopify/InventoryItem/%d" % S[k]["item"],
-                 "locationId": loc, "quantity": int(v)} for k, v in degisiklikler.items() if k in S]
-    kalemler += [{"inventoryItemId": "gid://shopify/InventoryItem/%d" % e, "locationId": loc, "quantity": int(v)}
+                 "locationId": loc, "quantity": int(v), "changeFromQuantity": None}
+                for k, v in degisiklikler.items() if k in S]
+    kalemler += [{"inventoryItemId": "gid://shopify/InventoryItem/%d" % e, "locationId": loc, "quantity": int(v),
+                  "changeFromQuantity": None}
                  for k, v in degisiklikler.items() if k in S for e in S[k].get("esler", [])]
     for i in range(0, len(kalemler), 100):
-        d = gql(q, {"input": {"name": "available", "reason": sebep, "ignoreCompareQuantity": True,
-                              "quantities": kalemler[i:i + 100]}})
+        d = gql(q, {"input": {"name": "available", "reason": sebep, "quantities": kalemler[i:i + 100]},
+                    "key": str(uuid.uuid4())})
         sonuc.append(d["inventorySetQuantities"])
     return sonuc
 
@@ -119,13 +128,15 @@ def stok_dus(sku_adet, sebep="shrinkage"):
     """sku_adet: {sku: dusulecek_adet} — goreli ayarlama (satis dusumu)."""
     S = json.load(open(HARITA, encoding="utf-8"))["sku"]
     loc = lokasyon_id()
-    q = """mutation($input: InventoryAdjustQuantitiesInput!){ inventoryAdjustQuantities(input:$input){
+    q = """mutation($input: InventoryAdjustQuantitiesInput!, $key: String!){ inventoryAdjustQuantities(input:$input) @idempotent(key:$key){
       userErrors{ field message } } }"""
-    ch = [{"inventoryItemId": "gid://shopify/InventoryItem/%d" % S[k]["item"], "locationId": loc, "delta": -int(v)}
+    ch = [{"inventoryItemId": "gid://shopify/InventoryItem/%d" % S[k]["item"], "locationId": loc, "delta": -int(v),
+           "changeFromQuantity": None}  # 2026-10+: alan zorunlu; None = karsilastirmasiz goreli dusum
           for k, v in sku_adet.items() if k in S and v]
     if not ch:
         return None
-    return gql(q, {"input": {"name": "available", "reason": sebep, "changes": ch}})["inventoryAdjustQuantities"]
+    return gql(q, {"input": {"name": "available", "reason": sebep, "changes": ch},
+                   "key": str(uuid.uuid4())})["inventoryAdjustQuantities"]
 
 
 if __name__ == "__main__":
