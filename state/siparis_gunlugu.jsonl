@@ -1576,3 +1576,4 @@
 {"an": "2026-12-13T21:11", "kanal": "idefix", "no": "IDE6b1f05e8cecfb", "kod": "AEDFPSET", "adet": 1, "dusum": {"AEDFPLAYER": 1, "AEHOP3W8": 1}, "kuru": false}
 {"an": "2026-12-14T06:41", "kanal": "trendyol", "no": "11925266774", "iade": {"AEJK2040": 1, "AEJK2040DD": 1, "AEJK2040DE": 1}, "durum": "UnDelivered", "kuru": false}
 {"an": "2026-12-14T09:41", "kanal": "hepsiburada", "no": "4804083522", "kod": "AERADARPS", "adet": 1, "dusum": {"AEUNOR3": 1, "AEHCSR04": 1, "AESG90": 1, "AEBB170P": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
+{"an": "2026-12-14T10:41", "kanal": "trendyol", "no": "11915722944", "iade": {"AE12V1A": 1}, "durum": "iade talebi (Accepted)", "kuru": false}
