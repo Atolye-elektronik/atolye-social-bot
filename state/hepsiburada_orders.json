@@ -650,6 +650,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b2057f9-ef5f-25e1-7c14-3aae06060606",
+      "status": "Open",
+      "customerId": "6a3b3af9-c404-401a-9d3b-b9f213ce8def",
+      "orderDate": "2026-12-14T23:56:24",
+      "dueDate": "2026-12-15T18:30:00",
+      "barcode": "62755570425208",
+      "packageNumber": "5557042520",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "GEZIRLER MAH. ARMAGANSAH 1\nCAD.NO:2 ATABEY/ISPARTA\nKREDİ YURTLAR KURUMU ATABEY ÖĞRENCİ YURDU MÜDÜRLÜĞÜ GEZİRLER ATABEY Isparta",
+      "recipientName": "Efe Can Doğan",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "GEZİRLER",
+      "shippingTown": "ATABEY",
+      "shippingCity": "Isparta",
+      "email": "4810309408_5557042520@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Efe Can Doğan",
+      "billingAddress": "GEZIRLER MAH. ARMAGANSAH 1\nCAD.NO:2 ATABEY/ISPARTA\nKREDİ YURTLAR KURUMU ATABEY ÖĞRENCİ YURDU MÜDÜRLÜĞÜ GEZİRLER ATABEY Isparta",
+      "billingCity": "Isparta",
+      "billingTown": "ATABEY",
+      "billingDistrict": "GEZİRLER",
+      "billingPostalCode": "32670",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 2779.3
+      },
+      "items": [
+        {
+          "lineItemId": "6b2057f9-8032-40c2-4f56-cf2806060606",
+          "listingId": "6199077c-97a2-42ee-a6f1-d4de25a86803",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RNCB8T",
+          "merchantSku": "AEESP4WD-LI",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 1389.65
+          },
+          "vat": 463.22,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 2779.3
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 295.47
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 251.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 503.7
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 37.5
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1641.5
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 3283
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik ESP32 Wi-Fi Kontrollü 4WD Robot Araba Kiti - 18650 Pil Yuvalı (L298N + HC-SR04 + SG90) - Jumper Kablo Hediyeli",
+          "orderNumber": "4810309408",
+          "orderDate": "2026-12-14T23:56:24",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600353",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003413107357.jpg",
+          "deci": 2
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "efecand efecand",
+      "estimatedArrivalDate": "2026-12-17T16:30:00Z",
+      "totalDeci": 4,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
