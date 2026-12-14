@@ -139,7 +139,7 @@
       "dueDate": "2026-12-15T18:30:00",
       "barcode": "62955569034141",
       "packageNumber": "5556903414",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "KURTULUŞ MAHALLESİ HACI İBRAHİM SOKAK BİNA NO 4 KAPİ NO 4 KURTULUŞ BEYPAZARI Ankara",
       "recipientName": "TOLGA AKCA",
       "shippingCountryCode": "TR",
@@ -269,7 +269,7 @@
       "dueDate": "2026-12-15T18:30:00",
       "barcode": "62955569044564",
       "packageNumber": "5556904456",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Kurtköy mh. Kanarya cd. Doktorlar sitesi No: 39  kat:8 daire:36  KURTKÖY PENDİK İstanbul",
       "recipientName": "Mehmet Emin Kaşkaoğlu",
       "shippingCountryCode": "TR",
@@ -386,6 +386,266 @@
       "customerName": "Mehmet Emin Kaşkaoğlu",
       "estimatedArrivalDate": "2026-12-17T15:30:00Z",
       "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b201964-9375-0df6-5814-a3c106060606",
+      "status": "Open",
+      "customerId": "5635dc94-dbcc-43c4-a454-61b218375bfd",
+      "orderDate": "2026-12-14T19:29:21",
+      "dueDate": "2026-12-15T18:30:00",
+      "barcode": "62955569325177",
+      "packageNumber": "5556932517",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Yokuş Mahallesi İskender Sokak No:40/2 YOKUŞ TEFENNİ Burdur",
+      "recipientName": "Serdar ŞENTÜRK",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "YOKUŞ",
+      "shippingTown": "TEFENNİ",
+      "shippingCity": "Burdur",
+      "email": "4281149523_5556932517@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Serdar ŞENTÜRK",
+      "billingAddress": "Yokuş Mahallesi İskender Sokak No:34/2 YOKUŞ TEFENNİ Burdur",
+      "billingCity": "Burdur",
+      "billingTown": "TEFENNİ",
+      "billingDistrict": "YOKUŞ",
+      "billingPostalCode": "15600",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 120.54
+      },
+      "items": [
+        {
+          "lineItemId": "6b201962-290d-0123-1135-579306060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 60.27
+          },
+          "vat": 20.09,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 120.54
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 10.63
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 21.26
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 141.8
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4281149523",
+          "orderDate": "2026-12-14T19:29:21",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Serdar ŞENTÜRK",
+      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b202a17-290d-0123-1160-da3306060606",
+      "status": "Open",
+      "customerId": "f5bdfc07-e7c3-4cfd-a599-41e763ece78d",
+      "orderDate": "2026-12-14T20:40:38",
+      "dueDate": "2026-12-15T18:30:00",
+      "barcode": "62755569605774",
+      "packageNumber": "5556960577",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "İstanbul bahçelievler , bahçelievler mah iskender fahrettin sk binano 14 daire 8 zil 8 açmazsam zili çalıp kapıya bırak BAHÇELİEVLER BAHÇELİEVLER İstanbul",
+      "recipientName": "Harun Doğala",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "BAHÇELİEVLER",
+      "shippingTown": "BAHÇELİEVLER",
+      "shippingCity": "İstanbul",
+      "email": "4616845058_5556960577@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Harun Doğala",
+      "billingAddress": "İstanbul bahçelievler , bahçelievler mah iskender fahrettin sk binano 14 daire 8 zil 8 açmazsam zili çalıp kapıya bırak BAHÇELİEVLER BAHÇELİEVLER İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BAHÇELİEVLER",
+      "billingDistrict": "BAHÇELİEVLER",
+      "billingPostalCode": "34180",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1604
+      },
+      "items": [
+        {
+          "lineItemId": "6b202a16-9d59-a08c-6914-b38a06060606",
+          "listingId": "6199077c-97a2-42ee-a6f1-d4de25a86803",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RNCB8T",
+          "merchantSku": "AEESP4WD-LI",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1604
+          },
+          "vat": 267.33,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1604
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 288.72
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1604
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1604
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik ESP32 Wi-Fi Kontrollü 4WD Robot Araba Kiti - 18650 Pil Yuvalı (L298N + HC-SR04 + SG90) - Jumper Kablo Hediyeli",
+          "orderNumber": "4616845058",
+          "orderDate": "2026-12-14T20:40:38",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600353",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003413107357.jpg",
+          "deci": 2
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "vwrypcg vwrypcg",
+      "estimatedArrivalDate": "2026-12-17T16:30:00Z",
+      "totalDeci": 2,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
