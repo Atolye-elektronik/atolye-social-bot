@@ -232,14 +232,13 @@ def robot_govde(s, ek_l=(), bes_kullan=False, ek_b=(), pwm=False, in4="D9"):
 
 def sema_ir():
     s = Sema("IR Kumandalı Robot Araba Kiti", "2WD Şasi + Arduino UNO + L298N + IR Alıcı + " + ("4'lü AA Pil Kutusu" if AA else "18650 Pil Yuvası") + " — blogdaki hazır kodla birebir uyumludur", "AEIRRAK" if AA else "AEIRRAK-LI",
-             ["Kod pinleri: IN1→D5, IN2→D6, IN3→D9, IN4→D10, IR alıcı OUT→D11.",
-              ("Arduino, pilden VIN ile beslenir (6V: VIN için alt sınır, yeni piller kullanın). 5V pinine güç verilmez." if AA else "Arduino, pilden VIN pini ile beslenir (7.4V; VIN 7-12V kabul eder). 5V pinine güç verilmez."),
-              "ENA, ENB ve 5V jumper'ları takılı kalmalı.",
-              "Arduino ile L298N'in GND'leri mutlaka ortak olmalı.",
-              "Kod yüklerken pil şalterini kapatın.",
+             ["ENA→D5, ENB→D6 (PWM, jumper'ları çıkarın); IN1→D4, IN2→D7, IN3→D8, IN4→D9.",
+              "IR alıcı OUT→D11; VCC/GND ters bağlanırsa alıcı yanar.",
+              "Arduino pilden VIN ile beslenir (" + ("6V" if AA else "7.4V") + "); L298N 5V jumper'ı takılı, GND'ler ortak.",
+              "Hız HIZ=160; halıda ya da zayıf pilde 180-200.",
               "Motor ters dönerse OUT uçlarını yer değiştirin.",
-              "Arduino IDE'de IRremote kütüphanesi kurulmalıdır."])
-    robot_govde(s)
+              "IRremote 4.x kütüphanesi kurulmalıdır."])
+    robot_govde(s, pwm=True)
     s.kutu("ir", 40, 320, 170, 130, RENK["lacivert"], "", "", pins=(("VCC", "t", 0.5), ("GND", "b", 0.5), ("OUT", "r", 0.75)), font=26)
     s.yazi(125, 360, "IR ALICI", "#fff", 26, True, "middle"); s.yazi(125, 385, "VS1838B", "#cfd8e3", 17, anchor="middle")
     s.pins[("ard", "D11")] = (ARD_X, 280 + 380 * 0.72, "l"); s.parts.append(f'<text x="{ARD_X + 14}" y="560" font-size="21" font-weight="700" fill="#fff">D11</text>'); s.parts.append(f'<circle cx="{ARD_X}" cy="553.6" r="5" fill="#fff" stroke="#14213d" stroke-width="2"/>')
