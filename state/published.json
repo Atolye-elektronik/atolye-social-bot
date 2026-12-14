@@ -3766,6 +3766,12 @@
       "id": "FCuulYyV-k0"
     }
   },
+  "2026-12-14-video-kodlu-01-sicaklik-nem": {
+    "tiktok_studio": {
+      "at": "2026-12-13T23:04:42+00:00",
+      "id": "studio:2026-12-14 15:30"
+    }
+  },
   "2026-12-14-video-robot-ae4wd3in1": {
     "tiktok_studio": {
       "at": "2026-12-08T06:09:19+00:00",
@@ -3790,22 +3796,16 @@
       "id": "studio:2026-12-17 12:00"
     }
   },
-  "2026-12-19-video-robot-bt-2wd-gercek": {
-    "tiktok_studio": {
-      "at": "2026-12-13T07:46:47+00:00",
-      "id": "studio:2026-12-19 19:10"
-    }
-  },
-  "2026-12-14-video-kodlu-01-sicaklik-nem": {
-    "tiktok_studio": {
-      "at": "2026-12-13T23:04:42+00:00",
-      "id": "studio:2026-12-14 15:30"
-    }
-  },
   "2026-12-17-video-kodlu-02-dijital-saat": {
     "tiktok_studio": {
       "at": "2026-12-13T23:29:50+00:00",
       "id": "studio:2026-12-17 15:30"
+    }
+  },
+  "2026-12-19-video-robot-bt-2wd-gercek": {
+    "tiktok_studio": {
+      "at": "2026-12-13T07:46:47+00:00",
+      "id": "studio:2026-12-19 19:10"
     }
   },
   "2026-12-20-video-kodlu-03-engelden-kacan-robot": {
