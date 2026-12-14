@@ -1,1 +1,185 @@
-[]
+[
+  {
+    "shipmentAddress": {
+      "id": 10264954170,
+      "firstName": "Yüksel",
+      "lastName": "Atak",
+      "company": "",
+      "address1": "Çamaltı cad.89/8",
+      "address2": "",
+      "city": "Ankara",
+      "cityCode": 6,
+      "district": "Keçiören",
+      "districtId": 17,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "06000",
+      "countryCode": "TR",
+      "neighborhoodId": 10887,
+      "neighborhood": "Karargahtepe Mah",
+      "phone": null,
+      "fullAddress": "Çamaltı cad.89/8     Keçiören Ankara",
+      "fullName": "Yüksel Atak"
+    },
+    "orderNumber": "11942716109",
+    "paymentMethod": "Kredi Kartı",
+    "orderCountryCode": "TR",
+    "grossAmount": 1889.0,
+    "packageGrossAmount": 1889.0,
+    "totalDiscount": 40.0,
+    "packageSellerDiscount": 40.0,
+    "totalTyDiscount": 0.0,
+    "packageTyDiscount": 0.0,
+    "packageTotalDiscount": 40.0,
+    "discountDisplays": [
+      {
+        "displayName": " Mağazasını Takip Ettin, Kuponun Hazır! 🧑‍🤝‍🧑🌟",
+        "discountAmount": 40
+      }
+    ],
+    "taxNumber": null,
+    "invoiceAddress": {
+      "id": 10264954169,
+      "firstName": "Yüksel",
+      "lastName": "Atak",
+      "company": "",
+      "address1": "Çamaltı cad.89/8",
+      "address2": "",
+      "city": "Ankara",
+      "cityCode": 6,
+      "district": "Keçiören",
+      "districtId": 17,
+      "countyId": 0,
+      "countyName": "",
+      "shortAddress": "",
+      "stateName": "",
+      "addressLines": {
+        "addressLine1": "",
+        "addressLine2": ""
+      },
+      "postalCode": "06000",
+      "sector": "",
+      "countryCode": "TR",
+      "neighborhoodId": 10887,
+      "neighborhood": "Karargahtepe Mah",
+      "phone": null,
+      "fullAddress": "Çamaltı cad.89/8     Keçiören Ankara",
+      "fullName": "Yüksel Atak"
+    },
+    "customerFirstName": "Yüksel",
+    "customerEmail": "pf+4eq893kl@trendyolmail.com",
+    "customerId": 29215468,
+    "supplierId": 0,
+    "customerLastName": "Atak",
+    "id": 4446242016,
+    "channelId": 1,
+    "shipmentPackageId": 4446242016,
+    "cargoTrackingNumber": 7270040092475108,
+    "sellerDeliveryMethod": "",
+    "sellerOtpCode": "",
+    "cargoProviderName": "Sürat Kargo Marketplace",
+    "lines": [
+      {
+        "quantity": 1,
+        "salesCampaignId": 61,
+        "productSize": "Tek Ebat",
+        "merchantSku": "AEARISES88",
+        "sku": "ATELARISES881",
+        "stockCode": "AEARISES88",
+        "productName": "Arduino İleri Seviye Kutulu Eğitim Seti - 88 Parça | Türkçe Proje Kitabı + Örnek Kod AEARISES88, one size",
+        "productCode": 1622753242,
+        "contentId": 1622753242,
+        "merchantId": 1258869,
+        "sellerId": 1258869,
+        "amount": 1889.0,
+        "lineGrossAmount": 1889.0,
+        "discount": 40.0,
+        "lineTotalDiscount": 40.0,
+        "lineSellerDiscount": 40.0,
+        "tyDiscount": 0.0,
+        "lineTyDiscount": 0.0,
+        "discountDetails": [
+          {
+            "lineItemId": "7264049534",
+            "lineItemPrice": 1849.0,
+            "lineItemDiscount": 40.0,
+            "lineItemSellerDiscount": 40.0,
+            "lineItemTyDiscount": 0.0
+          }
+        ],
+        "currencyCode": "TRY",
+        "id": 6359506925,
+        "lineId": 6359506925,
+        "vatBaseAmount": 20.0,
+        "vatRate": 20.0,
+        "barcode": "ATELARISES881",
+        "orderLineItemStatusName": "ReadyToShip",
+        "price": 1849.0,
+        "lineUnitPrice": 1849.0,
+        "fastDeliveryOptions": [
+          {
+            "type": "FastDelivery"
+          }
+        ],
+        "productCategoryId": 4391,
+        "commission": 15.8,
+        "businessUnit": "Hobby",
+        "defectiveClaimListingInsight": ""
+      }
+    ],
+    "orderDate": 1797284006895,
+    "identityNumber": "11111111111",
+    "currencyCode": "TRY",
+    "packageHistories": [
+      {
+        "createdDate": 1797273207788,
+        "status": "Awaiting"
+      },
+      {
+        "createdDate": 1797273211280,
+        "status": "Created"
+      }
+    ],
+    "shipmentPackageStatus": "ReadyToShip",
+    "status": "Created",
+    "deliveryType": "normal",
+    "timeSlotId": 0,
+    "estimatedDeliveryStartDate": 1797368340000,
+    "estimatedDeliveryEndDate": 1797627540000,
+    "totalPrice": 1849.0,
+    "packageTotalPrice": 1849.0,
+    "deliveryAddressType": "Shipment",
+    "agreedDeliveryDate": 1797368399999,
+    "fastDelivery": true,
+    "originShipmentDate": 1797273207775,
+    "isPacked": false,
+    "packedDate": null,
+    "lastModifiedDate": 1797273211280,
+    "commercial": false,
+    "fastDeliveryType": "FastDelivery",
+    "deliveredByService": false,
+    "warehouseId": 8012721,
+    "invoiceStatus": "NotInvoiced",
+    "invoiceNumber": "",
+    "micro": false,
+    "giftBoxRequested": false,
+    "3pByTrendyol": false,
+    "containsDangerousProduct": false,
+    "boxQuantity": 0,
+    "deci": 0,
+    "width": null,
+    "length": null,
+    "height": null,
+    "isCod": false,
+    "createdBy": "order-creation",
+    "originPackageIds": null,
+    "shipmentNumber": 11186149021,
+    "is4P": false
+  }
+]
