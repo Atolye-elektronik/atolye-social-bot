@@ -130,6 +130,266 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b20030d-9375-0df6-58d4-e3ce06060606",
+      "status": "Open",
+      "customerId": "c994817f-56e4-4181-89a2-8f59be2a4701",
+      "orderDate": "2026-12-14T17:54:04",
+      "dueDate": "2026-12-15T18:30:00",
+      "barcode": "62955569034141",
+      "packageNumber": "5556903414",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "KURTULUŞ MAHALLESİ HACI İBRAHİM SOKAK BİNA NO 4 KAPİ NO 4 KURTULUŞ BEYPAZARI Ankara",
+      "recipientName": "TOLGA AKCA",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KURTULUŞ",
+      "shippingTown": "BEYPAZARI",
+      "shippingCity": "Ankara",
+      "email": "4272900942_5556903414@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "TOLGA AKCA",
+      "billingAddress": "KURTULUŞ MAHALLESİ HACI İBRAHİM SOKAK BİNA NO 4 KAPİ NO 4 KURTULUŞ BEYPAZARI Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "BEYPAZARI",
+      "billingDistrict": "KURTULUŞ",
+      "billingPostalCode": "06730",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1534
+      },
+      "items": [
+        {
+          "lineItemId": "6b20030c-a435-2540-6db6-763706060606",
+          "listingId": "2ea8096a-dcde-4499-92ff-68a7cfb918a4",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000GX4SA8",
+          "merchantSku": "AE3IN1ROBOT",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1534
+          },
+          "vat": 255.67,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1534
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 276.12
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 75
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1534
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1534
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 3'ü 1 Arada Çok Fonksiyonlu Robot Araba Kiti (Bluetooth + Ir Kumanda + Engelden Kaçan)",
+          "orderNumber": "4272900942",
+          "orderDate": "2026-12-14T17:54:04",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATEL3IN1RBT01",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003268790579.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Tolga Akca",
+      "estimatedArrivalDate": "2026-12-17T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2003c4-7069-de36-b128-364506060606",
+      "status": "Open",
+      "customerId": "3743c014-6ecb-4d74-aaa8-956d04fe3627",
+      "orderDate": "2026-12-14T17:57:06",
+      "dueDate": "2026-12-15T18:30:00",
+      "barcode": "62955569044564",
+      "packageNumber": "5556904456",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Kurtköy mh. Kanarya cd. Doktorlar sitesi No: 39  kat:8 daire:36  KURTKÖY PENDİK İstanbul",
+      "recipientName": "Mehmet Emin Kaşkaoğlu",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KURTKÖY",
+      "shippingTown": "PENDİK",
+      "shippingCity": "İstanbul",
+      "email": "4751750254_5556904456@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Mehmet Emin Kaşkaoğlu",
+      "billingAddress": "Kurtköy mh. Kanarya cd. Doktorlar sitesi No: 39  kat:8 daire:36  KURTKÖY PENDİK İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "PENDİK",
+      "billingDistrict": "KURTKÖY",
+      "billingPostalCode": "34912",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 285
+      },
+      "items": [
+        {
+          "lineItemId": "6b2003c3-a435-2540-6db8-920106060606",
+          "listingId": "f5f659b8-af1a-4b31-b735-c4ea981ca045",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00003LJ2GF",
+          "merchantSku": "AE16X2LCD-BB",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 285
+          },
+          "vat": 47.5,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 285
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 51.3
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 285
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 285
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roba Iıc I2C Seri 1602A 2X16 Mavi Karakter LCD Modül Display Ekran 5V Beyaz Arka Işık 16X2",
+          "orderNumber": "4751750254",
+          "orderDate": "2026-12-14T17:57:06",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ROBALEIS11146",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/345/{size}/110000353081500.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Mehmet Emin Kaşkaoğlu",
+      "estimatedArrivalDate": "2026-12-17T15:30:00Z",
+      "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
