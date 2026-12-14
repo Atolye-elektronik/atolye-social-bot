@@ -910,6 +910,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b1fb8c6-3c7c-63f7-f15a-99d906060606",
+      "status": "Open",
+      "customerId": "942761e0-2572-441f-a0f9-724fa6240aaf",
+      "orderDate": "2026-12-14T12:37:10",
+      "dueDate": "2026-12-14T18:30:00",
+      "barcode": "62755567533978",
+      "packageNumber": "5556753397",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "CUMHURİYET Mah. Emek sokak Bina No : 2B Daire No : 4 Kat : 1 BEYLİKDÜZÜ / İstanbul CUMHURİYET BEYLİKDÜZÜ İstanbul",
+      "recipientName": "Lale AYDIN",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "CUMHURİYET",
+      "shippingTown": "BEYLİKDÜZÜ",
+      "shippingCity": "İstanbul",
+      "email": "4804083522_5556753397@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Lale AYDIN",
+      "billingAddress": "Emek Sk emekevler sitesi A1 blok daire 4 CUMHURİYET BEYLİKDÜZÜ İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BEYLİKDÜZÜ",
+      "billingDistrict": "CUMHURİYET",
+      "billingPostalCode": "34520",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 798.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b1fb8c6-7434-5084-7c3e-650606060606",
+          "listingId": "a9dfa0c7-24f9-4bfc-bbda-3d564e4bd0db",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RJBSZ6",
+          "merchantSku": "AERADARPS",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 798.15
+          },
+          "vat": 133.02,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 798.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 169.02
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 140.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 140.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 939
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 939
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Radar ve Akıllı Çöp Kutusu Proje Kiti (HC-SR04 + SG90 Servo + Arduino Uno) - Şemalı ve Kodlu",
+          "orderNumber": "4804083522",
+          "orderDate": "2026-12-14T12:37:10",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600186",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003487231053.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Lale Aydın",
+      "estimatedArrivalDate": "2026-12-16T16:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
