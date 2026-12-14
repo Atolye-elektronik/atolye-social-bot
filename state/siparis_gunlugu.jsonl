@@ -1577,3 +1577,5 @@
 {"an": "2026-12-14T06:41", "kanal": "trendyol", "no": "11925266774", "iade": {"AEJK2040": 1, "AEJK2040DD": 1, "AEJK2040DE": 1}, "durum": "UnDelivered", "kuru": false}
 {"an": "2026-12-14T09:41", "kanal": "hepsiburada", "no": "4804083522", "kod": "AERADARPS", "adet": 1, "dusum": {"AEUNOR3": 1, "AEHCSR04": 1, "AESG90": 1, "AEBB170P": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
 {"an": "2026-12-14T10:41", "kanal": "trendyol", "no": "11915722944", "iade": {"AE12V1A": 1}, "durum": "iade talebi (Accepted)", "kuru": false}
+{"an": "2026-12-14T13:12", "kanal": "shopify", "no": "#1111", "kod": "AESARJKT1", "adet": 2, "dusum": {"AETP4056": 2, "AEPY18650T": 2}, "kuru": false}
+{"an": "2026-12-14T13:12", "kanal": "shopify", "no": "#1111", "kod": "AE4IN1ROBOT-LI", "adet": 1, "dusum": {"AET2WDRBT-P": 1, "AEBBKUCUK": 1, "AEPY18650": 1, "AEUNOR3": 1, "AEL298N": 1, "AEHC06BT": 1, "AEIRKMND": 1, "AEHCSR04": 1, "AESG90": 1, "AEJK2040DE": 1, "AEJK2040": 1, "AECIZGI4": 1}, "kuru": false}
