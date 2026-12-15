@@ -1369,6 +1369,13 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AEESP2WD-LI": {
+   "variant": 69254231621861,
+   "item": 71263987040485,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {
