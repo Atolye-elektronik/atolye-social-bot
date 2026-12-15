@@ -78,17 +78,38 @@
               .cart-inv .is-invalid{border-color:#c0392b;box-shadow:0 0 0 2px rgba(192,57,43,.12)}
               .cart-inv__type{display:flex;gap:8px}
               .cart-inv__type label{flex:1;display:flex;align-items:center;gap:8px;padding:9px 10px;border:1px solid #c9cdd9;border-radius:7px;background:#fff;cursor:pointer;font-weight:600}
-              .cart-inv__type input{accent-color:#17204D;margin:0}
+              .cart-inv__soru{margin:0;font-size:13px;font-weight:600;color:#1b2a4a}
+              .cart-inv__type small{display:block;font-size:11.5px;font-weight:400;color:#6b7280;line-height:1.3}
+              .cart-inv__type.is-invalid label{border-color:#c0392b}
+              .cart-inv__type input{flex:none;accent-color:#17204D;margin:0}
               .cart-inv__type label:has(input:checked){border-color:#17204D;box-shadow:inset 0 0 0 1px #17204D}
               .cart-inv__corp{display:grid;gap:10px}
               .cart-inv__corp[hidden]{display:none}
               .cart-inv__error{margin:0;font-size:12.5px;color:#c0392b}
               @media (max-width:520px){.cart-inv__row{grid-template-columns:1fr}}
             </style>
-            {%- assign inv_tip = cart.attributes['Fatura tipi'] | default: 'Bireysel' -%}
+            {%- assign inv_tip = cart.attributes['Fatura tipi'] -%}
             <div class="cart-inv" data-cart-inv>
               <p class="cart-inv__title">Teslimat ve fatura bilgileri</p>
-              <p class="cart-inv__note">Faturanın doğru kesilmesi için il ve mahalleyi gir, ilçeyi de seçebilirsin. Ödeme sayfasındaki adreste de aynı bilgileri yaz.</p>
+              <p class="cart-inv__soru">Fatura kimin adına kesilsin?</p>
+              <div class="cart-inv__type" role="radiogroup" aria-label="Fatura tipi">
+                <label><input type="radio" name="attributes[Fatura tipi]" value="Bireysel" data-inv-tip {% if inv_tip == 'Bireysel' %}checked{% endif %}><span>Bireysel fatura<small>Kendi adına</small></span></label>
+                <label><input type="radio" name="attributes[Fatura tipi]" value="Kurumsal" data-inv-tip {% if inv_tip == 'Kurumsal' %}checked{% endif %}><span>Kurumsal fatura<small>Şirket, okul, okul aile birliği</small></span></label>
+              </div>
+              <div class="cart-inv__corp" data-inv-corp {% if inv_tip != 'Kurumsal' %}hidden{% endif %}>
+                <label>Firma / kurum unvanı (faturada yazacak tam ad)
+                  <input type="text" name="attributes[Firma unvani]" value="{{ cart.attributes['Firma unvani'] | escape }}" data-inv-req maxlength="150">
+                </label>
+                <div class="cart-inv__row">
+                  <label>Vergi dairesi
+                    <input type="text" name="attributes[Vergi dairesi]" value="{{ cart.attributes['Vergi dairesi'] | escape }}" data-inv-req maxlength="60">
+                  </label>
+                  <label>Vergi no / TC kimlik no
+                    <input type="text" name="attributes[Vergi no]" value="{{ cart.attributes['Vergi no'] | escape }}" data-inv-req data-inv-vkn inputmode="numeric" maxlength="11" placeholder="10 veya 11 hane">
+                  </label>
+                </div>
+              </div>
+              <p class="cart-inv__note">Teslimat için il ve mahalleyi gir, ilçeyi de seçebilirsin. Ödeme sayfasındaki adreste de aynı bilgileri yaz.</p>
               <div class="cart-inv__row">
                 <label>İl
                   <select name="attributes[Il]" data-inv-il data-value="{{ cart.attributes['Il'] | escape }}" required>
@@ -104,23 +125,6 @@
               <label>Mahalle
                 <input type="text" name="attributes[Mahalle]" value="{{ cart.attributes['Mahalle'] | escape }}" data-inv-mahalle maxlength="80" autocomplete="off" placeholder="Örn. Tomalar Mahallesi" required>
               </label>
-              <div class="cart-inv__type" role="radiogroup" aria-label="Fatura tipi">
-                <label><input type="radio" name="attributes[Fatura tipi]" value="Bireysel" data-inv-tip {% if inv_tip != 'Kurumsal' %}checked{% endif %}> Bireysel fatura</label>
-                <label><input type="radio" name="attributes[Fatura tipi]" value="Kurumsal" data-inv-tip {% if inv_tip == 'Kurumsal' %}checked{% endif %}> Kurumsal fatura</label>
-              </div>
-              <div class="cart-inv__corp" data-inv-corp {% if inv_tip != 'Kurumsal' %}hidden{% endif %}>
-                <label>Firma / kurum unvanı
-                  <input type="text" name="attributes[Firma unvani]" value="{{ cart.attributes['Firma unvani'] | escape }}" data-inv-req maxlength="150">
-                </label>
-                <div class="cart-inv__row">
-                  <label>Vergi dairesi
-                    <input type="text" name="attributes[Vergi dairesi]" value="{{ cart.attributes['Vergi dairesi'] | escape }}" data-inv-req maxlength="60">
-                  </label>
-                  <label>Vergi no / TC kimlik no
-                    <input type="text" name="attributes[Vergi no]" value="{{ cart.attributes['Vergi no'] | escape }}" data-inv-req data-inv-vkn inputmode="numeric" maxlength="11" placeholder="10 veya 11 hane">
-                  </label>
-                </div>
-              </div>
               <p class="cart-inv__error" data-inv-error hidden></p>
             </div>
             <script type="application/json" data-inv-data>{"Adana":["Aladağ","Ceyhan","Çukurova","Feke","İmamoğlu","Karaisalı","Karataş","Kozan","Pozantı","Saimbeyli","Sarıçam","Seyhan","Tufanbeyli","Yumurtalık","Yüreğir"],"Adıyaman":["Merkez","Besni","Çelikhan","Gerger","Gölbaşı","Kahta","Samsat","Sincik","Tut"],"Afyonkarahisar":["Merkez","Bayat","Başmakçı","Bolvadin","Çay","Çobanlar","Dazkırı","Dinar","Emirdağ","Evciler","Hocalar","İhsaniye","İscehisar","Kızılören","Sandıklı","Sinanpaşa","Sultandağı","Şuhut"],"Ağrı":["Merkez","Diyadin","Doğubayazıt","Eleşkirt","Hamur","Patnos","Taşlıçay","Tutak"],"Amasya":["Merkez","Göynücek","Gümüşhacıköy","Hamamözü","Merzifon","Suluova","Taşova"],"Ankara":["Akyurt","Altındağ","Amak","Ayaş","Bala","Beypazarı","Çamlıdere","Çankaya","Çubuk","Elmadağ","Etimesgut","Evren","Gölbaşı","Güdül","Haymana","Kahramankazan","Kalecik","Keçiören","Kızılcahamam","Nallıhan","Polatlı","Pursaklar","Sincan","Şereflikoçhisar","Yenimahalle"],"Antalya":["Akseki","Aksu","Alanya","Demre","Döşemealtı","Elmalı","Finike","Gazipaşa","Gündoğmuş","İbradı","Kaş","Kemer","Kepez","Konyaaltı","Korkuteli","Kumluca","Manavgat","Muratpaşa","Serik"],"Artvin":["Merkez","Ardanuç","Arhavi","Borçka","Hopa","Kemalpaşa","Murgul","Şavşat","Yusufeli"],"Aydın":["Bozdoğan","Buharkent","Çine","Didim","Efeler","Germencik","İncirliova","Karacasu","Karpuzlu","Koçarlı","Kuyucak","Kuşadası","Köşk","Nazilli","Sultanhisar","Söke","Yenipazar"],"Balıkesir":["Altıeylül","Ayvalık","Balya","Bandırma","Bigadiç","Burhaniye","Dursunbey","Edremit","Erdek","Gömeç","Gönen","Havran","İvrindi","Karesi","Kepsut","Manyas","Marmara","Savaştepe","Susurluk","Sındırgı"],"Bilecik":["Merkez","Bozüyük","Gölpazarı","İnhisar","Osmaneli","Pazaryeri","Söğüt","Yenipazar"],"Bingöl":["Merkez","Adaklı","Genç","Karlıova","Kiğı","Solhan","Yayladere","Yedisu"],"Bitlis":["Merkez","Adilcevaz","Ahlat","Güroymak","Hizan","Mutki","Tatvan"],"Bolu":["Merkez","Dörtdivan","Gerede","Göynük","Kıbrıscık","Mengen","Mudurnu","Seben","Yeniçağa"],"Burdur":["Merkez","Altınyayla","Ağlasun","Bucak","Çavdır","Çeltikçi","Gölhisar","Karamanlı","Kemer","Tefenni","Yeşilova"],"Bursa":["Büyükorhan","Gemlik","Gürsu","Harmancık","İnegöl","İznik","Karacabey","Keles","Kestel","Mudanya","Mustafakemalpaşa","Nilüfer","Orhaneli","Orhangazi","Osmangazi","Yenişehir","Yıldırım"],"Çanakkale":["Merkez","Ayvacık","Bayramiç","Biga","Bozcaada","Çan","Eceabat","Ezine","Gelibolu","Gökçeada","Lapseki","Yenice"],"Çankırı":["Merkez","Atkaracalar","Bayramören","Çerkeş","Eldivan","Ilgaz","Korgun","Kurşunlu","Kızılırmak","Orta","Şabanözü","Yapraklı"],"Çorum":["Merkez","Alaca","Bayat","Boğazkale","Dodurga","İskilip","Kargı","Laçin","Mecitözü","Ortaköy","Osmancık","Oğuzlar","Sungurlu","Uğurludağ"],"Denizli":["Acıpayam","Babadağ","Baklan","Bekilli","Beyağaç","Bozkurt","Buldan","Çal","Çameli","Çardak","Çivril","Güney","Honaz","Kale","Merkezefendi","Pamukkale","Sarayköy","Serinhisar","Tavas"],"Diyarbakır":["Bağlar","Bismil","Çermik","Çüngüş","Çınar","Dicle","Ergani","Eğil","Hani","Hazro","Kayapınar","Kocaköy","Kulp","Lice","Silvan","Sur","Yenişehir"],"Edirne":["Merkez","Enez","Havsa","İpsala","Keşan","Lalapaşa","Meriç","Süloğlu","Uzunköprü"],"Elazığ":["Merkez","Alacakaya","Arıcak","Ağın","Baskil","Karakoçan","Keban","Kovancılar","Maden","Palu","Sivrice"],"Erzincan":["Merkez","Çayırlı","İliç","Kemah","Kemaliye","Otlukbeli","Refahiye","Tercan","Üzümlü"],"Erzurum":["Aziziye","Aşkale","Çat","Horasan","Hınıs","İspir","Karayazı","Karaçoban","Köprüköy","Narman","Oltu","Olur","Palandöken","Pasinler","Pazaryolu","Şenkaya","Tekman","Tortum","Uzundere","Yakutiye"],"Eskişehir":["Alpu","Beylikova","Çifteler","Günyüzü","Han","İnönü","Mahmudiye","Mihalgazi","Mihalıççık","Odunpazarı","Sarıcakaya","Seyitgazi","Sivrihisar","Tepebaşı"],"Gaziantep":["Araban","İslahiye","Karkamış","Nizip","Nurdağı","Oğuzeli","Şahinbey","Şehitkamil","Yavuzeli"],"Giresun":["Merkez","Alucra","Bulancak","Çamoluk","Çanakçı","Dereli","Doğankent","Espiye","Eynesil","Görele","Güce","Keşap","Piraziz","Şebinkarahisar","Tirebolu","Yağlıdere"],"Gümüşhane":["Merkez","Kelkit","Köse","Kürtün","Şiran","Torul"],"Hakkari":["Merkez","Çukurca","Derecik","Şemdinli","Yüksekova"],"Hatay":["Altınözü","Antakya","Arsuz","Belen","Defne","Dörtyol","Erzin","Hassa","İskenderun","Kumlu","Kırıkhan","Payas","Reyhanlı","Samandağ","Yayladağı"],"Isparta":["Merkez","Aksu","Atabey","Eğirdir","Gelendost","Gönen","Keçiborlu","Senirkent","Şarkikaraağaç","Sütçüler","Uluborlu","Yalvaç","Yenişarbademli"],"Mersin":["Akdeniz","Anamur","Aydıncık","Bozyazı","Çamlıyayla","Erdemli","Gülnar","Mezitli","Mut","Silifke","Tarsus","Toroslar","Yenişehir"],"İstanbul":["Adalar","Arnavutköy","Ataşehir","Avcılar","Bahçelievler","Bakırköy","Bayrampaşa","Bağcılar","Başakşehir","Beykoz","Beylikdüzü","Beyoğlu","Beşiktaş","Büyükçekmece","Çatalca","Çekmeköy","Esenler","Esenyurt","Eyüpsultan","Fatih","Gaziosmanpaşa","Güngören","Kadıköy","Kartal","Kağıthane","Küçükçekmece","Maltepe","Pendik","Sancaktepe","Sarıyer","Silivri","Sultanbeyli","Sultangazi","Şile","Şişli","Tuzla","Ümraniye","Üsküdar","Zeytinburnu"],"İzmir":["Aliağa","Balçova","Bayraklı","Bayındır","Bergama","Beydağ","Bornova","Buca","Çeşme","Çiğli","Dikili","Foça","Gaziemir","Güzelbahçe","Karabağlar","Karaburun","Karşıyaka","Kemalpaşa","Kiraz","Konak","Kınık","Menderes","Menemen","Narlıdere","Ödemiş","Seferihisar","Selçuk","Tire","Torbalı","Urla"],"Kars":["Merkez","Akyaka","Arpaçay","Digor","Kağızman","Sarıkamış","Selim","Susuz"],"Kastamonu":["Merkez","Abana","Araç","Azdavay","Ağlı","Bozkurt","Cide","Çatalzeytin","Daday","Devrekani","Doğanyurt","Hanönü","İhsangazi","İnebolu","Küre","Pınarbaşı","Seydiler","Şenpazar","Taşköprü","Tosya"],"Kayseri":["Akkışla","Bünyan","Develi","Felahiye","Hacılar","İncesu","Kocasinan","Melikgazi","Özvatan","Pınarbaşı","Sarıoğlan","Sarız","Talas","Tomarza","Yahyalı","Yeşilhisar"],"Kırklareli":["Merkez","Babaeski","Demirköy","Kofçaz","Lüleburgaz","Pehlivanköy","Pınarhisar","Vize"],"Kırşehir":["Merkez","Akpınar","Akçakent","Boztepe","Çiçekdağı","Kaman","Mucur"],"Kocaeli":["Başiskele","Çayırova","Darıca","Derince","Dilovası","Gebze","Gölcük","İzmit","Kandıra","Karamürsel","Kartepe","Körfez"],"Konya":["Ahırlı","Akören","Akşehir","Altınekin","Beyşehir","Bozkır","Cihanbeyli","Çeltik","Çumra","Derbent","Derebucak","Doğanhisar","Emirgazi","Ereğli","Güneysınır","Hadim","Halkapınar","Hüyük","Ilgın","Kadınhanı","Karapınar","Karatay","Kulu","Meram","Sarayönü","Selçuklu","Seydişehir","Taşkent","Tuzlukçu","Yalıhüyük","Yunak"],"Kütahya":["Merkez","Altıntaş","Aslanapa","Çavdarhisar","Domaniç","Dumlupınar","Emet","Gediz","Hisarcık","Pazarlar","Simav","Şaphane","Tavşanlı"],"Malatya":["Akçadağ","Arapgir","Arguvan","Battalgazi","Darende","Doğanyol","Doğanşehir","Hekimhan","Kale","Kuluncak","Pütürge","Yazıhan","Yeşilyurt"],"Manisa":["Ahmetli","Akhisar","Alaşehir","Demirci","Gölmarmara","Gördes","Kula","Köprübaşı","Kırkağaç","Salihli","Saruhanlı","Sarıgöl","Selendi","Soma","Şehzadeler","Turgutlu","Yunusemre"],"Kahramanmaraş":["Merkez","Afşin","Andırın","Çağlayancerit","Dulkadiroğlu","Ekinözü","Elbistan","Göksun","Nurhak","Onikişubat","Pazarcık","Türkoğlu"],"Mardin":["Artuklu","Dargeçit","Derik","Kızıltepe","Mazıdağı","Midyat","Nusaybin","Ömerli","Savur","Yeşilli"],"Muğla":["Bodrum","Dalaman","Datça","Fethiye","Kavaklıdere","Köyceğiz","Marmaris","Menteşe","Milas","Ortaca","Seydikemer","Ula","Yatağan"],"Muş":["Merkez","Bulanık","Hasköy","Korkut","Malazgirt","Varto"],"Nevşehir":["Merkez","Acıgöl","Avanos","Derinkuyu","Gülşehir","Hacıbektaş","Kozaklı","Ürgüp"],"Niğde":["Merkez","Altunhisar","Bor","Çamardı","Çiftlik","Ulukışla"],"Ordu":["Akkuş","Altınordu","Aybastı","Çamaş","Çatalpınar","Çaybaşı","Fatsa","Gölköy","Gülyalı","Gürgentepe","İkizce","Kabadüz","Kabataş","Korgan","Kumru","Mesudiye","Perşembe","Ulubey","Ünye"],"Rize":["Merkez","Ardeşen","Çamlıhemşin","Çayeli","Derepazarı","Fındıklı","Güneysu","Hemşin","İkizdere","İyidere","Kalkandere","Pazar"],"Sakarya":["Adapazarı","Akyazı","Arifiye","Erenler","Ferizli","Geyve","Hendek","Karapürçek","Karasu","Kaynarca","Kocaali","Pamukova","Sapanca","Serdivan","Söğütlü","Taraklı"],"Samsun":["19 Mayıs","Alaçam","Asarcık","Atakum","Ayvacık","Bafra","Canik","Çarşamba","Havza","İlkadım","Kavak","Ladik","Salıpazarı","Tekkeköy","Terme","Vezirköprü","Yakakent"],"Siirt":["Merkez","Baykan","Eruh","Kurtalan","Pervari","Şirvan","Tillo"],"Sinop":["Merkez","Ayancık","Boyabat","Dikmen","Durağan","Erfelek","Gerze","Saraydüzü","Türkeli"],"Sivas":["Merkez","Akıncılar","Altınyayla","Divriği","Doğanşar","Gemerek","Gölova","Gürün","Hafik","İmranlı","Kangal","Koyulhisar","Suşehri","Şarkışla","Ulaş","Yıldızeli","Zara"],"Tekirdağ":["Çerkezköy","Çorlu","Ergene","Hayrabolu","Kapaklı","Malkara","Marmaraereğlisi","Muratlı","Saray","Şarköy","Süleymanpaşa"],"Tokat":["Merkez","Almus","Artova","Başçiftlik","Erbaa","Niksar","Pazar","Reşadiye","Sulusaray","Turhal","Yeşilyurt","Zile"],"Trabzon":["Akçaabat","Araklı","Arsin","Beşikdüzü","Çarşıbaşı","Çaykara","Dernekpazarı","Düzköy","Hayrat","Köprübaşı","Maçka","Of","Ortahisar","Şalpazarı","Sürmene","Tonya","Vakfıkebir","Yomra"],"Tunceli":["Merkez","Çemişgezek","Hozat","Mazgirt","Nazımiye","Ovacık","Pertek","Pülümür"],"Şanlıurfa":["Akçakale","Birecik","Bozova","Ceylanpınar","Eyyübiye","Halfeti","Haliliye","Harran","Hilvan","Karaköprü","Siverek","Suruç","Viranşehir"],"Uşak":["Merkez","Banaz","Eşme","Karahallı","Sivaslı","Ulubey"],"Van":["Bahçesaray","Başkale","Çaldıran","Çatak","Edremit","Erciş","Gevaş","Gürpınar","İpekyolu","Muradiye","Özalp","Saray","Tuşba"],"Yozgat":["Merkez","Akdağmadeni","Aydıncık","Boğazlıyan","Çandır","Çayıralan","Çekerek","Kadışehri","Saraykent","Sarıkaya","Sorgun","Şefaatli","Yenifakılı","Yerköy"],"Zonguldak":["Alaplı","Çaycuma","Devrek","Ereğli","Gökçebey","Kilimli","Kozlu"],"Aksaray":["Merkez","Ağaçören","Eskil","Gülağaç","Güzelyurt","Ortaköy","Sarıyahşi","Sultanhanı"],"Bayburt":["Merkez","Aydıntepe","Demirözü"],"Karaman":["Merkez","Ayrancı","Başyayla","Ermenek","Kazımkarabekir","Sarıveliler"],"Kırıkkale":["Merkez","Bahşılı","Balışeyh","Çelebi","Delice","Karakeçili","Keskin","Sulakyurt","Yahşihan"],"Batman":["Merkez","Beşiri","Gercüş","Hasankeyf","Kozluk","Sason"],"Şırnak":["Merkez","Beytüşşebap","Cizre","Güçlükonak","İdil","Silopi","Uludere"],"Bartın":["Merkez","Amasra","Kurucaşile","Ulus"],"Ardahan":["Merkez","Çıldır","Damal","Göle","Hanak","Posof"],"Iğdır":["Merkez","Aralık","Karakoyunlu","Tuzluca"],"Yalova":["Merkez","Altınova","Armutlu","Çiftlikköy","Çınarcık","Termal"],"Karabük":["Merkez","Eflani","Eskipazar","Ovacık","Safranbolu","Yenice"],"Kilis":["Merkez","Elbeyli","Musabeyli","Polateli"],"Osmaniye":["Merkez","Bahçe","Düziçi","Hasanbeyli","Kadirli","Sumbas","Toprakkale"],"Düzce":["Merkez","Akçakoca","Cumayeri","Çilimli","Gölyaka","Gümüşova","Kaynaşlı","Yığılca"]}</script>
@@ -218,6 +222,7 @@
             inv.querySelectorAll('[data-inv-tip]').forEach(function (r) {
               r.addEventListener('change', function () {
                 corp.hidden = !(r.checked && r.value === 'Kurumsal');
+                inv.querySelector('.cart-inv__type').classList.remove('is-invalid');
               });
             });
             inv.addEventListener('input', function (e) { e.target.classList.remove('is-invalid'); });
@@ -227,6 +232,9 @@
           function invCheck() {
             if (!inv) return true;
             var bad = [];
+            var tipKutu = inv.querySelector('.cart-inv__type');
+            var tipSecili = inv.querySelector('[data-inv-tip]:checked');
+            if (!tipSecili) bad.push(tipKutu);
             if (!il.value) bad.push(il);
             if (mah.value.trim().length < 3) bad.push(mah);
             var kurumsal = !corp.hidden;
@@ -242,11 +250,14 @@
             inv.querySelectorAll('.is-invalid').forEach(function (f) { f.classList.remove('is-invalid'); });
             bad.forEach(function (f) { f.classList.add('is-invalid'); });
             if (bad.length) {
-              invErr.textContent = kurumsal
+              invErr.textContent = !tipSecili
+                ? 'Faturanın bireysel mi kurumsal mı kesileceğini seç; il ve mahalleyi de doldur.'
+                : kurumsal
                 ? 'İl, mahalle ve kurumsal fatura bilgilerini (unvan, vergi dairesi, 10 haneli vergi no ya da 11 haneli TC) doldur.'
                 : 'Ödemeye geçmek için il ve mahalleyi doldur.';
               invErr.hidden = false;
-              bad[0].focus();
+              if (bad[0] === tipKutu) { tipKutu.scrollIntoView({block: 'center'}); tipKutu.querySelector('input').focus({preventScroll: true}); }
+              else bad[0].focus();
               return false;
             }
             invErr.hidden = true;
