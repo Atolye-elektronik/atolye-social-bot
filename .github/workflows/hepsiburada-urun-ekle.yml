@@ -14,6 +14,8 @@ on:
           - kategori-ara
           - kuru-calistir
           - gonder
+          - payload-gonder
+          - durum
       count:
         description: "Son kaç Shopify ürünü"
         type: string
@@ -21,6 +23,16 @@ on:
         default: "7"
       kelime:
         description: "kategori-ara için aranacak kelime (ör. robot)"
+        type: string
+        required: false
+        default: ""
+      payload:
+        description: "payload-gonder için repo içindeki hazır payload JSON yolu (ör. content/hb_payload/AEESP2WD-LI.json)"
+        type: string
+        required: false
+        default: ""
+      tracking:
+        description: "durum için trackingId"
         type: string
         required: false
         default: ""
@@ -103,6 +115,30 @@ jobs:
             --count "${{ inputs.count }}" \
             ${{ inputs.barkod_uret && '--barkod-uret' || '' }} \
             --gonder
+
+      - name: Hazır payload gönder
+        if: inputs.islem == 'payload-gonder'
+        env:
+          HEPSIBURADA_MERCHANT_ID: ${{ secrets.HEPSIBURADA_MERCHANT_ID }}
+          HEPSIBURADA_SECRET_KEY: ${{ secrets.HEPSIBURADA_SECRET_KEY }}
+          HEPSIBURADA_DEV_USERNAME: ${{ secrets.HEPSIBURADA_DEV_USERNAME }}
+          HEPSIBURADA_MPOP_USERNAME: ${{ secrets.HEPSIBURADA_MPOP_USERNAME }}
+          HEPSIBURADA_MPOP_PASSWORD: ${{ secrets.HEPSIBURADA_MPOP_PASSWORD }}
+          HEPSIBURADA_ENV: ${{ vars.HEPSIBURADA_ENV || 'prod' }}
+        working-directory: src/marketplaces
+        run: python hepsiburada_urun_ekle.py --payload-dosyasi "$GITHUB_WORKSPACE/${{ inputs.payload }}" --gonder
+
+      - name: Yükleme durumu
+        if: inputs.islem == 'durum'
+        env:
+          HEPSIBURADA_MERCHANT_ID: ${{ secrets.HEPSIBURADA_MERCHANT_ID }}
+          HEPSIBURADA_SECRET_KEY: ${{ secrets.HEPSIBURADA_SECRET_KEY }}
+          HEPSIBURADA_DEV_USERNAME: ${{ secrets.HEPSIBURADA_DEV_USERNAME }}
+          HEPSIBURADA_MPOP_USERNAME: ${{ secrets.HEPSIBURADA_MPOP_USERNAME }}
+          HEPSIBURADA_MPOP_PASSWORD: ${{ secrets.HEPSIBURADA_MPOP_PASSWORD }}
+          HEPSIBURADA_ENV: ${{ vars.HEPSIBURADA_ENV || 'prod' }}
+        working-directory: src/marketplaces
+        run: python hepsiburada_urun_ekle.py --durum "${{ inputs.tracking }}"
 
       - name: Gönderilen ürün kaydını commit'le
         if: inputs.islem == 'gonder'

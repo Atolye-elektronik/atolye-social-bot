@@ -383,7 +383,25 @@ def main() -> None:
                     help="Hepsiburada kategorilerinde arama yapar, categoryId gösterir")
     ap.add_argument("--kategori-dosyasi", metavar="YOL", type=Path,
                     help=f"Eşleme dosyasının yolu (varsayılan {KATEGORI_DOSYASI})")
+    ap.add_argument("--payload-dosyasi", metavar="YOL", type=Path,
+                    help="Hazır pazaryeri payload'ı (JSON liste: categoryId + attributes). "
+                         "Shopify'dan kurmak yerine bunu gönderir (ör. -py şema, pazaryeri açıklaması).")
+    ap.add_argument("--durum", metavar="TRACKING_ID", help="Ürün yükleme durumunu sorgula")
     args = ap.parse_args()
+
+    if args.durum:
+        print(json.dumps(katalog.get_import_status(args.durum), ensure_ascii=False, indent=1)[:4000])
+        return
+
+    if args.payload_dosyasi:
+        hazir = json.loads(args.payload_dosyasi.read_text(encoding="utf-8"))
+        for p in hazir:
+            p["merchant"] = katalog.MERCHANT_ID
+            oz = p["attributes"]
+            print(f"  • {oz['merchantSku']:<18} {oz['Barcode']}  {oz['price']} TL  stok {oz['stock']}  {oz['UrunAdi']}")
+        if args.gonder:
+            print(json.dumps(katalog.create_products(hazir, multipart=True), ensure_ascii=False)[:2000])
+        return
 
     if args.kategori_ara:
         kategori_ara(args.kategori_ara)
