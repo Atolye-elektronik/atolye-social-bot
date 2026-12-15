@@ -1058,6 +1058,49 @@ def py_temizle(svg: str) -> str:
     return svg
 
 
+# 15.12.2026 (kullanıcı): basılı A4 şemadaki karekod, robotun AYNI ADLI blog yazısına gider
+# (ortak karekoddan robot aramasınlar). Yalnız PDF'te, şemanın altındaki boş şeritte; web JPG değişmez.
+# AA pilli 2WD şemaları 2WD yazısına gider (kod aynı). Yeni robot şeması eklerken buraya da ekle.
+BLOG = "https://atolyeelektronik.com/blogs/haberler/"
+QR_BLOG = {
+    "ir-robot": "kumandayla-kontrol-edilen-robot-araba-nasil-yapilir",
+    "bluetooth-robot": "bluetooth-ile-kontrol-edilen-robot-nasil-yapilir",
+    "engelden-kacan-robot": "engelden-kacan-robot-nasil-yapilir-hc-sr04-servo-l298n",
+    "cizgi-robot": "cizgi-izleyen-robot-araba-nasil-yapilir",
+    "3u1-robot": "3u-1-arada-robot-kiti-bluetooth-kumanda-ve-engelden-kacma-tek-kodda",
+    "4u1-robot": "4u-1-arada-robot-kiti-bluetooth-kumanda-engel-ve-cizgi-izleme-tek-kodda",
+    "ir-robot-4wd": "4wd-ir-kumandali-robot-araba-nasil-yapilir",
+    "bluetooth-robot-4wd": "4wd-bluetooth-kontrollu-robot-araba-nasil-yapilir",
+    "engelden-kacan-robot-4wd": "4wd-engelden-kacan-robot-araba-nasil-yapilir",
+    "cizgi-robot-4wd": "4wd-cizgi-izleyen-robot-araba-nasil-yapilir",
+    "3u1-robot-4wd": "4wd-3u-1-arada-robot-kiti-bluetooth-kumanda-ve-engelden-kacma-tek-kodda",
+    "4u1-robot-4wd": "4wd-4u-1-arada-robot-kiti-bluetooth-kumanda-engel-ve-cizgi-izleme-tek-kodda",
+    "esp32-wifi-robot-kiti": "esp32-ile-wifi-kontrollu-4wd-robot-nasil-yapilir",
+    "esp32-wifi-2wd-robot-kiti": "esp32-ile-wifi-kontrollu-2wd-robot-nasil-yapilir",
+}
+
+
+def qr_serit(ad):
+    """PDF altı şerit: karekod + açıklama. Eşleşme yoksa boş."""
+    taban = ad[:-3] if ad.endswith("-aa") else ad
+    if taban not in QR_BLOG:
+        return ""
+    import qrcode
+    from qrcode.image.svg import SvgPathImage
+    url = BLOG + QR_BLOG[taban]
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=1, image_factory=SvgPathImage)
+    q.add_data(url); q.make(fit=True)
+    svg = q.make_image().to_string(encoding="unicode")
+    svg = svg.replace("<svg ", '<svg style="width:150px;height:150px;display:block" ', 1)
+    return (f'<div style="width:{W}px;height:166px;margin-top:8px;display:flex;align-items:center;gap:26px;'
+            f'font-family:Segoe UI,Arial,sans-serif;color:{RENK["baslik"]};box-sizing:border-box;padding:8px 20px;'
+            f'border:2px solid #cfd8e3;border-radius:14px;background:#fff">{svg}'
+            f'<div><div style="font-size:30px;font-weight:800">Bu robotun kodu ve kurulum anlatımı için karekodu okutun</div>'
+            f'<div style="font-size:21px;margin-top:8px;color:{RENK["gri"]}">Arduino kodu · bağlantı şeması · adım adım kurulum · sorun giderme — '
+            f'yalnızca bu robota özel sayfa açılır.</div>'
+            f'<div style="font-size:17px;margin-top:8px;color:{RENK["gri"]}">{esc(url)}</div></div></div>')
+
+
 async def render(adlar):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
@@ -1101,7 +1144,7 @@ async def render(adlar):
             else:
                 svg = SEMALAR[ad[:-3] if AA else ad]().svg()
             (OUT / f"{ad}.svg").write_text(svg, encoding="utf-8")
-            html = f'<html><body style="margin:0">{svg}</body></html>'
+            html = f'<html><body style="margin:0">{svg}{qr_serit(ad)}</body></html>'
             await pg.set_content(html)
             await pg.screenshot(path=str(OUT / f"{ad}.jpg"), type="jpeg", quality=92, clip={"x": 0, "y": 0, "width": W, "height": H})
             await pg.pdf(path=str(OUT / f"{ad}.pdf"), format="A4", landscape=True, print_background=True,
