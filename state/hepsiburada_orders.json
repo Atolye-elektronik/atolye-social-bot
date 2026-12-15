@@ -910,6 +910,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b20de2a-8032-40c2-4fa0-3e6006060606",
+      "status": "Open",
+      "customerId": "4439feb9-3e39-4206-9bfa-9f8e7d4227a5",
+      "orderDate": "2026-12-15T09:28:58",
+      "dueDate": "2026-12-15T18:30:00",
+      "barcode": "62955571271684",
+      "packageNumber": "5557127168",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "öğretmenler sokak no4 daire38 İDEALTEPE MALTEPE İstanbul",
+      "recipientName": "kerem özkan",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "İDEALTEPE",
+      "shippingTown": "MALTEPE",
+      "shippingCity": "İstanbul",
+      "email": "4350034414_5557127168@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "kerem özkan",
+      "billingAddress": "Akşemsettin Mahallesi Kocasinan Caddesi Yildiz Apartmanı No25 Daire4 AKŞEMSETTİN FATİH İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "FATİH",
+      "billingDistrict": "AKŞEMSETTİN",
+      "billingPostalCode": "",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 551.65
+      },
+      "items": [
+        {
+          "lineItemId": "6b20de2a-9d67-e56e-b8b4-5cc606060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 551.65
+          },
+          "vat": 91.94,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 551.65
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 116.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 97.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 97.35
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 649
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 649
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4350034414",
+          "orderDate": "2026-12-15T09:28:58",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "kerem özkan",
+      "estimatedArrivalDate": "2026-12-17T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
