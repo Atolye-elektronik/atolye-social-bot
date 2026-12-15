@@ -2460,6 +2460,40 @@
     "AEJK2040",
     1
    ]
+  ],
+  "AEESP2WD-LI": [
+   [
+    "AET2WDRBT-LI",
+    1
+   ],
+   [
+    "AEESP32-30",
+    1
+   ],
+   [
+    "AEL298N",
+    1
+   ],
+   [
+    "AEHCSR04",
+    1
+   ],
+   [
+    "AESG90",
+    1
+   ],
+   [
+    "AEDIR10K",
+    3
+   ],
+   [
+    "AEJK2040DD",
+    1
+   ],
+   [
+    "AEJK2040DE",
+    1
+   ]
   ]
  },
  "parca_olarak_kalan_setler": {

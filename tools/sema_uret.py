@@ -214,7 +214,7 @@ def robot_govde(s, ek_l=(), bes_kullan=False, ek_b=(), pwm=False, in4="D9"):
     s.bagla("red", ("l298", "OUT1"), ("mA", ""), via=[]); s.bagla("blk", ("l298", "OUT2"), ("mA", " "), via=[])
     s.bagla("red", ("l298", "OUT3"), ("mB", ""), via=[]); s.bagla("blk", ("l298", "OUT4"), ("mB", " "), via=[])
     if W4:
-        for ana, ikinci in (("mA", "mA2"), ("mB", "mB2")):
+        for ana, ikinci in ((("mA", "mA2"), ("mB", "mB2")) if W4 else ()):
             for pin, renk, dx in (("", "red", -22), (" ", "blk", -10)):
                 ax, ay, _ = s.pins[(ana, pin)]; bx, by, _ = s.pins[(ikinci, pin)]
                 s.tel(renk, [(ax, ay), (ax + dx, ay), (ax + dx, by), (bx, by)])
@@ -918,11 +918,12 @@ def sema_esp_hava():
     return s
 
 
-def sema_esp_robot():
+def sema_esp_robot(wd2=False):
+    """wd2=True: 15.12 ESP32 2WD robot (AEESP2WD-LI) — kod/pinler 4WD ile aynı, yalnız 2 motor."""
     global W4
-    W4 = True
+    W4 = not wd2
     try:
-        s = Sema("ESP32 Wi-Fi Kontrollü 4WD Robot Kiti", "4WD Şasi + ESP32 + L298N + HC-SR04 + SG90 + Pil Grubu — telefonda joystick, otomatik engelden kaçma", "AEESP4WD-LI",
+        s = Sema("ESP32 Wi-Fi Kontrollü " + ("2WD" if wd2 else "4WD") + " Robot Kiti", ("2WD" if wd2 else "4WD") + " Şasi + ESP32 + L298N + HC-SR04 + SG90 + Pil Grubu — telefonda joystick, otomatik engelden kaçma", "AEESP2WD-LI" if wd2 else "AEESP4WD-LI",
                  ["L298N: ENA→G14, IN1→G27, IN2→G26, IN3→G25, IN4→G33, ENB→G32 (ENA/ENB jumper'ı çıkarılır).",
                   "HC-SR04: TRIG→G5; ECHO 5V verir → 10 kΩ + 2×10 kΩ bölücüyle G18'e.",
                   "Servo sinyal (turuncu)→G13.",
@@ -945,7 +946,7 @@ def sema_esp_robot():
             s.bagla(renk[inn], ("ard", n), ("l298", inn), via=[])
         s.bagla("red", ("l298", "OUT1"), ("mA", ""), via=[]); s.bagla("blk", ("l298", "OUT2"), ("mA", " "), via=[])
         s.bagla("red", ("l298", "OUT3"), ("mB", ""), via=[]); s.bagla("blk", ("l298", "OUT4"), ("mB", " "), via=[])
-        for ana, ikinci in (("mA", "mA2"), ("mB", "mB2")):
+        for ana, ikinci in ((("mA", "mA2"), ("mB", "mB2")) if W4 else ()):
             for pin, r, dx in (("", "red", -22), (" ", "blk", -10)):
                 ax, ay, _ = s.pins[(ana, pin)]; bx, by, _ = s.pins[(ikinci, pin)]
                 s.tel(r, [(ax, ay), (ax + dx, ay), (ax + dx, by), (bx, by)]); s.dugum(bx, by, r); s.dugum(ax + dx, ay, r)
@@ -986,7 +987,7 @@ SEMALAR = {
     "dht11-lcd-kiti": sema_dht, "rtc-lcd-kiti": sema_rtc, "pir-alarm-kiti": sema_alarm,
     "rfid-kilit-kiti": sema_rfid, "step-motor-kiti": sema_step,
     "park-sensoru-kiti": sema_park, "radar-cop-kutusu-kiti": sema_radar, "akilli-fan-kiti": sema_fan,
-    "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik, "dfplayer-hoparlor-seti": sema_dfplayer, "dfplayer-uno-seti": lambda: sema_dfplayer(uno=True),
+    "gunes-takip-kiti": sema_gunes, "esp32-akilli-ev-kiti": sema_esp_ev, "esp32-hava-istasyonu-kiti": sema_esp_hava, "esp32-wifi-robot-kiti": sema_esp_robot, "esp32-wifi-2wd-robot-kiti": lambda: sema_esp_robot(wd2=True), "bluetooth-ev-kiti": sema_btev, "rfid-yoklama-kiti": sema_rfidlcd, "trafik-lambasi-kiti": sema_trafik, "dfplayer-hoparlor-seti": sema_dfplayer, "dfplayer-uno-seti": lambda: sema_dfplayer(uno=True),
     "sesli-pir-alarm-kiti": sema_alarm_ses, "sesli-rtc-saat-kiti": sema_rtc_ses, "sesli-rfid-kilit-kiti": sema_rfid_ses, "sesli-park-sensoru-kiti": sema_park_ses,
     "sesli-radar-cop-kutusu-kiti": sema_radar_ses, "sesli-bluetooth-ev-kiti": sema_btev_ses, "sesli-rfid-yoklama-kiti": sema_rfidlcd_ses, "sesli-trafik-lambasi-kiti": sema_trafik_ses,
     "mini-vantilator-seti": sema_vantilator, "fen-deney-seti": sema_fen, "temel-devre-seti": sema_temel,
