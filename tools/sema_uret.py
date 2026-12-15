@@ -1058,7 +1058,7 @@ def py_temizle(svg: str) -> str:
     return svg
 
 
-# 15.12.2026 (kullanıcı): basılı A4 şemadaki karekod, robotun AYNI ADLI blog yazısına gider
+# 15.12.2026 (kullanıcı): basılı A4 şemadaki karekod, robotun/projenin AYNI ADLI blog yazısına gider
 # (ortak karekoddan robot aramasınlar). Yalnız PDF'te, şemanın altındaki boş şeritte; web JPG değişmez.
 # AA pilli 2WD şemaları 2WD yazısına gider (kod aynı). Yeni robot şeması eklerken buraya da ekle.
 BLOG = "https://atolyeelektronik.com/blogs/haberler/"
@@ -1077,7 +1077,37 @@ QR_BLOG = {
     "4u1-robot-4wd": "4wd-4u-1-arada-robot-kiti-bluetooth-kumanda-engel-ve-cizgi-izleme-tek-kodda",
     "esp32-wifi-robot-kiti": "esp32-ile-wifi-kontrollu-4wd-robot-nasil-yapilir",
     "esp32-wifi-2wd-robot-kiti": "esp32-ile-wifi-kontrollu-2wd-robot-nasil-yapilir",
+    # 15.12 (kullanıcı): tüm proje setleri de kendi yazısına
+    "esp32-akilli-ev-kiti": "esp32-ile-wifi-akilli-ev-nasil-yapilir",
+    "esp32-hava-istasyonu-kiti": "esp32-ile-wifi-hava-istasyonu-nasil-yapilir",
+    "akilli-fan-kiti": "arduino-ile-akilli-fan-termostat",
+    "bluetooth-ev-kiti": "arduino-ile-bluetooth-ev-otomasyonu",
+    "gunes-takip-kiti": "arduino-ile-gunes-takip-sistemi",
+    "park-sensoru-kiti": "arduino-ile-park-sensoru-nasil-yapilir",
+    "radar-cop-kutusu-kiti": "arduino-ile-radar-ve-akilli-cop-kutusu",
+    "rfid-yoklama-kiti": "arduino-ile-rfid-kartli-gecis-ve-yoklama",
+    "rfid-kilit-kiti": "rfid-kartli-akilli-kilit-sistemi-nasil-kurulur",
+    "trafik-lambasi-kiti": "arduino-nano-ile-trafik-lambasi-ve-yaya-butonu",
+    "pir-alarm-kiti": "pir-sensorlu-hareket-algilayan-alarm-sistemi-nasil-yapilir",
+    "dht11-lcd-kiti": "arduino-ile-mini-hava-istasyonu-nasil-yapilir",
+    "rtc-lcd-kiti": "arduino-ile-dijital-saat-ve-takvim-projesi-nasil-yapilir",
+    "step-motor-kiti": "step-motor-ile-hassas-konumlandirma-nasil-yapilir",
+    "dfplayer-hoparlor-seti": "arduino-ile-mp3-calma-dfplayer-mini-hoparlor",
+    "dfplayer-uno-seti": "arduino-ile-mp3-calma-dfplayer-mini-hoparlor",
+    "sesli-park-sensoru-kiti": "arduino-ile-sesli-park-sensoru",
+    "sesli-radar-cop-kutusu-kiti": "arduino-ile-sesli-akilli-cop-kutusu",
+    "sesli-rfid-yoklama-kiti": "arduino-ile-sesli-rfid-yoklama-sistemi",
+    "sesli-bluetooth-ev-kiti": "arduino-ile-sesli-bluetooth-ev-otomasyonu",
+    "sesli-trafik-lambasi-kiti": "arduino-nano-ile-sesli-trafik-lambasi",
+    "sesli-pir-alarm-kiti": "arduino-ile-sesli-hareket-alarmi",
+    "sesli-rtc-saat-kiti": "arduino-ile-sesli-dijital-saat-takvim",
+    "sesli-rfid-kilit-kiti": "arduino-ile-sesli-rfid-akilli-kilit",
+    # kodsuz fen setleri: ayrı yazı yok, ortak fen deneyleri yazısı
+    "fen-deney-seti": "breadboardda-ilk-devre-pil-anahtar-motor-ve-ampulle-fen-deneyleri",
+    "temel-devre-seti": "breadboardda-ilk-devre-pil-anahtar-motor-ve-ampulle-fen-deneyleri",
+    "mini-vantilator-seti": "breadboardda-ilk-devre-pil-anahtar-motor-ve-ampulle-fen-deneyleri",
 }
+KODSUZ = {"fen-deney-seti", "temel-devre-seti", "mini-vantilator-seti"}
 
 
 def qr_serit(ad):
@@ -1092,12 +1122,18 @@ def qr_serit(ad):
     q.add_data(url); q.make(fit=True)
     svg = q.make_image().to_string(encoding="unicode")
     svg = svg.replace("<svg ", '<svg style="width:150px;height:150px;display:block" ', 1)
+    if taban in KODSUZ:
+        ust = "Deneyler ve kurulum anlatımı için karekodu okutun"
+        alt = "Seri/paralel devre deneyleri · bağlantı adımları · sorun giderme — bu sete uygun sayfa açılır."
+    else:
+        nesne = "robotun" if "robot" in taban else "projenin"
+        ust = f"Bu {nesne} kodu ve kurulum anlatımı için karekodu okutun"
+        alt = f"Arduino kodu · bağlantı şeması · adım adım kurulum · sorun giderme — yalnızca bu {"robota" if "robot" in taban else "projeye"} özel sayfa açılır."
     return (f'<div style="width:{W}px;height:166px;margin-top:8px;display:flex;align-items:center;gap:26px;'
             f'font-family:Segoe UI,Arial,sans-serif;color:{RENK["baslik"]};box-sizing:border-box;padding:8px 20px;'
             f'border:2px solid #cfd8e3;border-radius:14px;background:#fff">{svg}'
-            f'<div><div style="font-size:30px;font-weight:800">Bu robotun kodu ve kurulum anlatımı için karekodu okutun</div>'
-            f'<div style="font-size:21px;margin-top:8px;color:{RENK["gri"]}">Arduino kodu · bağlantı şeması · adım adım kurulum · sorun giderme — '
-            f'yalnızca bu robota özel sayfa açılır.</div>'
+            f'<div><div style="font-size:30px;font-weight:800">{ust}</div>'
+            f'<div style="font-size:21px;margin-top:8px;color:{RENK["gri"]}">{alt}</div>'
             f'<div style="font-size:17px;margin-top:8px;color:{RENK["gri"]}">{esc(url)}</div></div></div>')
 
 
