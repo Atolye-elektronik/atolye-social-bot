@@ -1,4 +1,135 @@
 {
   "newOrderItems": [],
-  "packages": []
+  "packages": [
+    {
+      "id": "6b21afe4-b840-6bd3-0573-136806060606",
+      "status": "Open",
+      "customerId": "7bd96d39-41b6-48c4-adb9-3b7b6e08206d",
+      "orderDate": "2026-12-16T00:23:47",
+      "dueDate": "2026-12-16T18:30:00",
+      "barcode": "62955574857050",
+      "packageNumber": "5557485705",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Easy Point Esnaf - Suan Binoi Butik- DAVUTPAŞA MAH. ATATÜRK CAD. NO:24/B DAVUTPAŞA ESENLER İSTANBUL",
+      "recipientName": "Buğra APAY",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "DAVUTPAŞA",
+      "shippingTown": "ESENLER",
+      "shippingCity": "İstanbul",
+      "email": "4052889703_5557485705@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Buğra APAY",
+      "billingAddress": "Davutpaşa Mah. 64. Sk. Bina No:3 Daire No:1 Esenler/İstanbul DAVUTPAŞA ESENLER İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "ESENLER",
+      "billingDistrict": "DAVUTPAŞA",
+      "billingPostalCode": "34220",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 551.65
+      },
+      "items": [
+        {
+          "lineItemId": "6b21afe4-d354-ac10-976b-1ebb06060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 551.65
+          },
+          "vat": 91.94,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 551.65
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 116.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 97.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 97.35
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 649
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 649
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4052889703",
+          "orderDate": "2026-12-16T00:23:47",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "BUĞRA APAY",
+      "estimatedArrivalDate": "2026-12-18T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    }
+  ]
 }
