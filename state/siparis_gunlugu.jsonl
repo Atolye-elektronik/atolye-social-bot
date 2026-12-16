@@ -1606,3 +1606,7 @@
 {"an": "2026-12-16T03:13", "kanal": "hepsiburada", "no": "4052889703", "kod": "AEESP32-30", "adet": 1, "dusum": {"AEESP32-30": 1}, "kuru": false}
 {"an": "2026-12-16T07:30", "kanal": "trendyol", "no": "11947605472", "kod": "AERADARPS", "adet": 1, "dusum": {"AEUNOR3": 1, "AEHCSR04": 1, "AESG90": 1, "AEBB170P": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
 {"an": "2026-12-16T07:30", "kanal": "hepsiburada", "no": "4693731091", "kod": "AEPY18650T", "adet": 2, "dusum": {"AEPY18650T": 2}, "kuru": false}
+{"an": "2026-12-16T13:42", "kanal": "hepsiburada", "no": "4693731091", "iade": {"AEPY18650T": 2}, "durum": "CancelledByCustomer", "kuru": false}
+{"an": "2026-12-16T13:42", "kanal": "trendyol", "no": "11948846429", "kod": "AETEMDEF", "adet": 1, "dusum": {"AETEMDEF": 1}, "kuru": false}
+{"an": "2026-12-16T13:42", "kanal": "trendyol", "no": "11948061574", "kod": "AE9VPILSKT1", "adet": 3, "dusum": {"AE9VPILSKT1": 3}, "kuru": false}
+{"an": "2026-12-16T13:42", "kanal": "n11", "no": "254475696427", "kod": "AESARJKT1", "adet": 1, "dusum": {"AETP4056": 1, "AEPY18650T": 1}, "kuru": false}
