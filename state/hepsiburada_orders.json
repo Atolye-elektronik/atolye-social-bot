@@ -1,4 +1,135 @@
 {
   "newOrderItems": [],
-  "packages": []
+  "packages": [
+    {
+      "id": "6b22d36f-7e6a-3f3d-12d5-9b4306060606",
+      "status": "Open",
+      "customerId": "925649f1-1302-4da8-9038-33ae58dcb821",
+      "orderDate": "2026-12-16T21:07:42",
+      "dueDate": "2026-12-17T18:30:00",
+      "barcode": "62755578419498",
+      "packageNumber": "5557841949",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Kürkçüler mahallesi Kürkçüler 3 sokak. Memursen Toki Konutları C2/Blok No:39 /Daire 11 BOLU KÜRKÇÜLER MERKEZ Bolu",
+      "recipientName": "Arif Çevik",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KÜRKÇÜLER",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Bolu",
+      "email": "4542402233_5557841949@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Arif Çevik",
+      "billingAddress": "Kürkçüler mahallesi Kürkçüler 3 sokak. Memursen Toki Konutları C2/Blok No:39 /Daire 11 BOLU KÜRKÇÜLER MERKEZ Bolu",
+      "billingCity": "Bolu",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "KÜRKÇÜLER",
+      "billingPostalCode": "14300",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1369
+      },
+      "items": [
+        {
+          "lineItemId": "6b22d36e-c105-d539-d1df-dfad06060606",
+          "listingId": "288f6cbc-60f5-4966-a48b-5d624daca627",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000O9UO3S",
+          "merchantSku": "AECIZGIRBT-LI",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1369
+          },
+          "vat": 228.17,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1369
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 246.42
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1369
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1369
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Çizgi Izleyen Robot Araba Kiti - 18650 Pil Yuvalı Set",
+          "orderNumber": "4542402233",
+          "orderDate": "2026-12-16T21:07:42",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600124",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003291808237.jpg",
+          "deci": 2
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Arif Çevik",
+      "estimatedArrivalDate": "2026-12-20T16:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    }
+  ]
 }
