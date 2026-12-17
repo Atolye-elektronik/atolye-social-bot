@@ -1,22 +1,7 @@
 {
-  "content": [
-    {
-      "creationDate": 1797511329200,
-      "customerId": 231334972,
-      "id": 475896790,
-      "imageUrl": "https://cdn.dsmcdn.com//ty2020/prod/QC_ENRICHMENT/20261114/21/9f4c97f1-0a48-3705-ae82-655787c67c2e/1_org_zoom.jpg",
-      "productName": "Yuvarlak DC Motor + Sarı Pervane Seti (3V) - 1 Motor + 1 Pervane",
-      "public": true,
-      "showUserName": false,
-      "status": "WAITING_FOR_ANSWER",
-      "text": "ürünün açıklamasında 1dc motor+1 pervane yazıyor ama sadece dc motor geldi",
-      "userName": "",
-      "webUrl": "https://www.trendyol.com/ty/ty-p-1253464749?merchantId=1258869",
-      "productMainId": "AEMOTPRV-1-Y"
-    }
-  ],
+  "content": [],
   "page": 0,
   "size": 50,
-  "totalElements": 1,
-  "totalPages": 1
+  "totalElements": 0,
+  "totalPages": 0
 }
