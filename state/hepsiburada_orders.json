@@ -260,6 +260,266 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b263f6c-2f7e-e929-1d8b-9a9206060606",
+      "status": "Open",
+      "customerId": "9a528c6a-93db-437e-84e9-89ba16f60cec",
+      "orderDate": "2026-12-19T11:25:15",
+      "dueDate": "2026-12-21T18:30:00",
+      "barcode": "62755587636033",
+      "packageNumber": "5558763603",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "süreyya sokak, numara 3 kapı numarası 8, zil oya ali SARIGÖL GAZİOSMANPAŞA İstanbul",
+      "recipientName": "kerem denizkaya",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SARIGÖL",
+      "shippingTown": "GAZİOSMANPAŞA",
+      "shippingCity": "İstanbul",
+      "email": "4105748156_5558763603@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "kerem denizkaya",
+      "billingAddress": "süreyya sokak, numara 3 kapı numarası 8, zil oya ali SARIGÖL GAZİOSMANPAŞA İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "GAZİOSMANPAŞA",
+      "billingDistrict": "SARIGÖL",
+      "billingPostalCode": "34245",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1459
+      },
+      "items": [
+        {
+          "lineItemId": "6b263f6b-0a1e-fbf0-4a89-d40406060606",
+          "listingId": "39b9e21a-ca4d-45fb-aba1-6c3c79a69175",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000UHPZ3T",
+          "merchantSku": "AEESP2WD-LI",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1459
+          },
+          "vat": 243.17,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1459
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 262.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1459
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1459
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik ESP32 Wi-Fi Kontrollü 2WD Robot Araba Kiti - 18650 Pil Yuvalı (L298N + HC-SR04 + SG90)",
+          "orderNumber": "4105748156",
+          "orderDate": "2026-12-19T11:25:15",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600544",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003510827775.jpg",
+          "deci": 3
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Kerem Denizkaya",
+      "estimatedArrivalDate": "2026-12-23T16:30:00Z",
+      "totalDeci": 3,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b266759-1405-e35a-022a-7db006060606",
+      "status": "Open",
+      "customerId": "355b7bbb-8257-4d21-a698-a1e537c39057",
+      "orderDate": "2026-12-19T14:15:35",
+      "dueDate": "2026-12-21T18:30:00",
+      "barcode": "62955588240594",
+      "packageNumber": "5558824059",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": " KİBAR SK No:21A1 D/4 A Blok B giriş HANŞEHİR KONAKLARI 1  HANLIKÖY ARİFİYE Sakarya",
+      "recipientName": "Burak ORTA",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "HANLIKÖY",
+      "shippingTown": "ARİFİYE",
+      "shippingCity": "Sakarya",
+      "email": "4118357245_5558824059@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Burak ORTA",
+      "billingAddress": " KİBAR SK No:21A1 D/4 A Blok B giriş HANŞEHİR KONAKLARI 1  HANLIKÖY ARİFİYE Sakarya",
+      "billingCity": "Sakarya",
+      "billingTown": "ARİFİYE",
+      "billingDistrict": "HANLIKÖY",
+      "billingPostalCode": "54580",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 120.53
+      },
+      "items": [
+        {
+          "lineItemId": "6b266757-3c08-1618-42db-04c806060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 60.265
+          },
+          "vat": 20.09,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 120.53
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 10.64
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 21.28
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.905
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 141.81
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4118357245",
+          "orderDate": "2026-12-19T14:15:35",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "BURAK ORTA",
+      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
