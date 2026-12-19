@@ -1,6 +1,17 @@
 {
  "gonderilen": {
-  "#1104": {"dosya": "gid://shopify/GenericFile/47674866073829", "tarih": "2026-12-13T16:11:50+00:00"}
+  "#1104": {
+   "dosya": "gid://shopify/GenericFile/47674866073829",
+   "tarih": "2026-12-13T16:11:50+00:00"
+  },
+  "#1063": {
+   "dosya": "gid://shopify/GenericFile/47812236476645",
+   "tarih": "2026-12-19T18:38:06+00:00"
+  },
+  "#1062": {
+   "dosya": "gid://shopify/GenericFile/47812235919589",
+   "tarih": "2026-12-19T18:38:09+00:00"
+  }
  },
  "uyarilan": {}
 }
