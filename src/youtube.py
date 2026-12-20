@@ -63,7 +63,7 @@ def _split_caption(caption: str) -> tuple[str, str, list[str]]:
     title = next((ln for ln in lines if ln), "Atolye Elektronik")
     title = re.sub(r"#\w+", "", title).strip(" -–—•")[:95] or "Atolye Elektronik"
     tags = [t.lstrip("#") for t in re.findall(r"#\w+", caption)][:15]
-    return title, caption.strip() + _rehber_altbilgi(caption), tags
+    return title, kod_linki_ekle(caption.strip() + _rehber_altbilgi(caption)), tags
 
 
 # 14.12.2026: yapay zeka gorunurlugu. Google/Gemini YouTube aciklamalarini okuyor;
@@ -104,6 +104,75 @@ def _rehber_altbilgi(caption: str) -> str:
     if "defter" not in satir.lower() and any(a in tum for a in ("arduino", "esp32", "robot", "kod")):
         ek.append(_KOD_DEPOSU)
     return "\n\n" + "\n".join(ek)
+
+
+# 20.12.2026 (kullanici): videodaki projenin KOD sayfasi aciklamanin basina yazilir.
+# Eslesme aciklamadaki urun linkinden yapilir (urun handle baslangici -> blog yazisi).
+_BLOG = "https://atolyeelektronik.com/blogs/haberler/"
+_KOD_SAYFASI = [
+    ("ir-kumandali-robot-araba-kiti", "IR kumandalı robot", "kumandayla-kontrol-edilen-robot-araba-nasil-yapilir"),
+    ("bluetooth-kontrollu-robot-kiti", "Bluetooth robot", "bluetooth-ile-kontrol-edilen-robot-nasil-yapilir"),
+    ("arduino-2wd-servolu-engelden-kacan-robot", "Engelden kaçan robot", "engelden-kacan-robot-nasil-yapilir-hc-sr04-servo-l298n"),
+    ("cizgi-izleyen-robot-araba", "Çizgi izleyen robot", "cizgi-izleyen-robot-araba-nasil-yapilir"),
+    ("3u-1-arada", "3'ü 1 arada robot", "3u-1-arada-robot-kiti-bluetooth-kumanda-ve-engelden-kacma-tek-kodda"),
+    ("4u-1-arada", "4'ü 1 arada robot", "4u-1-arada-robot-kiti-bluetooth-kumanda-engel-ve-cizgi-izleme-tek-kodda"),
+    ("4wd-ir-kumandali", "4WD IR kumandalı robot", "4wd-ir-kumandali-robot-araba-nasil-yapilir"),
+    ("4wd-bluetooth", "4WD Bluetooth robot", "4wd-bluetooth-kontrollu-robot-araba-nasil-yapilir"),
+    ("4wd-servolu-engelden-kacan", "4WD engelden kaçan robot", "4wd-engelden-kacan-robot-araba-nasil-yapilir"),
+    ("4wd-cizgi-izleyen", "4WD çizgi izleyen robot", "4wd-cizgi-izleyen-robot-araba-nasil-yapilir"),
+    ("4wd-3u-1-arada", "4WD 3'ü 1 arada robot", "4wd-3u-1-arada-robot-kiti-bluetooth-kumanda-ve-engelden-kacma-tek-kodda"),
+    ("4wd-4u-1-arada", "4WD 4'ü 1 arada robot", "4wd-4u-1-arada-robot-kiti-bluetooth-kumanda-engel-ve-cizgi-izleme-tek-kodda"),
+    ("esp32-wifi-kontrollu-4wd", "ESP32 4WD robot", "esp32-ile-wifi-kontrollu-4wd-robot-nasil-yapilir"),
+    ("esp32-wifi-kontrollu-2wd", "ESP32 2WD robot", "esp32-ile-wifi-kontrollu-2wd-robot-nasil-yapilir"),
+    ("esp32-wifi-akilli-ev", "ESP32 akıllı ev", "esp32-ile-wifi-akilli-ev-nasil-yapilir"),
+    ("esp32-wifi-hava-istasyonu", "ESP32 hava istasyonu", "esp32-ile-wifi-hava-istasyonu-nasil-yapilir"),
+    ("akilli-fan-termostat", "Akıllı fan termostat", "arduino-ile-akilli-fan-termostat"),
+    ("bluetooth-ev-otomasyonu", "Bluetooth ev otomasyonu", "arduino-ile-bluetooth-ev-otomasyonu"),
+    ("gunes-takip-sistemi", "Güneş takip sistemi", "arduino-ile-gunes-takip-sistemi"),
+    ("park-sensoru-proje-kiti", "Park sensörü", "arduino-ile-park-sensoru-nasil-yapilir"),
+    ("radar-ve-akilli-cop-kutusu", "Radar ve akıllı çöp kutusu", "arduino-ile-radar-ve-akilli-cop-kutusu"),
+    ("rfid-kartli-gecis-ve-yoklama", "RFID yoklama", "arduino-ile-rfid-kartli-gecis-ve-yoklama"),
+    ("rfid-kartli-akilli-kilit", "RFID akıllı kilit", "rfid-kartli-akilli-kilit-sistemi-nasil-kurulur"),
+    ("trafik-lambasi-ve-yaya-butonu", "Trafik lambası", "arduino-nano-ile-trafik-lambasi-ve-yaya-butonu"),
+    ("hareket-algilayan-alarm", "Hareket algılayan alarm", "pir-sensorlu-hareket-algilayan-alarm-sistemi-nasil-yapilir"),
+    ("sicaklik-nem-izleme", "Sıcaklık ve nem ölçer", "arduino-ile-mini-hava-istasyonu-nasil-yapilir"),
+    ("dijital-saat-takvim", "Dijital saat ve takvim", "arduino-ile-dijital-saat-ve-takvim-projesi-nasil-yapilir"),
+    ("step-motor-ile-hassas", "Step motor konumlandırma", "step-motor-ile-hassas-konumlandirma-nasil-yapilir"),
+    ("dfplayer-mini-mp3-modulu-hoparlor", "DFPlayer MP3 çalma", "arduino-ile-mp3-calma-dfplayer-mini-hoparlor"),
+    ("arduino-uno-dfplayer", "DFPlayer MP3 çalma", "arduino-ile-mp3-calma-dfplayer-mini-hoparlor"),
+    ("sesli-park-sensoru", "Sesli park sensörü", "arduino-ile-sesli-park-sensoru"),
+    ("sesli-radar-ve-akilli-cop-kutusu", "Sesli akıllı çöp kutusu", "arduino-ile-sesli-akilli-cop-kutusu"),
+    ("sesli-rfid-kartli-gecis", "Sesli RFID yoklama", "arduino-ile-sesli-rfid-yoklama-sistemi"),
+    ("sesli-bluetooth-ev", "Sesli Bluetooth ev otomasyonu", "arduino-ile-sesli-bluetooth-ev-otomasyonu"),
+    ("sesli-trafik-lambasi", "Sesli trafik lambası", "arduino-nano-ile-sesli-trafik-lambasi"),
+    ("sesli-hareket-algilayan-alarm", "Sesli hareket alarmı", "arduino-ile-sesli-hareket-alarmi"),
+    ("sesli-dijital-saat", "Sesli dijital saat", "arduino-ile-sesli-dijital-saat-takvim"),
+    ("sesli-rfid-kartli-akilli-kilit", "Sesli RFID akıllı kilit", "arduino-ile-sesli-rfid-akilli-kilit"),
+    ("arduino-baslangic-seti", "46 parça set uygulamaları", "arduino-baslangic-seti-46-parca-uygulama-kitapcigi"),
+    ("arduino-proje-ve-uygulama-gelistirme-seti", "56 parça set uygulamaları", "arduino-proje-gelistirme-seti-56-parca-uygulama-kitapcigi"),
+    ("arduino-ileri-seviye-kutulu-egitim-seti", "88 parça set uygulamaları", "arduino-ileri-seviye-egitim-seti-88-parca-uygulama-kitapcigi"),
+]
+
+
+def kod_linki_ekle(aciklama: str) -> str:
+    """Aciklamadaki urun linklerine gore kod sayfasi satirini ilk satirin altina ekler."""
+    bulunan: list[tuple[str, str]] = []
+    for handle in re.findall(r"/products/([a-z0-9-]+)", aciklama):
+        for bas, ad, blog in _KOD_SAYFASI:
+            if handle.startswith(bas):
+                if blog not in [b for _, b in bulunan]:
+                    bulunan.append((ad, blog))
+                break
+    bulunan = [(a, b) for a, b in bulunan if _BLOG + b not in aciklama]
+    if not bulunan:
+        return aciklama
+    if len(bulunan) == 1:
+        ek = f"💻 {bulunan[0][0]} – Arduino kodu ve bağlantı şeması: {_BLOG}{bulunan[0][1]}"
+    else:
+        ek = "💻 Arduino kodları ve bağlantı şemaları:\n" + "\n".join(f"• {a}: {_BLOG}{b}" for a, b in bulunan[:6])
+    ilk, _, kalan = aciklama.partition("\n")
+    yeni = ilk + "\n\n" + ek + "\n\n" + kalan.lstrip("\n")
+    return yeni.rstrip() if len(yeni) <= 5000 else aciklama
 
 
 def publish(caption: str, media_path: str | None, is_video: bool = True, extra: dict | None = None) -> str:

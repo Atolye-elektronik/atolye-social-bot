@@ -1,7 +1,7 @@
 """14.12.2026 — Yayindaki YouTube videolarinin aciklamasina rehber + kod deposu altbilgisi ekler.
 
 state/published.json'daki youtube id'lerini gezer; aciklamada rehber linki yoksa
-src/youtube._rehber_altbilgi ile ayni altbilgiyi sona ekler. Baslik/etiket/kategori korunur.
+src/youtube._rehber_altbilgi ile ayni altbilgiyi sona ekler. 20.12.2026: projenin kod sayfasi linki de ilk satirin altina eklenir (kod_linki_ekle). Baslik/etiket/kategori korunur.
 Kullanim:  python tools/youtube_aciklama_guncelle.py [--uygula]   (varsayilan: sadece listeler)
 """
 from __future__ import annotations
@@ -34,13 +34,16 @@ def main() -> None:
         for it in r.json().get("items", []):
             sn = it["snippet"]
             ek = youtube._rehber_altbilgi(sn.get("title", "") + "\n" + sn.get("description", ""))
-            if not ek:
+            eski = sn.get("description", "").replace("\r\n", "\n")
+            yeni = youtube.kod_linki_ekle(eski.rstrip() + ek)
+            if yeni.strip() == eski.strip():
                 continue
-            print(f"  + {it['id']}  {sn['title'][:60]}  -> {ek.strip().splitlines()[0][:60]}")
+            kod = [s for s in yeni.splitlines() if "/blogs/haberler/" in s and s not in eski]
+            print(f"  + {it['id']}  {sn['title'][:60]}  -> {' ; '.join(kod) or ek.strip().splitlines()[0][:60]}")
             if not uygula:
                 continue
             govde = {"id": it["id"], "snippet": {
-                "title": sn["title"], "description": (sn.get("description", "").rstrip() + ek)[:5000],
+                "title": sn["title"], "description": yeni[:5000],
                 "categoryId": sn.get("categoryId", "22"), "tags": sn.get("tags", []),
                 "defaultLanguage": sn.get("defaultLanguage"),
             }}
