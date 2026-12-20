@@ -69,24 +69,22 @@ def ty_katalog_yenile():
     onlara HIC gitmiyordu - sessizce atlaniyorlardi. Artik her dagitimda
     tazeleniyor; ag/kimlik hatasinda eski dosyaya dusuluyor.
     """
-    import base64
-    import requests
-    sid = os.environ["TRENDYOL_SUPPLIER_ID"]
-    au = base64.b64encode(("%s:%s" % (os.environ["TRENDYOL_API_KEY"],
-                                      os.environ["TRENDYOL_API_SECRET"])).encode()).decode()
-    h = {"Authorization": "Basic " + au, "User-Agent": "%s - SelfIntegration" % sid}
-    tum, sayfa = [], 0
+    # 20.12.2026: eski /products ucu kapandi (426 Upgrade Required); snapshot'a dusunce
+    # yeni 48 ilan stok almiyordu. V2 /products/approved icerik bazli, barkodlar "variants"ta.
+    import trendyol_client as tc
+    kayit, sayfa = [], 0
     while True:
-        r = requests.get("https://apigw.trendyol.com/integration/product/sellers/%s/products" % sid,
-                         params={"page": sayfa, "size": 200, "approved": "true"}, headers=h, timeout=90)
-        r.raise_for_status()
-        j = r.json()
-        tum.extend(j.get("content") or [])
+        j = tc.get_approved_products(page=sayfa, size=100)
+        for c in j.get("content") or []:
+            for v in c.get("variants") or []:
+                if v.get("stockCode"):
+                    kayit.append({"stockCode": v["stockCode"], "barcode": v.get("barcode"),
+                                  "quantity": (v.get("stock") or {}).get("quantity"), "title": c.get("title")})
         sayfa += 1
         if sayfa >= int(j.get("totalPages") or 1):
             break
-    kayit = [{"stockCode": x.get("stockCode"), "barcode": x.get("barcode"),
-              "quantity": x.get("quantity"), "title": x.get("title")} for x in tum if x.get("stockCode")]
+    if not kayit:
+        raise RuntimeError("TY katalogu bos dondu")
     json.dump(kayit, open(SNAPSHOT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return kayit
 
