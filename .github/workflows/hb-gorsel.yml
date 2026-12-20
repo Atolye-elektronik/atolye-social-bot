@@ -1,0 +1,32 @@
+name: Hepsiburada Görsel Güncelleme
+# Yalnız elle: HB'ye görsel değişiklik talebi açar (content/hb_gorsel_plan.json).
+on:
+  workflow_dispatch:
+    inputs:
+      islem:
+        type: choice
+        required: true
+        default: gonder
+        options: [gonder, durum]
+      deger:
+        description: "gonder: HBCV... (boşlukla birden çok) | durum: trackingId"
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  gorsel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - env:
+          HEPSIBURADA_MERCHANT_ID: ${{ secrets.HEPSIBURADA_MERCHANT_ID }}
+          HEPSIBURADA_SECRET_KEY: ${{ secrets.HEPSIBURADA_SECRET_KEY }}
+          HEPSIBURADA_DEV_USERNAME: ${{ secrets.HEPSIBURADA_DEV_USERNAME }}
+          ISLEM: ${{ inputs.islem }}
+          DEGER: ${{ inputs.deger }}
+        run: python tools/hb_gorsel_api.py "$ISLEM" $DEGER
