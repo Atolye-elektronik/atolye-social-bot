@@ -1275,6 +1275,76 @@
     1
    ]
   ],
+  "AETCS18P": [
+   [
+    "AETC162",
+    1
+   ],
+   [
+    "AEYNKSK160",
+    1
+   ],
+   [
+    "AEPNS180",
+    1
+   ],
+   [
+    "AEKB1602",
+    1
+   ],
+   [
+    "AE5X100DT",
+    1
+   ],
+   [
+    "AE5X100YT",
+    1
+   ],
+   [
+    "AEKNTKLM",
+    1
+   ],
+   [
+    "AEZD30C40W",
+    1
+   ],
+   [
+    "AEHVYSHP",
+    1
+   ],
+   [
+    "AELHMPMP",
+    1
+   ],
+   [
+    "AETUPLEHIM",
+    1
+   ],
+   [
+    "AELEHIMPASTA",
+    1
+   ],
+   [
+    "AES400IGG",
+    1
+   ],
+   [
+    "AEIZOLE",
+    1
+   ],
+   [
+    "AE6X13PLK",
+    1
+   ],
+   [
+    "AEDT830D",
+    1
+   ],
+   [
+    "AEBB830P",
+    1
+   ]
+  ],
   "AETCS9P": [
    [
     "AETC162",
@@ -2505,7 +2575,6 @@
   "AE3-6VMTR": "sari motor + tekerlek ikilisi",
   "AEUNOR3": "Uno + USB kablo",
   "AENANOTC": "Nano + Type-C kablo",
-  "AETCS18P": "17 parca takim cantasi - 28.10.2026 kullanici: tekli havya/stand/pompa/tup lehim stoklarindan BAGIMSIZ, stok kendisinde tutulur (eski recete: AETC162, AEYNKSK160, AEPNS180, AEKB1602, AE5X100DT, AE5X100YT, AEKNTKLM, AEZD30C40W, AEHVYSHP, AELHMPMP, AETUPLEHIM, AELEHIMPASTA, AES400IGG, AEIZOLE, AE6X13PLK, AEDT830D, AEBB830P)",
   "AET4WDRBT": "4WD robot sasisi (2 kat sasi + 4 sari motor + 4 teker + vida) — TEK KALEM, 16.11 Turnafor TRF..10898 'DC MOTOR' x50 @276,90 (22.11 kullanici: 4WD sasi). Shopify DRAFT stok parcasi.",
   "AET2WDRBT-P": "2WD robot kiti poseti: sasi + 2 sari motor + tekerler + sarhos teker + enkoder + 4'lu AA kutusu + vida — TEK KALEM (kullanici karari 05.09). Serbest sari motor stogu (AE3-6VMTR) ayri sayilir. 23.11: fiziksel poset kodu AET2WDRBT-P oldu (Shopify DRAFT stok parcasi); AET2WDRBT artik set = AET2WDRBT-P + AEBB170P (mini yesil breadboard her 2WD sasi/kitte)."
  }
