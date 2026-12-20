@@ -95,5 +95,31 @@
    "https://productimages.hepsiburada.net/productimages-777/110001994064300.jpg",
    "https://productimages.hepsiburada.net/productimages-777/110001994064301.jpg"
   ]
+ },
+ "HBCV0000E8UI7Z": {
+  "stokKodu": "AEEAS3P",
+  "gorseller": [
+   "posts/media/urun-foto/bisso/pense-seti-3lu-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/pense-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/yankeski-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/kargaburun-bisso-1.jpg"
+  ]
+ },
+ "HBCV0000E9PB0K": {
+  "stokKodu": "AEEAS7P",
+  "gorseller": [
+   "posts/media/urun-foto/bisso/el-aletleri-7parca-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/pense-seti-3lu-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/tornavida-kalem-seti.jpg"
+  ]
+ },
+ "HBCV0000E8UISX": {
+  "stokKodu": "AETCS9P",
+  "gorseller": [
+   "posts/media/urun-foto/bisso/takim-cantasi-9parca-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/pense-seti-3lu-bisso-1.jpg",
+   "posts/media/urun-foto/bisso/tornavida-kalem-seti.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/gozluk.png"
+  ]
  }
 }
