@@ -162,7 +162,23 @@ def _kanal_kodlari_duzeltilmis(hedef, kanal):
     for ilan_kodu, gercek in kanal_kod_duzeltme(kanal).items():
         if gercek in ilk:
             kodlar[ilan_kodu] = ilk[gercek]
+    # 20.12.2026: urun yalniz BAZI kanallarda kapali kalabilsin (orn. yeni fotografi henuz
+    # onaylanmamis ilan). 'sifirla' hepsini birden kapatir; burasi kanal bazli 0 basar.
+    ters = _alias_ters()
+    for k in kanal_kapali(kanal):
+        for kod in [k] + ters.get(k, []):
+            if kod in kodlar:
+                kodlar[kod] = 0
     return kodlar
+
+
+def kanal_kapali(kanal):
+    """content/kanal_kapali.json: {kanal: [Shopify kodu, ...]} - o kanala 0 basilir."""
+    try:
+        d = json.load(open(os.path.join(KOK, "content", "kanal_kapali.json"), encoding="utf-8"))
+    except FileNotFoundError:
+        return []
+    return d.get(kanal, [])
 
 
 def stok_bas_hepsiburada(hedef, kuru=True):
