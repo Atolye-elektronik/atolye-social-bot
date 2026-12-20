@@ -265,7 +265,6 @@ def sema_bt():
     s.pins[("ard", "D1")] = (ARD_X, 280 + 380 * 0.85, "l"); s.parts.append(f'<text x="{ARD_X + 14}" y="610" font-size="21" font-weight="700" fill="#fff">D1 TX</text>'); s.parts.append(f'<circle cx="{ARD_X}" cy="603" r="5" fill="#fff" stroke="#14213d" stroke-width="2"/>')
     s.bagla("ylw", ("bt", "TXD"), ("ard", "D0"), via=[(238, 390), (238, 553.6)])
     s.bagla("cyan", ("bt", "RXD"), ("ard", "D1"), via=[(224, 423), (224, 603)])
-    s.etiket(150, 470, "1kΩ+2kΩ bölücü", 150)
     # 5V
     s.tel("red", [(125, 300), (125, 170), (ARD_X + 90, 170), (ARD_X + 90, 280)]); s.dugum(ARD_X + 90, 280, "red"); s.dugum(125, 300, "red")
     s.yazi(60, 150, "+5V", RENK["red"], 22, True); s.yazi(ARD_X + 130, 176, "Arduino 5V çıkışı → HC-06 VCC", RENK["red"], 17)

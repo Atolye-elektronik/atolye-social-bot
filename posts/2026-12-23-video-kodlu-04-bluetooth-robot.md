@@ -8,7 +8,7 @@ Robotu telefonla sür. 📱🤖
 
 Arduino Proje serisinin 4. bölümü. Gerekenler: 2WD robot şasi, Arduino Uno R3, L298N motor sürücü, HC-06 Bluetooth modülü, 18650 pil yuvası, jumper kablo.
 
-Bağlantı: HC-06 TXD → D0, RXD → D1 (1k+2k bölücüyle) · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D9 (ENA/ENB jumper'ları çıkarılır) · pil + → VIN, GND'ler ortak. Kod yüklerken D0/D1 kablolarını çıkarın.
+Bağlantı: HC-06 TXD → D0, RXD → D1 · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D9 (ENA/ENB jumper'ları çıkarılır) · pil + → VIN, GND'ler ortak. Kod yüklerken D0/D1 kablolarını çıkarın.
 
 Kodun mantığı: telefondaki uygulama her tuşta bir harf yollar (F ileri, B geri, L sol, R sağ, S dur). HC-06 bu harfi Arduino'ya iletir, Arduino da motorları ona göre çevirir.
 
