@@ -1,24 +1,39 @@
 {
- "_not": "Kanal bazli kapali kodlar: o kanala 0 basilir, digerleri etkilenmez. 20.12.2026: BISSO fotografi onaylanan kanaldan kod cikarilir.",
+ "_not": "Kanal bazli kapali kodlar: o kanala 0 basilir, digerleri etkilenmez. 20.12.2026: BISSO fotografi onaylanan kanaldan kod cikarilir. Ayni gun 3lu pense / 7 parca / 9 parca setleri de acildi (kullanici); yeni kapagi onaylanan kanaldan cikar.",
  "trendyol": [
-  "AEKB1602"
+  "AEKB1602",
+  "AEEAS3P",
+  "AEEAS7P",
+  "AETCS9P"
  ],
  "hepsiburada": [
-  "AEYNKSK160"
+  "AEYNKSK160",
+  "AEEAS3P",
+  "AEEAS7P",
+  "AETCS9P"
  ],
  "n11": [
   "AEPNS180",
   "AEKB1602",
-  "AEYNKSK160"
+  "AEYNKSK160",
+  "AEEAS3P",
+  "AEEAS7P",
+  "AETCS9P"
  ],
  "pazarama": [
   "AEPNS180",
   "AEKB1602",
-  "AEYNKSK160"
+  "AEYNKSK160",
+  "AEEAS3P",
+  "AEEAS7P",
+  "AETCS9P"
  ],
  "idefix": [
   "AEPNS180",
   "AEKB1602",
-  "AEYNKSK160"
+  "AEYNKSK160",
+  "AEEAS3P",
+  "AEEAS7P",
+  "AETCS9P"
  ]
 }
