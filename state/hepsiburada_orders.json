@@ -650,6 +650,266 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b2812c7-cc28-fada-5e32-7d9b06060606",
+      "status": "Open",
+      "customerId": "6e6204f3-5faf-45cd-9d7b-933f630c42d0",
+      "orderDate": "2026-12-20T20:39:18",
+      "dueDate": "2026-12-21T18:30:00",
+      "barcode": "62955591970048",
+      "packageNumber": "5559197004",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Sırtköy bulvarı Sancak Evleri No:5 Daire:21 KARAAĞAÇ BÜYÜKÇEKMECE İstanbul",
+      "recipientName": "abdulhamit sancak",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KARAAĞAÇ",
+      "shippingTown": "BÜYÜKÇEKMECE",
+      "shippingCity": "İstanbul",
+      "email": "4229128915_5559197004@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Abdulhamit sancak",
+      "billingAddress": "karaağaç mah. 1001 sokak no 5 sancak evleri villa 12 KARAAĞAÇ BÜYÜKÇEKMECE İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BÜYÜKÇEKMECE",
+      "billingDistrict": "KARAAĞAÇ",
+      "billingPostalCode": "34500",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 338.3
+      },
+      "items": [
+        {
+          "lineItemId": "6b2812c6-a53e-6672-b052-fd8a06060606",
+          "listingId": "5b02b1a6-45f3-4499-aeb0-c610b73be56c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000HXKZHC",
+          "merchantSku": "AEVANTSET",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 169.15
+          },
+          "vat": 56.38,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 338.3
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 35.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 29.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 59.7
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 199
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 398
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Mini Vantilatör Seti - Pil Kutusu + Dc Motor + Anahtar + Pervane",
+          "orderNumber": "4229128915",
+          "orderDate": "2026-12-20T20:39:18",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901720999712",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003188257746.jpg",
+          "deci": 1.3
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "hamıt sancak",
+      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
+      "totalDeci": 2.6,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b282104-607b-f6bd-3336-133906060606",
+      "status": "Open",
+      "customerId": "f6660a39-0dc0-49c0-bae4-9f9889f52b8a",
+      "orderDate": "2026-12-20T21:40:02",
+      "dueDate": "2026-12-21T18:30:00",
+      "barcode": "62955592248371",
+      "packageNumber": "5559224837",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Hürriyet Blv. No: 3/1 Yusuf Dede İş Merkezi Kat: 4 Daire: 401 Çankaya İSMET KAPTAN KONAK İzmir",
+      "recipientName": "Ahmet Çakmakoğlu",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "İSMET KAPTAN",
+      "shippingTown": "KONAK",
+      "shippingCity": "İzmir",
+      "email": "4963795995_5559224837@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "şenay Çakmakoglu",
+      "billingAddress": "HUZUR Mah. mandalinlik Bina No : 11 Daire No : 15 Kat : 5 NARLIDERE / İzmir HUZUR NARLIDERE İzmir",
+      "billingCity": "İzmir",
+      "billingTown": "NARLIDERE",
+      "billingDistrict": "HUZUR",
+      "billingPostalCode": "35320",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 551.65
+      },
+      "items": [
+        {
+          "lineItemId": "6b282103-d85d-dcf8-439b-20d206060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 551.65
+          },
+          "vat": 91.94,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 551.65
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 116.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 97.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 97.35
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 649
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 649
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4963795995",
+          "orderDate": "2026-12-20T21:40:02",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "şenay çakmakoğlu",
+      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
