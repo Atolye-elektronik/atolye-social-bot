@@ -1,267 +1,477 @@
 [
  {
+  "stockCode": "AEESP2WD-LI",
+  "barcode": "2920000600544",
+  "quantity": 19,
+  "title": "ESP32 Wi-Fi Kontrollü 2WD Robot Araba Kiti 18650 Pil Yuvalı - L298N + HC-SR04 + SG90"
+ },
+ {
+  "stockCode": "AEBTEVPS-SES",
+  "barcode": "2920000600483",
+  "quantity": 45,
+  "title": "Sesli Bluetooth Ev Otomasyonu Kiti (HC-06 + 2 Röle + DFPlayer + Hoparlör + Uno R3)"
+ },
+ {
+  "stockCode": "AERADARPS-SES",
+  "barcode": "2920000600469",
+  "quantity": 19,
+  "title": "Sesli Radar ve Akıllı Çöp Kutusu Kiti (HC-SR04 + SG90 + DFPlayer + Hoparlör + Uno R3)"
+ },
+ {
+  "stockCode": "AEDFPUNOSET",
+  "barcode": "2920000600537",
+  "quantity": 29,
+  "title": "Uno R3 + DFPlayer Mini MP3 + 3W 8Ω Hoparlör Seti - Sesli Proje Başlangıç Seti (Breadboard + Jumper)"
+ },
+ {
+  "stockCode": "AEDFPSET",
+  "barcode": "2920000600445",
+  "quantity": 47,
+  "title": "DFPlayer Mini MP3 Modülü + 3W 8Ω Hoparlör + 1kΩ Direnç Seti - Sesli Proje Seti"
+ },
+ {
+  "stockCode": "AERFIDPS-SES",
+  "barcode": "2920000600520",
+  "quantity": 29,
+  "title": "Sesli RFID Kartlı Akıllı Kilit Kiti (RC522 + Servo + DFPlayer MP3 + Hoparlör + Uno R3)"
+ },
+ {
+  "stockCode": "AERFIDLCD-SES",
+  "barcode": "2920000600476",
+  "quantity": 45,
+  "title": "Sesli RFID Geçiş ve Yoklama Kiti (RC522 + LCD + Servo + DFPlayer + Hoparlör + Uno R3)"
+ },
+ {
+  "stockCode": "AEHSPS-SES",
+  "barcode": "2920000600506",
+  "quantity": 29,
+  "title": "Sesli Hareket Algılayan Alarm Kiti (PIR + Röle + DFPlayer MP3 + Hoparlör + Uno R3)"
+ },
+ {
+  "stockCode": "AEPARKPS-SES",
+  "barcode": "2920000600452",
+  "quantity": 19,
+  "title": "Sesli Park Sensörü Proje Kiti (HC-SR04 + DFPlayer MP3 + Hoparlör + Uno R3) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AETRAFIKPS-SES",
+  "barcode": "2920000600490",
+  "quantity": 47,
+  "title": "Sesli Trafik Lambası ve Yaya Butonu Kiti (Nano + LED + Buton + DFPlayer + Hoparlör)"
+ },
+ {
+  "stockCode": "AERTCPS-SES",
+  "barcode": "2920000600513",
+  "quantity": 29,
+  "title": "Sesli Dijital Saat ve Takvim Kiti (DS1302 + LCD + DFPlayer MP3 + Hoparlör + Uno R3)"
+ },
+ {
+  "stockCode": "AEPRV-10",
+  "barcode": "2920000600377",
+  "quantity": 15,
+  "title": "Plastik Pervane 3 Kanat Sarı - Yuvarlak DC Motor Uyumlu - 10'lu Paket"
+ },
+ {
+  "stockCode": "AEMOTPRV-10",
+  "barcode": "2920000600407",
+  "quantity": 13,
+  "title": "Yuvarlak DC Motor + Sarı Pervane Seti (3V) - 10 Motor + 10 Pervane"
+ },
+ {
+  "stockCode": "AEPRV-5",
+  "barcode": "2920000600360",
+  "quantity": 31,
+  "title": "Plastik Pervane 3 Kanat Sarı - Yuvarlak DC Motor Uyumlu - 5'li Paket"
+ },
+ {
+  "stockCode": "AEFENSET",
+  "barcode": "2920000600438",
+  "quantity": 117,
+  "title": "Fen Deney Seti - Breadboard + Pil Kutusu + DC Motor + Pervane + Anahtar"
+ },
+ {
+  "stockCode": "AEVANTSET",
+  "barcode": "2920000600414",
+  "quantity": 137,
+  "title": "Fen Deney Seti - Mini Vantilatör Yapımı - Pil Kutusu + DC Motor + Anahtar + Pervane"
+ },
+ {
+  "stockCode": "AEMOTPRV-5",
+  "barcode": "2920000600391",
+  "quantity": 27,
+  "title": "Yuvarlak DC Motor + Sarı Pervane Seti (3V) - 5 Motor + 5 Pervane"
+ },
+ {
+  "stockCode": "AETEMELSET",
+  "barcode": "2920000600421",
+  "quantity": 117,
+  "title": "Temel Devre Seti - Breadboard, Pil Kutusu, Motor, Pervane, Duy-Ampul, 2 Anahtar - Standart"
+ },
+ {
+  "stockCode": "AEMOTPRV-1",
+  "barcode": "2920000600384",
+  "quantity": 137,
+  "title": "Yuvarlak DC Motor + Sarı Pervane Seti (3V) - 1 Motor + 1 Pervane"
+ },
+ {
+  "stockCode": "AEESP4WD-LI",
+  "barcode": "2920000600353",
+  "quantity": 19,
+  "title": "ESP32 Wi-Fi Kontrollü 4WD Robot Araba Kiti 18650 Pil Yuvalı - L298N + HC-SR04 + SG90"
+ },
+ {
+  "stockCode": "AEPARKPS",
+  "barcode": "2920000600247",
+  "quantity": 19,
+  "title": "Park Sensörü Proje Kiti (HC-SR04 + Buzzer + LED + Uno R3) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AE4WD3IN1-LI",
+  "barcode": "2920000600315",
+  "quantity": 19,
+  "title": "4WD 3'ü 1 Arada Robot Araba Kiti 18650 Pil Yuvalı - Bluetooth + IR Kumanda + Engelden Kaçan"
+ },
+ {
+  "stockCode": "AERFIDLCD",
+  "barcode": "2920000600223",
+  "quantity": 45,
+  "title": "RFID Kartlı Geçiş ve Yoklama Proje Kiti (RC522 + LCD + Servo + Uno R3) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AEESPHAVAPS",
+  "barcode": "2920000600346",
+  "quantity": 29,
+  "title": "ESP32 Wi-Fi Hava İstasyonu Kiti - DHT11 + 16x2 LCD + LDR - Telefonda Canlı Grafik, Kodlu"
+ },
+ {
+  "stockCode": "AEESPEVPS",
+  "barcode": "2920000600339",
+  "quantity": 38,
+  "title": "ESP32 Wi-Fi Akıllı Ev Kiti - 2 Röle + DHT11 + PIR Sensör - Telefondan Kontrol, Kodlu ve Şemalı"
+ },
+ {
+  "stockCode": "AEFANPS",
+  "barcode": "2920000600193",
+  "quantity": 29,
+  "title": "Akıllı Fan / Termostat Proje Kiti (DHT11 + LCD + Röle + Motor + Uno R3) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AE4WDHC06-LI",
+  "barcode": "2920000600308",
+  "quantity": 0,
+  "title": "4WD IR Kumandalı Robot Araba Kiti 18650 Pil Yuvalı - Arduino + Motor Sürücü + Kumanda"
+ },
+ {
+  "stockCode": "AE4WDIRRAK-LI",
+  "barcode": "2920000600292",
+  "quantity": 30,
+  "title": "4WD IR Kumandalı Robot Araba Kiti 18650 Pil Yuvalı - Arduino + Motor Sürücü + Kumanda"
+ },
+ {
+  "stockCode": "AE4WD4IN1-LI",
+  "barcode": "2920000600322",
+  "quantity": 19,
+  "title": "4WD 4'ü 1 Arada Robot Araba Kiti 18650 Pil Yuvalı - Bluetooth + IR + Engel + Çizgi İzleyen"
+ },
+ {
+  "stockCode": "AE4WDEKRBT-LI",
+  "barcode": "2920000600285",
+  "quantity": 19,
+  "title": "4WD Engelden Kaçan Robot Araba Kiti 18650 Pil Yuvalı - Arduino + HC-SR04 + SG90 Servo"
+ },
+ {
+  "stockCode": "AE4WDCIZGI-LI",
+  "barcode": "2920000600278",
+  "quantity": 30,
+  "title": "4WD Çizgi İzleyen Robot Araba Kiti 18650 Pil Yuvalı - Arduino + 4 Kanal Çizgi Sensörü"
+ },
+ {
+  "stockCode": "AET4WDRBT-LI",
+  "barcode": "2920000600261",
+  "quantity": 30,
+  "title": "4WD Robot Araba Kiti - 18650 Pil Yuvalı Set (Demonte 4 Motorlu Robotik Gövde)"
+ },
+ {
+  "stockCode": "AERADARPS",
+  "barcode": "2920000600186",
+  "quantity": 19,
+  "title": "Radar ve Akıllı Çöp Kutusu Proje Kiti (HC-SR04 + SG90 Servo + Arduino Uno) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AEGUNESPS",
+  "barcode": "2920000600209",
+  "quantity": 45,
+  "title": "Güneş Takip Sistemi Proje Kiti (4 LDR + 2 SG90 Servo + Arduino Uno) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AETRAFIKPS",
+  "barcode": "2920000600230",
+  "quantity": 51,
+  "title": "Trafik Lambası ve Yaya Butonu Proje Kiti (Arduino Nano + LED + Buton + Buzzer) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AEBTEVPS",
+  "barcode": "2920000600216",
+  "quantity": 45,
+  "title": "Bluetooth Ev Otomasyonu Proje Kiti (HC-06 + 2 Röle + Arduino Uno) - Şemalı ve Kodlu"
+ },
+ {
+  "stockCode": "AELM2596",
+  "barcode": "2920000600179",
+  "quantity": 49,
+  "title": "LM2596 Ayarlanabilir Voltaj Düşürücü Regülatör Kartı - Step-Down DC-DC 3A Modül"
+ },
+ {
+  "stockCode": "AE4IN1ROBOT-LI",
+  "barcode": "2920000600162",
+  "quantity": 19,
+  "title": "4'ü 1 Arada Robot Araba Kiti - 18650 Pil Yuvalı (Bluetooth + IR + Engelden Kaçan + Çizgi İzleyen)"
+ },
+ {
+  "stockCode": "AE4IN1ROBOT",
+  "barcode": "2920000600155",
+  "quantity": 19,
+  "title": "4'ü 1 Arada Robot Araba Kiti (Bluetooth + IR Kumanda + Engelden Kaçan + Çizgi İzleyen) - Arduino Uyu"
+ },
+ {
+  "stockCode": "AELAMBASET",
+  "barcode": "2920000600148",
+  "quantity": 162,
+  "title": "Lamba Devre Seti - Duy + Ampul + Anahtar + Kablo + 2'li Pil Kutusu (Fen Deney Seti)"
+ },
+ {
+  "stockCode": "AEPYAA2",
+  "barcode": "2920000600131",
+  "quantity": 359,
+  "title": "Atölye Elektronik 2'li AA Kalem Pil Yuvası 3V Kablolu Pil Tutucu - Arduino ve Fen Deneyi İçin"
+ },
+ {
+  "stockCode": "AECIZGIRBT-LI",
+  "barcode": "2920000600124",
+  "quantity": 36,
+  "title": "Çizgi İzleyen Robot Araba Kiti - 18650 Pil Yuvalı Set (2WD + Arduino + Motor Sürücü + 4 Kanal Sensör"
+ },
+ {
+  "stockCode": "AECIZGIRBT",
+  "barcode": "2920000600117",
+  "quantity": 36,
+  "title": "Çizgi İzleyen Robot Araba Kiti (2WD + Arduino + Motor Sürücü + 4 Kanal Sensör) - Jumper Kablo Hediye"
+ },
+ {
+  "stockCode": "AEDCM3V-6",
+  "barcode": "2901880000655",
+  "quantity": 22,
+  "title": "DC Motor 3V Yuvarlak - Hobi ve Fen Deney Motoru - 6'lı Paket"
+ },
+ {
   "stockCode": "AEESP32TC",
   "barcode": "2920000600100",
-  "quantity": 10,
+  "quantity": 6,
   "title": "ESP32 WROOM-32 WiFi Bluetooth Geliştirme Kartı 38 Pin Type-C Girişli - Arduino Uyumlu"
- },
- {
-  "stockCode": "AEHC06BT-BB",
-  "barcode": "TYBQZZA434HB73CJ51",
-  "quantity": 34,
-  "title": "Hc-06 Bluetooth Sistem Modülü -"
- },
- {
-  "stockCode": "AEDHT11-BB",
-  "barcode": "TYBONPZ1BX7ETLNC87",
-  "quantity": 37,
-  "title": "DHT11 Arduino Sensör Modulü (Nem ve Sıcaklık)"
- },
- {
-  "stockCode": "AEESP32TC38-2",
-  "barcode": "869TIEE736171",
-  "quantity": 0,
-  "title": "ESP32 WROOM-32 WiFi Bluetooth Geliştirme Kartı 30 Pin Type-C Girişli"
- },
- {
-  "stockCode": "AEESP32TC38",
-  "barcode": "8680618401486",
-  "quantity": 0,
-  "title": "ESP32 WiFi Bluetooth Geliştirme Kartı Type-C Girişli 38 Pin Çift Çekirdekli Mikrodenetleyici"
  },
  {
   "stockCode": "AE5IZOLE",
   "barcode": "2920000600049",
-  "quantity": 39,
+  "quantity": 0,
   "title": "Elektrik İzolebant Siyah 19mm x 10 Yard - 5 Adet Ekonomik Paket"
  },
  {
   "stockCode": "AE9VPILSKT1",
   "barcode": "2920000600094",
-  "quantity": 90,
+  "quantity": 157,
   "title": "DC Jack Çıkışlı 9V Pil Soketi - Arduino Uyumlu (1 Adet)"
- },
- {
-  "stockCode": "AEDUYAMP-1",
-  "barcode": "2920000600056",
-  "quantity": 90,
-  "title": "Mini Duy - Vidalı Terminalli Renkli Lamba Duyu, E10 Ampul Uyumlu, Fen Deney (1 Adet)"
  },
  {
   "stockCode": "AES400IGG",
   "barcode": "2920000600032",
-  "quantity": 97,
+  "quantity": 0,
   "title": "Ayarlı İş Güvenliği Gözlüğü S400 - Yan Korumalı Polikarbonat"
+ },
+ {
+  "stockCode": "AEMYNK",
+  "barcode": "2920000600070",
+  "quantity": 76,
+  "title": "Mini Yankeski - Dip Yankeski, Elektronikçi Tipi Hassas Kesim (Tekli)"
  },
  {
   "stockCode": "AEKNTKLM",
   "barcode": "2920000600025",
-  "quantity": 97,
+  "quantity": 0,
   "title": "Kontrol Kalemi - 100-500V Faz Test Kalemi, Neon Işıklı, Düz Uçlu"
  },
  {
   "stockCode": "AEPY18650T",
   "barcode": "2920000600087",
-  "quantity": 188,
+  "quantity": 232,
   "title": "18650 Li-on Pil Yuvası Tekli (1'li) - 3.7V Kablolu Batarya Yuvası"
- },
- {
-  "stockCode": "AEMYNK",
-  "barcode": "2920000600070",
-  "quantity": 49,
-  "title": "Mini Yankeski - Dip Yankeski, Elektronikçi Tipi Hassas Kesim (Tekli)"
  },
  {
   "stockCode": "AE5X100YT",
   "barcode": "2920000600018",
-  "quantity": 97,
+  "quantity": 0,
   "title": "Yıldız Tornavida 5x100 mm - Ergonomik Saplı, Elektronik ve Montaj İşleri İçin"
  },
  {
   "stockCode": "AE5X100DT",
   "barcode": "2920000600001",
-  "quantity": 97,
+  "quantity": 0,
   "title": "Düz Tornavida 5x100 mm - Ergonomik Saplı, Elektronik ve Montaj İşleri İçin"
  },
  {
   "stockCode": "AEPY18650T5",
   "barcode": "2903501015475111",
-  "quantity": 37,
+  "quantity": 46,
   "title": "18650 Pil Yuvası Tekli 3.7V Kablolu Batarya Yuvası - 5'li Paket"
  },
  {
   "stockCode": "AEPY18650T10",
   "barcode": "2903637324434",
-  "quantity": 18,
+  "quantity": 23,
   "title": "18650 Pil Yuvası Tekli 3.7V Kablolu Set - 10'lu Paket"
- },
- {
-  "stockCode": "AETY4LUMTRST",
-  "barcode": "TYBKQ211SENZEFX002",
-  "quantity": 20,
-  "title": "(4 Adet) Akıllı Robot Arduino 6V 250 Rpm DC Motor Ve Tekerlek Seti"
  },
  {
   "stockCode": "AESARJKT1",
   "barcode": "2901325169558",
-  "quantity": 117,
+  "quantity": 72,
   "title": "Şarj Edilebilir Güç Seti - TP4056 Type-C Şarj Modülü + 18650 Tekli Pil Yuvası"
  },
  {
   "stockCode": "AEKRK5",
   "barcode": "2903160780127",
-  "quantity": 20,
+  "quantity": 10,
   "title": "Krokodil Kablo Seti 5'li - Timsah Ağızlı Bağlantı Kablosu Deney Ölçüm"
  },
  {
   "stockCode": "AEKRK10",
   "barcode": "2900655505074",
-  "quantity": 10,
+  "quantity": 3,
   "title": "Krokodil Kablo Seti 10'lu - Timsah Ağızlı Bağlantı Kablosu Atölye Paketi"
  },
  {
   "stockCode": "AEMYNK3",
   "barcode": "2901613165361",
-  "quantity": 16,
+  "quantity": 25,
   "title": "Mini Yankeski 3'lü Set - Elektronikçi Tipi Dip Yankeski Hassas Kesim"
- },
- {
-  "stockCode": "AETYYNKSK1",
-  "barcode": "TYB0DLOV1UYM0MML43",
-  "quantity": 0,
-  "title": "Mini Elektronikçi Tip Yankeski Hassas Dip Kesimler Için Yankeski"
- },
- {
-  "stockCode": "AEARNANOTC2",
-  "barcode": "TYB1UMHS917VOAUU67",
-  "quantity": 18,
-  "title": "Nano Klon v3.0 ATMEGA328P - Type-C nano kablo hediye"
- },
- {
-  "stockCode": "AEARNANOTC",
-  "barcode": "TYBC5JZ1KPLH39GT14",
-  "quantity": 18,
-  "title": "Arduino Nano Klon Ch340 Chipli - Type C"
  },
  {
   "stockCode": "AEPRV-5",
   "barcode": "2901639901745",
-  "quantity": 18,
-  "title": "Plastik Pervane 3 Kanat - DC Motor Uyumlu (Kırmızı) - 5'li Paket"
+  "quantity": 0,
+  "title": "Plastik Pervane 3 Kanat - DC Motor Uyumlu (Sarı) - 5'li Paket"
  },
  {
   "stockCode": "AEMOTPRV-1",
   "barcode": "2901193165614",
-  "quantity": 90,
+  "quantity": 0,
   "title": "DC Motor Pervane Seti - 1 Motor + 1 Pervane"
  },
  {
   "stockCode": "AEVANTSET",
   "barcode": "2901720999712",
-  "quantity": 90,
+  "quantity": 0,
   "title": "Fen Deney Seti - Mini Vantilatör Yapımı - Pil Kutusu + DC Motor + Anahtar + Pervane"
  },
  {
   "stockCode": "AEMOTPRV-5",
   "barcode": "2901463317217",
-  "quantity": 18,
+  "quantity": 0,
   "title": "DC Motor + Pervane Seti (3V) - Mini Vantilatör Motoru - 5 Motor + 5 Pervane"
  },
  {
   "stockCode": "AEPOT10K-6",
   "barcode": "2901880000624",
-  "quantity": 29,
+  "quantity": 49,
   "title": "10K Potansiyometre - 6'lı Paket - B10K Arduino Uyumlu"
  },
  {
   "stockCode": "AETEMELSET",
   "barcode": "2901970047133",
-  "quantity": 87,
+  "quantity": 0,
   "title": "Temel Devre Seti - Breadboard, Pil Kutusu, Motor, Pervane, Duy-Ampul, 2 Anahtar - Standart"
  },
  {
   "stockCode": "AETP4056-2",
   "barcode": "2901880000648",
-  "quantity": 58,
+  "quantity": 36,
   "title": "TP4056 Type-C Li-Ion Pil Şarj Modülü Korumalı - 2 Adet Paket"
  },
  {
   "stockCode": "AEDUYAMP-5",
   "barcode": "2902547758018",
-  "quantity": 18,
+  "quantity": 32,
   "title": "Mini Duy ve Ampul (2,5V) - Fen Deney Lamba Seti - Duy + Ampul - 5'li Paket"
  },
  {
   "stockCode": "AEDUYAMP-10",
   "barcode": "2902512906970",
-  "quantity": 9,
+  "quantity": 16,
   "title": "Mini Duy ve Ampul (2,5V) - Fen Deney Lamba Seti - Duy + Ampul - 10'lu Paket"
  },
  {
   "stockCode": "AEDCM3V-5",
   "barcode": "2902635605668",
-  "quantity": 18,
-  "title": "DC Motor 3V Yassı (130 Tip) - Hobi ve Fen Deney Motoru - 5'li Paket"
+  "quantity": 27,
+  "title": "DC Motor 3V Yuvarlak - Hobi ve Fen Deney Motoru - 5'li Paket"
  },
  {
   "stockCode": "AEDUY-10",
   "barcode": "2907418862238",
-  "quantity": 9,
-  "title": "Mini Duy ve Ampul (2,5V) - Fen Deney Lamba Seti - Renkli Duy - 10'lu Paket"
+  "quantity": 16,
+  "title": "Mini Duy (2,5V Ampul Uyumlu) - Fen Deney Lamba Duyu - Renkli Duy - 10'lu Paket"
  },
  {
   "stockCode": "AEBZZR5V-6",
   "barcode": "2901880000617",
-  "quantity": 141,
+  "quantity": 114,
   "title": "5V Aktif Buzzer - 6'lı Paket - Arduino Uyumlu Sesli Uyarı Elemanı"
  },
  {
   "stockCode": "AEPY18650-2",
   "barcode": "2901880000631",
-  "quantity": 22,
+  "quantity": 88,
   "title": "18650 Li-Ion Pil Yuvası 2'li Seri Kablolu - 2 Adet Paket"
  },
  {
   "stockCode": "AEDUYAMP-1",
   "barcode": "2901238096255",
-  "quantity": 90,
+  "quantity": 162,
+  "title": "Mini Duy ve Ampul (2,5V) - Fen Deney Lamba Seti - Duy + Ampul - 1 Adet"
+ },
+ {
+  "stockCode": "AEDUY-1",
+  "barcode": "2920000600056",
+  "quantity": 0,
   "title": "Mini Duy ve Ampul (2,5V) - Fen Deney Lamba Seti - Duy + Ampul - 1 Adet"
  },
  {
   "stockCode": "AEDCM3V-10",
   "barcode": "2908486849664",
-  "quantity": 9,
-  "title": "DC Motor 3V Yassı (130 Tip) - Hobi ve Fen Deney Motoru - 10'lu Paket"
+  "quantity": 13,
+  "title": "DC Motor 3V Yuvarlak - Hobi ve Fen Deney Motoru - 10'lu Paket"
  },
  {
   "stockCode": "AEMOTPRV-10",
   "barcode": "2902223452209",
-  "quantity": 9,
+  "quantity": 0,
   "title": "DC Motor + Pervane Seti (3V) - Mini Vantilatör Motoru - 10 Motor + 10 Pervane"
  },
  {
   "stockCode": "AEDCM3V-1",
   "barcode": "2901905375140",
-  "quantity": 90,
-  "title": "DC Motor 3V Yassı (130 Tip) - Hobi ve Fen Deney Motoru - 1 Adet"
+  "quantity": 137,
+  "title": "DC Motor 3V Yuvarlak - Hobi ve Fen Deney Motoru - 1 Adet"
  },
  {
   "stockCode": "AEPRV-10",
   "barcode": "2901654561016",
-  "quantity": 9,
-  "title": "Plastik Pervane 3 Kanat - DC Motor Uyumlu (Kırmızı) - 10'lu Paket"
+  "quantity": 0,
+  "title": "Plastik Pervane 3 Kanat - DC Motor Uyumlu (Sarı) - 10'lu Paket"
  },
  {
   "stockCode": "AEFENSET",
   "barcode": "2908404707892",
-  "quantity": 90,
-  "title": "Fen Deney Seti - Breadboard + Pil Kutusu + DC Motor + Pervane + Anahtar"
- },
- {
-  "stockCode": "AEUT12D",
-  "barcode": "TYBI4USEB2DIY02J13",
   "quantity": 0,
-  "title": "Ut12d Temassız Ac Voltaj Gerilim Dedektörü"
+  "title": "Fen Deney Seti - Breadboard + Pil Kutusu + DC Motor + Pervane + Anahtar"
  },
  {
   "stockCode": "AESTJDFTR",
@@ -272,91 +482,85 @@
  {
   "stockCode": "AE2WDEKRBT5230-LI",
   "barcode": "2907696815230",
-  "quantity": 28,
+  "quantity": 19,
   "title": "Arduino 2WD Servolu Engelden Kaçan Robot Araba Kiti - Li-on 18650 Pil Yuvalı Set"
  },
  {
   "stockCode": "AEISDSYS10",
   "barcode": "2909960376034",
-  "quantity": 83,
+  "quantity": 156,
   "title": "İşletmelerde Mesleki Eğitim İş Dosyası (Staj Defteri) — Sınıf Paketi - 10 Adet"
  },
  {
   "stockCode": "AEISDSYS20",
   "barcode": "2902055991570",
-  "quantity": 41,
+  "quantity": 78,
   "title": "İşletmelerde Mesleki Eğitim İş Dosyası (Staj Defteri) — Sınıf Paketi - 20 Adet"
  },
  {
   "stockCode": "AETMRNDFTR10",
   "barcode": "2902140511690",
-  "quantity": 9,
+  "quantity": 2,
   "title": "Temrin Defteri — Sınıf Paketi - 10 Adet"
  },
  {
   "stockCode": "AETMRNDFTR20",
   "barcode": "2901312614412",
-  "quantity": 4,
+  "quantity": 1,
   "title": "Temrin Defteri — Sınıf Paketi - 20 Adet"
  },
  {
   "stockCode": "AETMRNDFTR30",
   "barcode": "2901069186491",
-  "quantity": 3,
+  "quantity": 1,
   "title": "Temrin Defteri — Sınıf Paketi - 30 Adet"
  },
  {
   "stockCode": "AETEMDEF",
   "barcode": "2901069996298",
-  "quantity": 90,
+  "quantity": 49,
   "title": "Temrin Defteri"
- },
- {
-  "stockCode": "AE2WDEKRBT-LI",
-  "barcode": "AE2WDEKRBT-LI",
-  "quantity": 28,
-  "title": "2WD Servolu Engelden Kaçan Robot Araba Kiti (Demonte Robot Araba Kiti)"
  },
  {
   "stockCode": "AET2WDRBT-LI",
   "barcode": "AET2WDRBT-LI",
-  "quantity": 28,
+  "quantity": 101,
   "title": "2WD Robot Araba Kiti - 18650 Pil Yuvalı Set"
  },
  {
   "stockCode": "AEIRRAK-LI",
   "barcode": "AEIRRAK-LI",
-  "quantity": 28,
+  "quantity": 30,
   "title": "IR Kumandalı Robot Araba Kiti - 18650 Pil Yuvalı Set (2WD + Arduino + Motor Sürücü + Kumanda)"
  },
  {
   "stockCode": "AEHC06RAK-LI",
   "barcode": "AEHC06RAK-LI",
-  "quantity": 28,
+  "quantity": 36,
   "title": "Bluetooth Kontrollü Robot Kiti - 18650 Pil Yuvalı Tam Set (Arduino + Motor Sürücü)"
  },
  {
   "stockCode": "AE3IN1ROBOT-LI",
   "barcode": "AE3IN1ROBOT-LI",
-  "quantity": 28,
+  "quantity": 19,
   "title": "3'ü 1 Arada Çok Fonksiyonlu Robot Araba Kiti - 18650 Pil Yuvalı (Bluetooth+IR+Engelden Kaçan)"
  },
  {
   "stockCode": "AESTEPPS",
   "barcode": "ATELSTEPPS001",
-  "quantity": 84,
+  "quantity": 45,
   "title": "Step Motor ile Hassas Konumlandırma Kiti (28BJY-48 + Arduino) - Jumper Kablo Hediyeli"
  },
  {
   "stockCode": "AEDHT11PS",
   "barcode": "ATELDHT11PS01",
-  "quantity": 31,
+  "quantity": 45,
   "title": "Arduino Sıcaklık-Nem Ölçer Proje Kiti | DHT11+LCD | STEM Kodlama + Türkçe Döküman"
  },
  {
   "stockCode": "AERTCPS",
   "barcode": "ATELRTCPS0001",
-  "quantity": 31,
+  "quantity": 45,
   "title": "Dijital Saat & Takvim Projesi Kiti (DS1302 + LCD + Arduino) - Jumper Kablo Hediyeli"
  },
  {
@@ -368,391 +572,283 @@
  {
   "stockCode": "AERFIDPS",
   "barcode": "ATELRFIDPS001",
-  "quantity": 36,
+  "quantity": 45,
   "title": "Arduino RFID Akıllı Kilit Proje Kiti | RC522+Servo+Uno | STEM + Örnek Kod"
  },
  {
   "stockCode": "AEIRRAK",
   "barcode": "ATELIRRAK0001",
-  "quantity": 28,
+  "quantity": 30,
   "title": "IR Kumandalı Robot Araba Kiti (2WD + Arduino + Motor Sürücü + Kumanda) - Jumper Kablo Hediyeli"
  },
  {
   "stockCode": "AE3IN1ROBOT",
   "barcode": "ATEL3IN1RBT01",
-  "quantity": 28,
+  "quantity": 19,
   "title": "Çok Fonksiyonlu Robot Araba Kiti (Bluetooth + IR Kumanda + Engelden Kaçan)"
  },
  {
   "stockCode": "AEHC06RAK",
   "barcode": "ATELHC06RAK01",
-  "quantity": 28,
+  "quantity": 36,
   "title": "Bluetooth Kontrollü Robot Kiti - Tam Set (Arduino + Motor Sürücü Dahil) - Jumper Kablo Hediyeli"
  },
  {
   "stockCode": "AEENDELKSET",
   "barcode": "ATELENDELKSET1",
-  "quantity": 28,
+  "quantity": 27,
   "title": "Endüstriyel Elektronik Uygulama Seti - Meslek Lisesi 11. Sınıf"
  },
  {
   "stockCode": "AEARISES88",
   "barcode": "ATELARISES881",
-  "quantity": 31,
-  "title": "Arduino İleri Seviye Kutulu Eğitim Seti - 88 Parça"
- },
- {
-  "stockCode": "AEPYAA2",
-  "barcode": "TYBRAWXK3UZY5HUP72",
-  "quantity": 180,
-  "title": "2'li Aa Kalem Pil Kutusu Yuvası 3v Kablolu Kalem Pil Tutucu"
- },
- {
-  "stockCode": "AEPY18650",
-  "barcode": "AB0281",
-  "quantity": 44,
-  "title": "18650 Lityum Iyon Pil Batarya Yuvası Ikili Seri Bağlatı Şarj Kiti"
- },
- {
-  "stockCode": "AEBZZR5V",
-  "barcode": "TYBW805DFS3U8DIC36",
-  "quantity": 175,
-  "title": "2 Pin Siyah Anahtar Switch Mini Buton Kcd1 Plastik Açma Kapama On / Off"
- },
- {
-  "stockCode": "AEXL6009",
-  "barcode": "TYB5ST1XE85JG0TA52",
-  "quantity": 35,
-  "title": "4A XL6009 Ayarlanabilir Step Up Boost Voltaj Yükseltici Regülatör Kartı"
- },
- {
-  "stockCode": "AEVHM314",
-  "barcode": "TX10FD1792846",
-  "quantity": 30,
-  "title": "VHM-314 Micro USB Bluetooth Kablosuz Ses MP3 Modül Amfi Müzik Çalma Kartı DC 5V Lityum Pil"
- },
- {
-  "stockCode": "AEVHM314",
-  "barcode": "651044152547",
-  "quantity": 30,
-  "title": "Vhm-314 Bluetooth 5.0 Mp3 Ses Kayıt Kartı Dekoder Stereo Müzik Modulü"
- },
- {
-  "stockCode": "AEACDMMR",
-  "barcode": "5002300696356",
-  "quantity": 25,
-  "title": "Ac 220v 2000w Motor Hız Kontrol Kartı Dimmer"
- },
- {
-  "stockCode": "AETP4056",
-  "barcode": "TYB1FWMHAXR7W1GI43",
-  "quantity": 117,
-  "title": "TP4056 Korumalı Lityum Pil Şarj Devresi Type C Usb Batarya"
- },
- {
-  "stockCode": "AE2WDEKRBT",
-  "barcode": "TYBI5ROIBSN7I8O010",
-  "quantity": 28,
-  "title": "2WD Akıllı Robot Araba Şasi Kiti DIY Pleksi Tekerlek Motor Çizgi İzleyen Engelden Kaçma"
- },
- {
-  "stockCode": "AEPOT10K",
-  "barcode": "9999880000047",
-  "quantity": 175,
-  "title": "10k Potansiyometre"
- },
- {
-  "stockCode": "AEBZZR5V",
-  "barcode": "9999880000034",
-  "quantity": 500,
-  "title": "Buzzer"
+  "quantity": 19,
+  "title": "Arduino İleri Seviye Kutulu Eğitim Seti - 88 Parça | Türkçe Proje Kitabı + Örnek Kod"
  },
  {
   "stockCode": "AE150LED",
   "barcode": "ATEL150LED001",
-  "quantity": 29,
+  "quantity": 18,
   "title": "150 Adet Karışık LED - 5mm (Kırmızı - Mavi - Yeşil)"
  },
  {
-  "stockCode": "AEL298N",
-  "barcode": "14222221111",
-  "quantity": 49,
-  "title": "L298N Motor Sürücü Kartı"
+  "stockCode": "AE2WDEKRBT-LI",
+  "barcode": "AE2WDEKRBT-LI",
+  "quantity": 19,
+  "title": "2WD Servolu Engelden Kaçan Robot Araba Kiti (Demonte Robot Araba Kiti)"
  },
  {
-  "stockCode": "AEBZZR5V",
-  "barcode": "TYBPT2Q0O7Y1KGYG90",
-  "quantity": 500,
-  "title": "5-12V Aktif Sesli Buzzer (Pic- Arduino vb.) - Devreli"
- },
- {
-  "stockCode": "AEHCSR04",
-  "barcode": "TX10FD179278",
-  "quantity": 45,
-  "title": "HC-SR04 5V Ultrasonik Mesafe Sensör Modülü"
- },
- {
-  "stockCode": "AEBB830P",
-  "barcode": "TYB5D2SIVFVH6VK808",
-  "quantity": 183,
-  "title": "Ard-mb 102 Breadboard"
- },
- {
-  "stockCode": "AEDT830D",
-  "barcode": "1011880000561",
-  "quantity": 191,
-  "title": "DT830D Dijital Multimetre"
- },
- {
-  "stockCode": "AEDT830D",
-  "barcode": "CES8735241573",
-  "quantity": 191,
-  "title": "Dijital Avometre Multimetre Ölçü Aleti Akım Voltaj Direnç Ölçer"
- },
- {
-  "stockCode": "AERC522RFID",
-  "barcode": "TYBDRMWTF231NCAS78",
-  "quantity": 36,
-  "title": "Rc522 13,56mhz Rfıd Modülü -  Kart Ve Anahtarlık Kiti - Nfc Arduino Rfid Manyetik Kart Okuyucu"
- },
- {
-  "stockCode": "AEUNOR32",
-  "barcode": "TYBP3243VQ010L1R36",
-  "quantity": 84,
-  "title": "Uno R3 Klon - Usb Kablo Hediyeli"
- },
- {
-  "stockCode": "AE16X2LCD",
-  "barcode": "TYBMJ98PD3YMK68O69",
-  "quantity": 31,
-  "title": "Iıc I2c Seri 1602a 2x16 Mavi Karakter Lcd Modül Display Ekran 5v Beyaz Arka Işık"
- },
- {
-  "stockCode": "AESG90",
-  "barcode": "7807653553435",
-  "quantity": 107,
-  "title": "Tower Pro Sg90 Rc Mini Servo Motor"
+  "stockCode": "AEESP32TC38-2",
+  "barcode": "869TIEE736171",
+  "quantity": 5,
+  "title": "ESP32 WROOM-32 WiFi Bluetooth Geliştirme Kartı 30 Pin Type-C Girişli"
  },
  {
   "stockCode": "AETMLELKDS",
   "barcode": "ATELTMLELKDS1",
-  "quantity": 40,
+  "quantity": 91,
   "title": "Temel Elektronik Deney Seti"
  },
  {
   "stockCode": "AEJK2040EE3",
   "barcode": "ATELJKEE20403",
-  "quantity": 103,
+  "quantity": 194,
   "title": "Jumper Kablo Seti - 20cm - 40'lı - 3'lü Kablo Seti (1x Dişi Erkek / 1x Dişi Dişi / 1x Erkek Erkek)"
  },
  {
   "stockCode": "AE6X13PLK5",
   "barcode": "ATEL6X13PLK55",
-  "quantity": 35,
+  "quantity": 23,
   "title": "5 Adet Delikli Bakır Plaket - 6x13"
  },
  {
   "stockCode": "AERTC13025",
   "barcode": "ATELRTC130255",
-  "quantity": 19,
+  "quantity": 16,
   "title": "5 Adet DS1302 RTC Gerçek Zamanlı Saat Modülü (Pil Dahil)"
  },
  {
   "stockCode": "AERTC1302",
   "barcode": "ATELRTC130201",
-  "quantity": 95,
+  "quantity": 84,
   "title": "DS1302 RTC Gerçek Zamanlı Saat Modülü (Pil Dahil)"
  },
  {
   "stockCode": "AEHCSR045",
   "barcode": "ATELHCSR04055",
-  "quantity": 9,
+  "quantity": 1,
   "title": "5 Adet HC-SR04 Ultrasonik Mesafe Sensörü - Arduino Uyumlu Temassız Ölçüm Modülü"
  },
  {
   "stockCode": "AESG905",
   "barcode": "ATELSG9000055",
-  "quantity": 21,
+  "quantity": 19,
   "title": "5 Adet SG90 Servo Motor 9gr 180 Derece"
- },
- {
-  "stockCode": "AETKRM5V5",
-  "barcode": "ATELTKRM5V055",
-  "quantity": 9,
-  "title": "5 Adet Tek Kanallı 5v Röle Modülü"
- },
- {
-  "stockCode": "AEUNOR33",
-  "barcode": "ATELUNOR30033",
-  "quantity": 28,
-  "title": "Arduino Uno R3 Klon 3'lü Set | CH340 + USB Kablo Hediyeli | Örnek Kod + Türkçe Anlatım"
  },
  {
   "stockCode": "AEHCSR501",
   "barcode": "ATELHCSR50101",
-  "quantity": 49,
+  "quantity": 48,
   "title": "HC-SR501 Ayarlanabilir PIR Hareket Sensörü"
  },
  {
   "stockCode": "AE16X2LCD2",
   "barcode": "ATEL16X2LCD02",
-  "quantity": 15,
+  "quantity": 50,
   "title": "16x2 LCD Ekran I2C Modüllü - Mavi - Arduino Uyumlu - 2 Adet"
  },
  {
   "stockCode": "AEJK2040EEDE33",
   "barcode": "ATELJKEE20433",
-  "quantity": 51,
+  "quantity": 64,
   "title": "Jumper Kablo Seti - 20cm - 40'lı - 6'lı Kablo Seti (3x Dişi Erkek / 3x Erkek Erkek)"
  },
  {
   "stockCode": "AEJK2040222",
   "barcode": "ATELJKEE204222",
-  "quantity": 51,
+  "quantity": 97,
   "title": "Jumper Kablo Seti - 20cm - 40'lı - 6'lı Kablo Seti (2xDişi Erkek / 2xDişi Dişi / 2xErkek Erkek)"
+ },
+ {
+  "stockCode": "AE3-6VMTR",
+  "barcode": "ATEL3-6VMTR01",
+  "quantity": 0,
+  "title": "3-6V Redüktörlü Arduino Uyumlu DC Sarı Motor ve Tekerlek - 2'li Set"
  },
  {
   "stockCode": "AE3-6VMTR2",
   "barcode": "ATEL3-6VMTR02",
-  "quantity": 56,
+  "quantity": 57,
   "title": "3-6V Redüktörlü Arduino Uyumlu DC Sarı Motor ve Tekerlek - 2'li Set"
  },
  {
   "stockCode": "AE9VPILSKT",
   "barcode": "ATEL9VPILSKT1",
-  "quantity": 9,
+  "quantity": 15,
   "title": "DC Jack Çıkışlı 9v Pil Soketi - Arduino Uyumlu 10 Adet"
  },
  {
   "stockCode": "AET2WDRBT",
   "barcode": "ATEL2WDRBT001",
-  "quantity": 28,
+  "quantity": 101,
   "title": "2WD Robot Araba Kiti (Demonte Robotik Gövde)"
+ },
+ {
+  "stockCode": "AE4KROLE-BB",
+  "barcode": "EA014882025818SM",
+  "quantity": 2,
+  "title": "Arduino 5V 4 Kanal Röle Kartı - 4 lü Röle Modülü Opto İzoleli"
  },
  {
   "stockCode": "AEENDELK",
   "barcode": "ATELENDELK001",
-  "quantity": 28,
+  "quantity": 27,
   "title": "Endüstriyel Elektronik Eğitim Seti - Meslek Lisesi 11. Sınıf Dersi"
  },
  {
   "stockCode": "AEBB170P",
   "barcode": "ATELBB170P001",
-  "quantity": 40,
+  "quantity": 29,
   "title": "Miniboy Breadboard - 170 pin"
  },
  {
   "stockCode": "AEARSNST",
   "barcode": "ATELARSNST001",
-  "quantity": 31,
+  "quantity": 19,
   "title": "Akıllı Proje ve Sensör Modülleri Seti - 10 Parça"
  },
  {
   "stockCode": "AEAROSES",
   "barcode": "ATELAROSES001",
-  "quantity": 33,
+  "quantity": 19,
   "title": "Arduino Proje Geliştirme Seti 56 Parça | İleri Seviye | Türkçe Proje Kitabı + Örnek Kod | STEM"
  },
  {
   "stockCode": "AE28BYJ48",
   "barcode": "ATEL28BYJ4801",
-  "quantity": 88,
+  "quantity": 167,
   "title": "28BJY-48 Redüktörlü Step Motor Seti"
  },
  {
   "stockCode": "AERC522RFID",
   "barcode": "ATELRC522RFID",
-  "quantity": 36,
+  "quantity": 98,
   "title": "RC522 RFID Okuyucu 13,56 Mhz"
  },
  {
   "stockCode": "AEARISES",
   "barcode": "ATELARISES001",
-  "quantity": 31,
-  "title": "Arduino İleri Seviye Kutulu Eğitim Seti - 86 Parça"
+  "quantity": 19,
+  "title": "Arduino İleri Seviye Kutulu Eğitim Seti - 86 Parça | Türkçe Proje Kitabı + Örnek Kod"
  },
  {
   "stockCode": "AE12V1A",
   "barcode": "ATEL12V1A0001",
-  "quantity": 38,
+  "quantity": 102,
   "title": "12V 1A Adaptör"
  },
  {
   "stockCode": "AEIRKMND",
   "barcode": "ATELIRKMND001",
-  "quantity": 33,
+  "quantity": 30,
   "title": "IR Alıcı Verici Kumanda Seti - Arduino Uyumlu"
+ },
+ {
+  "stockCode": "AETKRM5V5",
+  "barcode": "ATELTKRM5V055",
+  "quantity": 0,
+  "title": "Tek Kanallı 5v Röle Modülü"
  },
  {
   "stockCode": "AETKRM5V",
   "barcode": "ATELTKRM5V001",
-  "quantity": 45,
+  "quantity": 141,
   "title": "Tek Kanallı 5v Röle Modülü"
  },
  {
   "stockCode": "AEDHT11",
   "barcode": "ATELDHT110001",
-  "quantity": 37,
+  "quantity": 98,
   "title": "DHT11 Sıcaklık ve Nem Sensör Modülü"
  },
  {
   "stockCode": "AEBB830P",
   "barcode": "ATELBB830P001",
-  "quantity": 183,
+  "quantity": 117,
   "title": "Büyükboy Breadboard"
  },
  {
   "stockCode": "AEPLSTKKT",
   "barcode": "ATELPLSTKKT01",
-  "quantity": 79,
+  "quantity": 39,
   "title": "Renkli Çok Amaçlı Malzeme Kutusu (26,5 x 17,5 x 8)"
  },
  {
   "stockCode": "AELHMPMP",
   "barcode": "ATELLHMPMP001",
-  "quantity": 186,
+  "quantity": 16,
   "title": "Lehim Pompası - Metal"
  },
  {
   "stockCode": "AEEAS7P",
   "barcode": "ATELEAS7P0001",
-  "quantity": 92,
+  "quantity": 0,
   "title": "Usta İşi El Aletleri Seti - 7 Parça"
  },
  {
   "stockCode": "AETC162",
   "barcode": "ATELTC1600002",
-  "quantity": 95,
+  "quantity": 0,
   "title": "16\" Organizerli Takım Çantası"
  },
  {
   "stockCode": "AEHVYSHP",
   "barcode": "ATELHVYSHP001",
-  "quantity": 200,
+  "quantity": 13,
   "title": "Yaylı Süngerli Metal Havya Standı"
  },
  {
   "stockCode": "AEZD30C40W",
   "barcode": "ATELZD30C40W1",
-  "quantity": 191,
+  "quantity": 16,
   "title": "40w Topraklı Kalem Havya"
  },
  {
   "stockCode": "AEKB1602",
   "barcode": "ATELKB1600002",
-  "quantity": 97,
+  "quantity": 0,
   "title": "Kargaburun 160mm"
  },
  {
   "stockCode": "AEDT830D",
   "barcode": "ATELDT830D001",
-  "quantity": 191,
+  "quantity": 17,
   "title": "DT830D Buzzerlı Dijital Multimetre (Pil Hediyeli)"
  },
  {
   "stockCode": "AEL298NMTRT",
   "barcode": "ATELL298NMTRT",
-  "quantity": 49,
+  "quantity": 36,
   "title": "L298N Motor Sürücü ve 2 adet 3-6V DC Redüktörlü Motor + Tekerlek Seti"
  },
  {
@@ -762,87 +858,273 @@
   "title": "3-6V Redüktürlü Arduino Uyumlu DC Sarı Motor ve Tekerlek Seti - 4 Adet Motor+Teker"
  },
  {
-  "stockCode": "AE3-6VMTR",
-  "barcode": "ATEL3-6VMTR01",
-  "quantity": 113,
-  "title": "3-6V Redüktörlü Arduino Uyumlu DC Sarı Motor ve Tekerlek"
- },
- {
   "stockCode": "AEARBSES",
   "barcode": "ATELARBSES001",
-  "quantity": 40,
+  "quantity": 19,
   "title": "Arduino Başlangıç Seti 46 Parça | Kutulu | Türkçe Proje Kitabı + Örnek Kod | STEM"
  },
  {
   "stockCode": "AEHVYST6P",
   "barcode": "ATELHVYST6P01",
-  "quantity": 64,
+  "quantity": 13,
   "title": "Lehimleme ve Proje Çalışmaları için 6'lı Havya Seti"
  },
  {
   "stockCode": "AETTS3P",
   "barcode": "ATELTTS3P0001",
-  "quantity": 50,
+  "quantity": 0,
   "title": "Düz-Yıldız Tornavida ve Kontrol Kalemi 3'lü Tamirci Seti"
  },
  {
   "stockCode": "AETCS9P",
   "barcode": "ATELTCS9P0001",
-  "quantity": 92,
+  "quantity": 0,
   "title": "Takım Çantası ve El Aletleri Seti 9 Parça"
  },
  {
   "stockCode": "AEEAS3P",
   "barcode": "ATELEAS3P0001",
-  "quantity": 92,
+  "quantity": 0,
   "title": "Pense Yankeski Kargaburun 3'lü Set"
  },
  {
   "stockCode": "AEYNKSK160",
   "barcode": "ATELYNKSK1601",
-  "quantity": 96,
+  "quantity": 0,
   "title": "Yankeski 160 mm"
  },
  {
   "stockCode": "AEPNS180",
   "barcode": "ATELPNS180001",
-  "quantity": 92,
+  "quantity": 0,
   "title": "Pense 180 mm"
  },
  {
   "stockCode": "AEJK2040DD",
   "barcode": "ATELJKDD20401",
-  "quantity": 310,
+  "quantity": 295,
   "title": "Jumper Kablo Seti 20 cm 40'lı - Dişi / Dişi"
  },
  {
   "stockCode": "AEJK2040DE",
   "barcode": "ATELJKDE20401",
-  "quantity": 310,
+  "quantity": 194,
   "title": "Jumper Kablo Seti 20 cm 40'lı - Dişi/Erkek"
  },
  {
   "stockCode": "AETCS18P",
   "barcode": "ATELTCS18P001",
-  "quantity": 64,
-  "title": "Meslek Lisesi Takım Çantası Seti - 18 Parça Full Set"
+  "quantity": 16,
+  "title": "Meslek Lisesi Takım Çantası Seti - 17 Parça Full Set"
  },
  {
   "stockCode": "AEJK2040",
   "barcode": "ATELJK2040001",
-  "quantity": 310,
+  "quantity": 267,
   "title": "Jumper Kablo Seti 20 cm 40'lı - Erkek-Erkek"
  },
  {
   "stockCode": "AEHC06BT",
   "barcode": "ATELHC06BT001",
-  "quantity": 34,
+  "quantity": 68,
   "title": "HC-06 Bluetooth Kablosuz Seri Haberleşme Modülü"
  },
  {
   "stockCode": "AEUNOR3",
   "barcode": "ATELUNOR30001",
-  "quantity": 84,
+  "quantity": 45,
   "title": "Arduino Uno R3 Klon USB Kablo Hediyeli - CH340 Chipset"
+ },
+ {
+  "stockCode": "AEUNOR33",
+  "barcode": "ATELUNOR30033",
+  "quantity": 0,
+  "title": "Arduino Uno R3 Klon USB Kablo Hediyeli - CH340 Chipset"
+ },
+ {
+  "stockCode": "AEESP32TC38",
+  "barcode": "8680618401486",
+  "quantity": 9,
+  "title": "ESP32 WiFi Bluetooth Geliştirme Kartı Type-C Girişli 38 Pin Çift Çekirdekli Mikrodenetleyici"
+ },
+ {
+  "stockCode": "AEARNANOTC2",
+  "barcode": "TYB1UMHS917VOAUU67",
+  "quantity": 51,
+  "title": "Nano Klon v3.0 ATMEGA328P - Type-C nano kablo hediye"
+ },
+ {
+  "stockCode": "AEXL6009",
+  "barcode": "TYB5ST1XE85JG0TA52",
+  "quantity": 19,
+  "title": "4A XL6009 Ayarlanabilir Step Up Boost Voltaj Yükseltici Regülatör Kartı"
+ },
+ {
+  "stockCode": "AEDC125B-6",
+  "barcode": "2901880000662",
+  "quantity": 54,
+  "title": "2 Pin Siyah Anahtar Switch Mini Buton Kcd1 Plastik Açma Kapama On / Off"
+ },
+ {
+  "stockCode": "AEARNANOTC",
+  "barcode": "TYBC5JZ1KPLH39GT14",
+  "quantity": 51,
+  "title": "Arduino Nano Klon Ch340 Chipli - Type C"
+ },
+ {
+  "stockCode": "AE2WDEKRBT",
+  "barcode": "TYBI5ROIBSN7I8O010",
+  "quantity": 101,
+  "title": "Demonte 2WD Akıllı Robot Araba Şasi Kiti DIY Pleksi Tekerlek Motor Çizgi İzleyen Engelden Kaçma"
+ },
+ {
+  "stockCode": "AEDHT11-BB",
+  "barcode": "TYBONPZ1BX7ETLNC87",
+  "quantity": 98,
+  "title": "DHT11 Arduino Sensör Modulü (Nem ve Sıcaklık)"
+ },
+ {
+  "stockCode": "AEDT830D",
+  "barcode": "1011880000561",
+  "quantity": 17,
+  "title": "DT830D Dijital Multimetre"
+ },
+ {
+  "stockCode": "AETY4LUMTRST",
+  "barcode": "TYBKQ211SENZEFX002",
+  "quantity": 28,
+  "title": "(4 Adet) Akıllı Robot Arduino 6V 250 Rpm DC Motor Ve Tekerlek Seti"
+ },
+ {
+  "stockCode": "AELCDKPAD-BB",
+  "barcode": "0667228052220",
+  "quantity": 2,
+  "title": "Arduino Lcd Keypad Shield"
+ },
+ {
+  "stockCode": "AEBB830P",
+  "barcode": "TYB5D2SIVFVH6VK808",
+  "quantity": 117,
+  "title": "Ard-mb 102 Breadboard"
+ },
+ {
+  "stockCode": "AETYYNKSK1",
+  "barcode": "TYB0DLOV1UYM0MML43",
+  "quantity": 0,
+  "title": "Mini Elektronikçi Tip Yankeski Hassas Dip Kesimler Için Yankeski"
+ },
+ {
+  "stockCode": "AEUNOR32",
+  "barcode": "TYBP3243VQ010L1R36",
+  "quantity": 45,
+  "title": "Uno R3 Klon - Usb Kablo Hediyeli"
+ },
+ {
+  "stockCode": "AE16X2LCD",
+  "barcode": "TYBMJ98PD3YMK68O69",
+  "quantity": 101,
+  "title": "Iıc I2c Seri 1602a 2x16 Mavi Karakter Lcd Modül Display Ekran 5v Beyaz Arka Işık"
+ },
+ {
+  "stockCode": "AETP4056",
+  "barcode": "TYB1FWMHAXR7W1GI43",
+  "quantity": 72,
+  "title": "TP4056 Korumalı Lityum Pil Şarj Devresi Type C Usb Batarya"
+ },
+ {
+  "stockCode": "AEBZZR5V",
+  "barcode": "TYBPT2Q0O7Y1KGYG90",
+  "quantity": 0,
+  "title": "5-12V Aktif Sesli Buzzer (Pic- Arduino vb.) - Devreli"
+ },
+ {
+  "stockCode": "AEDC125B",
+  "barcode": "TYBW805DFS3U8DIC36",
+  "quantity": 327,
+  "title": "2 Pin Siyah Anahtar Switch Mini Buton Kcd1 Plastik Açma Kapama On / Off"
+ },
+ {
+  "stockCode": "AEPYAA2",
+  "barcode": "TYBRAWXK3UZY5HUP72",
+  "quantity": 0,
+  "title": "2'li Aa Kalem Pil Kutusu Yuvası 3v Kablolu Kalem Pil Tutucu"
+ },
+ {
+  "stockCode": "AERC522RFID",
+  "barcode": "TYBDRMWTF231NCAS78",
+  "quantity": 98,
+  "title": "Rc522 13,56mhz Rfıd Modülü -  Kart Ve Anahtarlık Kiti - Nfc Arduino Rfid Manyetik Kart Okuyucu"
+ },
+ {
+  "stockCode": "AEACDMMR",
+  "barcode": "5002300696356",
+  "quantity": 6,
+  "title": "Dimmer Rezistans Fan Motor Devir Hız Kontrol Devresi 2000 W"
+ },
+ {
+  "stockCode": "AEHCSR04",
+  "barcode": "TX10FD179278",
+  "quantity": 19,
+  "title": "HC-SR04 5V Ultrasonik Mesafe Sensör Modülü"
+ },
+ {
+  "stockCode": "AEPY18650",
+  "barcode": "AB0281",
+  "quantity": 177,
+  "title": "18650 Lityum Iyon Pil Batarya Yuvası Ikili Seri Bağlatı Şarj Kiti"
+ },
+ {
+  "stockCode": "AEVHM314",
+  "barcode": "TX10FD1792846",
+  "quantity": 54,
+  "title": "VHM-314 Micro USB Bluetooth Kablosuz Ses MP3 Modül Amfi Müzik Çalma Kartı DC 5V Lityum Pil"
+ },
+ {
+  "stockCode": "AEBZZR5V",
+  "barcode": "9999880000034",
+  "quantity": 500,
+  "title": "Buzzer"
+ },
+ {
+  "stockCode": "AEPOT10K",
+  "barcode": "9999880000047",
+  "quantity": 298,
+  "title": "10k Potansiyometre"
+ },
+ {
+  "stockCode": "AEDT830D",
+  "barcode": "CES8735241573",
+  "quantity": 17,
+  "title": "Dijital Avometre Multimetre Ölçü Aleti Akım Voltaj Direnç Ölçer"
+ },
+ {
+  "stockCode": "AEVHM314",
+  "barcode": "651044152547",
+  "quantity": 54,
+  "title": "Vhm-314 Bluetooth 5.0 Mp3 Ses Kayıt Kartı Dekoder Stereo Müzik Modulü"
+ },
+ {
+  "stockCode": "AEUT12D",
+  "barcode": "TYBI4USEB2DIY02J13",
+  "quantity": 0,
+  "title": "Temassız Ac Voltaj Gerilim Dedektörü Ut12d"
+ },
+ {
+  "stockCode": "AEL298N",
+  "barcode": "14222221111",
+  "quantity": 36,
+  "title": "L298N Motor Sürücü Kartı"
+ },
+ {
+  "stockCode": "AEHC06BT-BB",
+  "barcode": "TYBQZZA434HB73CJ51",
+  "quantity": 68,
+  "title": "Hc-06 Bluetooth Sistem Modülü -"
+ },
+ {
+  "stockCode": "AESG90",
+  "barcode": "7807653553435",
+  "quantity": 98,
+  "title": "Tower Pro Sg90 Rc Mini Servo Motor"
  }
 ]

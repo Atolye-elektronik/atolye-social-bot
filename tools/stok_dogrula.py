@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Tum kanallardaki CANLI stogu beklenen hedefle karsilastirir."""
 import base64, json, os, re, sys, time
-KOK = "C:/Users/serdar/Desktop/atolye-temiz"
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace("\\", "/")
 sys.path.insert(0, KOK + "/src"); sys.path.insert(0, KOK + "/src/marketplaces")
-for y in ("C:/Users/serdar/Desktop/atolyesocialbotmasaustu/.env", KOK + "/.env"):
+for y in (KOK + "/.env",):
     for l in open(y, encoding="utf-8"):
         m = re.match(r"([A-Z0-9_]+)=(.*)", l.strip())
         if m:
