@@ -55,18 +55,17 @@ def trendyol():
     sonuncusu onceki(leri)ni eziyor ve eski stokta kalan ilan dogrulamada
     GORUNMUYORDU (13.09). Artik her ilan ayri satir.
     """
-    sid = os.environ["TRENDYOL_SUPPLIER_ID"]
-    au = base64.b64encode(("%s:%s" % (os.environ["TRENDYOL_API_KEY"], os.environ["TRENDYOL_API_SECRET"])).encode()).decode()
-    h = {"Authorization": "Basic " + au, "User-Agent": sid + " - SelfIntegration"}
-    out = []
-    for s in range(4):
-        r = requests.get("https://apigw.trendyol.com/integration/product/sellers/%s/products" % sid,
-                         params={"page": s, "size": 200, "approved": "true"}, headers=h, timeout=90)
-        j = r.json()
-        for x in j.get("content") or []:
-            if x.get("stockCode"):
-                out.append((x["stockCode"], x.get("barcode"), x.get("quantity")))
-        if s + 1 >= int(j.get("totalPages") or 1):
+    # 20.12.2026: eski /products ucu kapandi (426) -> V2 /products/approved
+    import trendyol_client as tc
+    out, s = [], 0
+    while True:
+        j = tc.get_approved_products(page=s, size=100)
+        for c in j.get("content") or []:
+            for x in c.get("variants") or []:
+                if x.get("stockCode"):
+                    out.append((x["stockCode"], x.get("barcode"), (x.get("stock") or {}).get("quantity")))
+        s += 1
+        if s >= int(j.get("totalPages") or 1):
             break
     return out
 

@@ -49,10 +49,11 @@ def main():
             put(v["sku"], "web", v["price"])
     # TY
     for pg in range(6):
-        r = tc.get_products_v1(page=pg, size=100); items = r.get("content") or []
-        for x in items:
-            if x.get("approved") and x.get("onSale") and not x.get("archived"): put(x.get("stockCode"), "ty", x.get("salePrice"))
-        if len(items) < 100: break
+        r = tc.get_approved_products(page=pg, size=100)  # 20.12.2026: V1 ucu kapandi (426)
+        for c in r.get("content") or []:
+            for x in c.get("variants") or []:
+                if x.get("onSale") and not x.get("archived"): put(x.get("stockCode"), "ty", (x.get("price") or {}).get("salePrice"))
+        if pg + 1 >= int(r.get("totalPages") or 1): break
     # HB
     for off in range(0, 400, 100):
         r = hb.get_listings(offset=off, limit=100); L = r.get("listings") or []
