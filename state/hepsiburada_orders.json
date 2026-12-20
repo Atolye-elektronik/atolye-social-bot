@@ -260,6 +260,266 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b279314-2509-695d-0d82-0ab806060606",
+      "status": "Open",
+      "customerId": "86966c1f-5ca3-4ac2-a698-d5c4a5cdf3b1",
+      "orderDate": "2026-12-20T11:34:25",
+      "dueDate": "2026-12-21T18:30:00",
+      "barcode": "62955590342798",
+      "packageNumber": "5559034279",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Yeni Mah. İkizpark Sitesi B blok Kat:4 No:8 YENİ MERKEZ Siirt",
+      "recipientName": "ABDURRAHMAN ECE",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "YENİ",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Siirt",
+      "email": "4441531879_5559034279@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Abdurrahman ECE",
+      "billingAddress": "Yeni Mah. İkizpark Sitesi B blok Kat:4 No:8 YENİ MERKEZ Siirt",
+      "billingCity": "Siirt",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "YENİ",
+      "billingPostalCode": "56100",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 159
+      },
+      "items": [
+        {
+          "lineItemId": "6b279312-336c-54ef-ea94-808a06060606",
+          "listingId": "0b6f11ca-e023-4707-a327-d3e879456836",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000IAAFB1",
+          "merchantSku": "AESARJKT1",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "vat": 26.5,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 28.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Şarj Edilebilir Güç Seti - TP4056 Type-C Şarj Modülü + 18650 Tekli Pil Yuvası",
+          "orderNumber": "4441531879",
+          "orderDate": "2026-12-20T11:34:25",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901325169558",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002101911829.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Abdurrahman ECE",
+      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b279942-253f-1fdc-9dcc-970006060606",
+      "status": "Open",
+      "customerId": "e16311d4-5358-483f-a19b-6b08d4c5f130",
+      "orderDate": "2026-12-20T12:00:49",
+      "dueDate": "2026-12-21T18:30:00",
+      "barcode": "62955590403576",
+      "packageNumber": "5559040357",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "134 sokak Ticaret Merkezi 1B/2 LASTİK DÜNYASI ILICA MANAVGAT Antalya",
+      "recipientName": "Bayram Küçük",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ILICA",
+      "shippingTown": "MANAVGAT",
+      "shippingCity": "Antalya",
+      "email": "4337948496_5559040357@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "MANAVGAT LASTİK DÜNYASI ",
+      "billingAddress": "134 sokak Ticaret Merkezi 1B/2 LASTİK DÜNYASI ILICA MANAVGAT Antalya",
+      "billingCity": "Antalya",
+      "billingTown": "MANAVGAT",
+      "billingDistrict": "ILICA",
+      "billingPostalCode": "07600",
+      "billingCountryCode": "TR",
+      "taxOffice": "MANAVGAT",
+      "taxNumber": "24811201098",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 313.64999
+      },
+      "items": [
+        {
+          "lineItemId": "6b279942-936c-2441-00d8-c9c206060606",
+          "listingId": "4cbdd581-7b6a-46b0-9492-52d2425e393c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EUAYCY",
+          "merchantSku": "AE3-6VMTR2",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 313.64999
+          },
+          "vat": 52.28,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 313.64999
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 66.42
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 55.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 55.35
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 369
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 369
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 3-6V Redüktörlü Arduino Uyumlu Dc Sarı Motor ve Tekerlek - 2'li Set",
+          "orderNumber": "4337948496",
+          "orderDate": "2026-12-20T12:00:49",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATEL3-6VMTR02",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001753342014.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "bayram küçük",
+      "estimatedArrivalDate": "2026-12-28T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
