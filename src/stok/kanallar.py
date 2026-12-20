@@ -252,19 +252,52 @@ def stok_bas_idefix(hedef, kuru=True):
 
 
 # ---------------- PttAVM: barcode + stock (max 1000, ayni istek 5 dk'da bir) ----------------
+def _pttavm_kapali():
+    """Kullanicinin PttAVM'de elle kapattigi kodlar: bunlara stok HIC gonderilmez (0 kalir)."""
+    d = json.load(open(os.path.join(KOK, "content", "pttavm_kapali.json"), encoding="utf-8"))
+    return set(d["kapali"])
+
+
 def stok_bas_pttavm(hedef, kuru=True):
-    import uuid
-    import requests
-    bk = _barkodlar()
-    items = [{"barcode": bk[k]["ean"], "stock": int(v)} for k, v in _kanal_kodlari_duzeltilmis(hedef, "pttavm").items()
-             if k in bk and bk[k].get("ean")]
+    """20.12.2026 DUZELTME: uc "barcode" alaninda EAN degil SATICI STOK KODU, stok icin "stock" degil "quantity" istiyor. Eylul'den
+    beri ikisi de yanlis gonderiliyordu; 200 donuyor ama islem sirada "Urun bulunamadi" ile iptal ediliyordu
+    (bu yuzden "API uygulamiyor" sanilmisti). Sonuc tracking-result ucundan okunur.
+
+    Degismeyen urun "herhangi bir degisiklik tespit edilemedi" ile iptal gorunur: normal.
+    PttAVM'de ilani olmayan kodlar "bulunamadi" doner: normal.
+    """
+    import time
+    from marketplaces import pttavm_client as pt
+    kapali = _pttavm_kapali()
+    items = [{"barcode": k, "quantity": int(v)}
+             for k, v in sorted(_kanal_kodlari_duzeltilmis(hedef, "pttavm").items()) if k not in kapali]
     if kuru:
-        return "kuru: %d barkod" % len(items)
-    h = {"Api-Key": os.environ["PTTAVM_API_KEY"], "Access-Token": os.environ["PTTAVM_ACCESS_TOKEN"],
-         "Content-Type": "application/json", "X-Correlation-Id": str(uuid.uuid4())}
-    r = requests.post("https://integration-api.pttavm.com/api/v1/products/stock-prices", headers=h,
-                      json={"items": items}, timeout=60)
-    return r.status_code, r.text[:300]
+        return "kuru: %d kod (%d kapali atlandi)" % (len(items), len(kapali))
+    say = {"guncellendi": 0, "ayni": 0, "ilan yok": 0, "bekliyor": 0}
+    hata, takip = [], []
+    for i in range(0, len(items), 100):
+        r = pt.post("/products/stock-prices", {"items": items[i:i + 100]})
+        r.raise_for_status()
+        takip.append(r.json()["trackingId"])
+    for t in takip:
+        for _ in range(8):
+            time.sleep(3)
+            j = pt.get("/products/tracking-result/" + t).json()
+            if j.get("status") == "COMPLETED":
+                break
+        for x in (j.get("productsSubTrackingResult") or {}).get("productBasedInfos") or []:
+            neden = " ".join([x.get("message") or ""] + (x.get("failureReasons") or []))
+            if x.get("status") == "COMPLETED":
+                say["guncellendi"] += 1
+            elif "bulunamad" in neden:
+                say["ilan yok"] += 1
+            elif "tespit edilemedi" in neden:
+                say["ayni"] += 1
+            elif x.get("status") in ("WAITING", "IN_PROGRESS"):
+                say["bekliyor"] += 1
+            else:
+                hata.append("%s: %s" % (x.get("barcode"), neden[:90]))
+    return "PttAVM: %s%s" % (say, (" | hata: " + "; ".join(hata[:5])) if hata else "")
 
 
 # ---------------- Pazarama: POST /product/updateStock-v2 {items:[{code: BARKOD, stockCount}]} ----------------

@@ -594,10 +594,8 @@ def _dagit_sonrasi(merkez, R, kanallar_ad=None):
         return
     parca = merkez.parca_stoklari()
     hedef = merkez.hedef_stoklar(R, parca)
-    # pttavm BILEREK YOK (bkz. main()'deki ayni not): /products/stock-prices 200
-    # donuyor ama hicbir sey uygulamiyor (uc kez dogrulandi, 13.09). PttAVM
-    # stogu panelden Excel ile tazeleniyor.
-    kn = os.environ.get("STOK_KANALLAR", "trendyol,hepsiburada,n11,pazarama,idefix,amazon").split(",")
+    # 20.12.2026: pttavm eklendi (stok kodu ile calisiyor, bkz. kanallar.stok_bas_pttavm).
+    kn = os.environ.get("STOK_KANALLAR", "trendyol,hepsiburada,n11,pazarama,idefix,amazon,pttavm").split(",")
     print(merkez.dagit(hedef, kn, kuru=False, recete=R, parca=parca))
 
 
@@ -724,12 +722,9 @@ def main():
     # Aksi halde sayilmamis (0 gorunen) parcalar tum setleri kanallarda 0'a cekerdi.
     if os.environ.get("STOK_DAGIT") == "1":
         # 13.09.2026: amazon eklendi (adaptoru yeni yazildi, calisiyor).
-        # pttavm BILEREK YOK: /products/stock-prices 200 donuyor ama HICBIR SEY
-        # uygulamiyor (uc kez dogrulandi). Listeye koymak bosuna istek atip
-        # "guncellendi" yanilgisi yaratir. PttAVM stogu panelden Excel ile
-        # tazeleniyor -> tools/ altindaki akis, bkz. memory/pttavm-entegrasyonu.
+        # 20.12.2026: pttavm eklendi (stok kodu ile calisiyor, bkz. kanallar.stok_bas_pttavm).
         kanallar = os.environ.get(
-            "STOK_KANALLAR", "trendyol,hepsiburada,n11,pazarama,idefix,amazon").split(",")
+            "STOK_KANALLAR", "trendyol,hepsiburada,n11,pazarama,idefix,amazon,pttavm").split(",")
         print(merkez.dagit(hedef, kanallar, kuru=False, recete=R, parca=parca))
     else:
         print("(STOK_DAGIT=1 degil: kanallara stok yazilmadi, yalniz Shopify dusumu yapildi)")
