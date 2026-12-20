@@ -176,7 +176,8 @@ def publish(caption: str, media_path: str | list[str] | None, is_video: bool = F
     if is_video:
         container = _post(
             f"{config.IG_USER_ID}/media",
-            {"media_type": "REELS", "video_url": url, "caption": caption},
+            {"media_type": "REELS", "video_url": url, "caption": caption,
+             "thumb_offset": 1000},   # kapak 1. saniyeden: ilk kare siyah/boş olabilir
         )
     else:
         container = _post(

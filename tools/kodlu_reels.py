@@ -233,7 +233,7 @@ def uret(no: str, test: bool = False, post_tarih: str | None = None):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", str(FPS), "-i", str(kare / "%04d.jpg"),
                     "-ss", str(cfg.get("muzik_bas", 8)), "-i", str(muzik), "-filter_complex",
                     f"[1:a]atrim=0:{DUR},asetpts=N/SR/TB,afade=t=in:d=0.5,afade=t=out:st={DUR - 1.7}:d=1.7,loudnorm=I=-14:TP=-1.5:LRA=11[a];"
-                    "[0:v]fade=t=in:d=0.25,format=yuv420p[v]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19",
+                    "[0:v]format=yuv420p[v]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19",
                     "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", str(cikti)], check=True)
     print("video:", cikti)
     if post_tarih:
