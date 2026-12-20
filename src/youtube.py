@@ -15,6 +15,7 @@ Istege bagli post alanlari (post dosyasinin front matter kismi):
 
 from __future__ import annotations
 
+import json
 import os
 import re
 
@@ -63,7 +64,7 @@ def _split_caption(caption: str) -> tuple[str, str, list[str]]:
     title = next((ln for ln in lines if ln), "Atolye Elektronik")
     title = re.sub(r"#\w+", "", title).strip(" -–—•")[:95] or "Atolye Elektronik"
     tags = [t.lstrip("#") for t in re.findall(r"#\w+", caption)][:15]
-    return title, kod_linki_ekle(caption.strip() + _rehber_altbilgi(caption)), tags
+    return title, aciklama_hazirla(caption), tags
 
 
 # 14.12.2026: yapay zeka gorunurlugu. Google/Gemini YouTube aciklamalarini okuyor;
@@ -173,6 +174,32 @@ def kod_linki_ekle(aciklama: str) -> str:
     ilk, _, kalan = aciklama.partition("\n")
     yeni = ilk + "\n\n" + ek + "\n\n" + kalan.lstrip("\n")
     return yeni.rstrip() if len(yeni) <= 5000 else aciklama
+
+
+# 20.12.2026 (kullanici: "tiklanmiyor ve linkler yarim"): YouTube tiklanmayan linkleri ~37 karakterde
+# kesip "..." yapiyor (Shorts'ta hicbir link tiklanmaz). Sitede kisa yonlendirmeler var:
+# content/kisa_linkler.json  ->  atolyeelektronik.com/<kisa>  (Shopify URL yonlendirmesi ile birebir ayni olmali)
+_KOK = "https://atolyeelektronik.com/"
+try:
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "content", "kisa_linkler.json"), encoding="utf-8") as _f:
+        _KISA = json.load(_f)
+except (OSError, ValueError):
+    _KISA = {}
+_UZUN = {u: _KOK + k for k, u in _KISA.items()}
+
+
+def kisalt(metin: str) -> str:
+    return re.sub(r"https?://[A-Za-z0-9./?=_&%-]+", lambda m: _UZUN.get(m[0], m[0]), metin)
+
+
+def uzat(metin: str) -> str:
+    return re.sub(re.escape(_KOK) + r"([a-z0-9-]+)(?![a-z0-9/-])", lambda m: _KISA.get(m[1], m[0]), metin)
+
+
+def aciklama_hazirla(metin: str, ust_baslik: str = "") -> str:
+    """Rehber + kod linkini ekler, tum linkleri kisaltir. Ayni metne tekrar uygulanirsa degismez."""
+    tam = uzat(metin.strip())
+    return kisalt(kod_linki_ekle(tam + _rehber_altbilgi((ust_baslik + "\n" + tam).strip())))
 
 
 def publish(caption: str, media_path: str | None, is_video: bool = True, extra: dict | None = None) -> str:

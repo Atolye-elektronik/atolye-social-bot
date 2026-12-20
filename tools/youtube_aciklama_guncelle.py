@@ -33,13 +33,12 @@ def main() -> None:
         r.raise_for_status()
         for it in r.json().get("items", []):
             sn = it["snippet"]
-            ek = youtube._rehber_altbilgi(sn.get("title", "") + "\n" + sn.get("description", ""))
-            eski = sn.get("description", "").replace("\r\n", "\n")
-            yeni = youtube.kod_linki_ekle(eski.rstrip() + ek)
-            if yeni.strip() == eski.strip():
+            eski = sn.get("description", "").replace("\r\n", "\n").strip()
+            yeni = youtube.aciklama_hazirla(eski, sn.get("title", ""))
+            if yeni.strip() == eski:
                 continue
-            kod = [s for s in yeni.splitlines() if "/blogs/haberler/" in s and s not in eski]
-            print(f"  + {it['id']}  {sn['title'][:60]}  -> {' ; '.join(kod) or ek.strip().splitlines()[0][:60]}")
+            print(f"  + {it['id']}  {sn['title'][:50]}  -> {len(eski)}->{len(yeni)} kr; "
+                  + " ".join(u for u in yeni.split() if u.startswith("https://"))[:230])
             if not uygula:
                 continue
             govde = {"id": it["id"], "snippet": {

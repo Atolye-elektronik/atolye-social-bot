@@ -1110,6 +1110,36 @@ QR_BLOG = {
 KODSUZ = {"fen-deney-seti", "temel-devre-seti", "mini-vantilator-seti"}
 
 
+# 20.12 (kullanıcı): videosu olan projelerin şemasına ikinci karekod = kurulum videosu.
+# Adres sitedeki kısa yönlendirme (content/kisa_linkler.json); video değişirse yalnız yönlendirme güncellenir, baskı geçerli kalır.
+QR_VIDEO = {"ir-robot": "video-ir", "bluetooth-robot": "video-bt", "engelden-kacan-robot": "video-engel",
+            "dht11-lcd-kiti": "video-nem", "rtc-lcd-kiti": "video-saat"}
+
+
+def _qr_svg(url, boy=150):
+    import qrcode
+    from qrcode.image.svg import SvgPathImage
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=1, image_factory=SvgPathImage)
+    q.add_data(url); q.make(fit=True)
+    return q.make_image().to_string(encoding="unicode").replace(
+        "<svg ", f'<svg style="width:{boy}px;height:{boy}px;display:block;flex:none" ', 1)
+
+
+def _qr_cift(ad, url, vurl):
+    def kutu(svg, ust, alt, adres):
+        return (f'<div style="flex:1;min-width:0;display:flex;align-items:center;gap:20px">{svg}<div style="min-width:0">'
+                f'<div style="font-size:29px;font-weight:800">{ust}</div>'
+                f'<div style="font-size:20px;margin-top:7px;color:{RENK["gri"]}">{alt}</div>'
+                f'<div style="font-size:19px;font-weight:700;margin-top:7px;color:{RENK["baslik"]}">{esc(adres)}</div></div></div>')
+    sol = kutu(_qr_svg(url), "Kod ve anlatım", "Hazır Arduino kodu · adım adım kurulum · sorun giderme", vurl.replace("https://", "").replace("/video-", "/kod-"))
+    sag = kutu(_qr_svg(vurl), *(("Kurulum videosu", "Montaj, bağlantıların çizimi ve kod; izleyerek kur") if "robot" in ad else
+                                  ("Proje videosu", "Bağlantılar, kod ve çalışır hali")), vurl.replace("https://", ""))
+    return (f'<div style="width:{W}px;height:166px;margin-top:8px;display:flex;align-items:center;gap:24px;'
+            f'font-family:Segoe UI,Arial,sans-serif;color:{RENK["baslik"]};box-sizing:border-box;padding:8px 20px;'
+            f'border:2px solid #cfd8e3;border-radius:14px;background:#fff">{sol}'
+            f'<div style="width:2px;height:130px;background:#cfd8e3;flex:none"></div>{sag}</div>')
+
+
 def qr_serit(ad):
     """PDF altı şerit: karekod + açıklama. Eşleşme yoksa boş."""
     taban = ad[:-3] if ad.endswith("-aa") else ad
@@ -1118,6 +1148,8 @@ def qr_serit(ad):
     import qrcode
     from qrcode.image.svg import SvgPathImage
     url = BLOG + QR_BLOG[taban]
+    if taban in QR_VIDEO:
+        return _qr_cift(taban, url, "https://atolyeelektronik.com/" + QR_VIDEO[taban])
     q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=1, image_factory=SvgPathImage)
     q.add_data(url); q.make(fit=True)
     svg = q.make_image().to_string(encoding="unicode")
