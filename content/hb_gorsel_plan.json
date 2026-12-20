@@ -64,5 +64,26 @@
    "posts/media/urun-foto/hb-20aralik/AE2WDEKRBT-8.jpg",
    "posts/media/urun-foto/hb-20aralik/AE2WDEKRBT-9.jpg"
   ]
+ },
+ "HBCV0000E8UKSA": {
+  "stokKodu": "AEPNS180",
+  "gorseller": [
+   "posts/media/urun-foto/bisso/pense-bisso-2.jpg",
+   "posts/media/urun-foto/bisso/pense-bisso-1.jpg"
+  ]
+ },
+ "HBCV0000E9P5VB": {
+  "stokKodu": "AEKB160",
+  "gorseller": [
+   "posts/media/urun-foto/bisso/kargaburun-bisso-2.jpg",
+   "posts/media/urun-foto/bisso/kargaburun-bisso-1.jpg"
+  ]
+ },
+ "HBCV0000E8UIN4": {
+  "stokKodu": "AEYNKSK160",
+  "gorseller": [
+   "posts/media/urun-foto/bisso/yankeski-bisso-2.jpg",
+   "posts/media/urun-foto/bisso/yankeski-bisso-1.jpg"
+  ]
  }
 }
