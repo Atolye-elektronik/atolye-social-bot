@@ -288,7 +288,12 @@
       "AE5X100DT": 199,
       "AE5X100YT": 199,
       "AEKNTKLM": 199,
-      "AES400IGG": 199, "AETC162": 699, "AETTS3P": 379, "AEEAS3P": 1399, "AEEAS7P": 1549, "AETCS9P": 2099
+      "AES400IGG": 199,
+      "AETC162": 699,
+      "AETTS3P": 379,
+      "AEEAS3P": 1399,
+      "AEEAS7P": 1549,
+      "AETCS9P": 2099
     }
   },
   "_hb_sku_eslemesi": {
@@ -331,5 +336,16 @@
       "AEKRK5",
       "AEKRK10"
     ]
+  },
+  "_buybox_22aralik": {
+    "fiyat_override": {
+      "AEBZZR5V": 121.9,
+      "AEDHT11-BB": 148.9,
+      "AEACDMMR2": 190.61,
+      "AEARISES": 1929,
+      "AE16X2LCD-BB": 299.9,
+      "AEESP32TC": 745,
+      "AEUNOR3": 459
+    }
   }
 }
