@@ -376,7 +376,7 @@
      "pur",
      "brn"
     ],
-    "L298N: ENA D5, ENB D6, IN D4-D7-D8-D12. Servo D3."
+    "L298N: ENA D5, ENB D6, IN D4-D7-D8-D9. Servo D3."
    ],
    [
     [
@@ -478,7 +478,7 @@
    "Kod ve Türkçe anlatım QR kodda"
   ],
   "youtube_title": "Engelden Kaçan Robot Araba - Arduino Kodu ve Bağlantı | Arduino Proje 03",
-  "aciklama": "Duvara çarpmayan robot yap. 🤖\n\nArduino Proje serisinin 3. bölümü. Gerekenler: 2WD robot şasi, Arduino Uno R3, L298N motor sürücü, HC-SR04 mesafe sensörü, SG90 servo, 18650 pil yuvası, jumper kablo.\n\nBağlantı: HC-SR04 TRIG → A0, ECHO → A1 · Servo → D3 · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D12 (ENA/ENB jumper'ları çıkarılır) · pil + → VIN, GND'ler ortak.\n\nKodun mantığı: önü 25 cm'den uzaksa ileri gider. Engel görünce durur, biraz geri çekilir, servo kafayı sağa ve sola çevirip iki tarafı ölçer, hangisi boşsa oraya döner.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 2WD Servolu Engelden Kaçan Robot Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set\n\nSıradaki bölüm: Bluetooth ile telefondan sürülen robot 📱\n\n#arduino #robotik #robotaraba #engeldenkacanrobot #kodlama #atolyeelektronik #Shorts"
+  "aciklama": "Duvara çarpmayan robot yap. 🤖\n\nArduino Proje serisinin 3. bölümü. Gerekenler: 2WD robot şasi, Arduino Uno R3, L298N motor sürücü, HC-SR04 mesafe sensörü, SG90 servo, 18650 pil yuvası, jumper kablo.\n\nBağlantı: HC-SR04 TRIG → A0, ECHO → A1 · Servo → D3 · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D9 (ENA/ENB jumper'ları çıkarılır) · pil + → VIN, GND'ler ortak.\n\nKodun mantığı: önü 25 cm'den uzaksa ileri gider. Engel görünce durur, biraz geri çekilir, servo kafayı sağa ve sola çevirip iki tarafı ölçer, hangisi boşsa oraya döner.\n\n📐 A4 renkli şema kutuda, kod ve Türkçe anlatım kutudaki QR kodda.\n🛒 2WD Servolu Engelden Kaçan Robot Kiti — __FIYAT__\nSatın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set\n\nSıradaki bölüm: Bluetooth ile telefondan sürülen robot 📱\n\n#arduino #robotik #robotaraba #engeldenkacanrobot #kodlama #atolyeelektronik #Shorts"
  },
  "04": {
   "slug": "bluetooth-robot",

@@ -8,7 +8,7 @@ Engeli görür, yolunu değiştirir. 🤖
 
 Engelden kaçan robotun baştan sona kurulumu: kartları yerleştir, pili ve motorları bağla, servo ile sensörü tak, kodu yükle.
 
-🔌 Bağlantı: HC-SR04 TRIG → A0, ECHO → A1 · Servo → D3 · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D12 (ENA/ENB jumper'ları çıkarılır) · sensör ve servo L298N'nin 5V çıkışından beslenir, GND'ler ortak.
+🔌 Bağlantı: HC-SR04 TRIG → A0, ECHO → A1 · Servo → D3 · L298N ENA → D5, ENB → D6, IN1-IN4 → D4, D7, D8, D9 (ENA/ENB jumper'ları çıkarılır) · sensör ve servo L298N'nin 5V çıkışından beslenir, GND'ler ortak.
 
 Servo ortada (90°) dururken sensör tam öne baksın. Yerleşim sana kalmış: hazır delik, matkapla yeni delik ya da sıcak silikon.
 
