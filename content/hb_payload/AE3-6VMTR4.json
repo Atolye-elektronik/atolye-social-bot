@@ -1,0 +1,21 @@
+[
+ {
+  "categoryId": 23024292,
+  "attributes": {
+   "merchantSku": "AE3-6VMTR4",
+   "Barcode": "ATEL3-6VMTR41",
+   "UrunAdi": "3-6V Redüktörlü DC Sarı Motor ve Tekerlek Seti - 4 Adet (Arduino Uyumlu Robot Tahrik)",
+   "UrunAciklamasi": "<p>Kendi yürüyen robotunu, engel tanıyan aracını veya Bluetooth kontrollü projeni tasarlamak için ihtiyacın olan temel tahrik sistemi. Yüksek torklu dişli yapısı sayesinde projelerinde güçlü ve dengeli bir hareket sağlar. Meslek lisesi robot yarışmaları ve \"Temel Robotik\" dersi uygulamaları için özel olarak seçilen bu set, hem Arduino hem de diğer mikrodenetleyicilerle tam uyumlu çalışır.</p>\n<ul>\n<li>\n<b>Yüksek Tork:</b> 3-6V çalışma aralığında ideal hız ve tork dengesi.<br>\n</li>\n<li>\n<b>Kolay Montaj:</b> Çift şaft çıkışı sayesinde tekerlek montajı hızlı ve zahmetsizdir.<br>\n</li>\n<li>\n<b>Geniş Kullanım:</b> Çizgi izleyen robotlar, labirent çözen araçlar ve uzaktan kumandalı tüm projeler için uygundur.<br>\n</li>\n<li>\n<b>Dayanıklılık:</b> Atölye ortamındaki testlere ve uzun süreli çalışmalara dayanıklı dişli mekanizması.<br><br><b><u>Set İçeriği;</u></b><br>4 adet Redüktörlü DC Sarı Motor<br>4 adet Tekerlek<br><br>\n</li>\n</ul>\n<div>Motoru kullanmak için L298N Motor Sürücü Modülünü incelemeyi unutmayınız.</div>",
+   "Marka": "Atölye Elektronik",
+   "GarantiSuresi": 24,
+   "kg": 1,
+   "tax_vat_rate": "20",
+   "00000MU": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/motorteker4lu.jpg",
+   "price": "529",
+   "stock": "28",
+   "yas_araligi": "8+ Yaş",
+   "Image1": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/motorteker4lu.jpg",
+   "Image2": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/motorteker4lu2.jpg"
+  }
+ }
+]
