@@ -1669,3 +1669,5 @@
 {"an": "2026-12-21T05:42", "kanal": "pttavm", "no": "PTT-HF6QE2P32-211226", "kod": "AESTJDFTR-10", "adet": 2, "dusum": {"AESTJDFTR": 20}, "kuru": false}
 {"an": "2026-12-21T07:12", "kanal": "trendyol", "no": "11965369489", "kod": "AETEMDEF", "adet": 2, "dusum": {"AETEMDEF": 2}, "kuru": false}
 {"an": "2026-12-21T10:11", "kanal": "trendyol", "no": "11931523584", "iade": {"AEDUY-1": 5, "AEAMP-1": 5}, "durum": "iade talebi (Accepted)", "kuru": false}
+{"an": "2026-12-21T14:42", "kanal": "trendyol", "no": "11966951632", "kod": "AETCS18P", "adet": 1, "dusum": {"AETC162": 1, "AEYNKSK160": 1, "AEPNS180": 1, "AEKB1602": 1, "AE5X100DT": 1, "AE5X100YT": 1, "AEKNTKLM": 1, "AES400IGG": 1}, "kuru": false}
+{"an": "2026-12-21T14:42", "kanal": "trendyol", "no": "11966923310", "kod": "AE9VPILSKT1", "adet": 3, "dusum": {"AE9VPILSKT1": 3}, "kuru": false}
