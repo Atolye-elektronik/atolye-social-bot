@@ -5,7 +5,7 @@ Sema (developers.hepsiburada.com > Urun Guncelleme): multipart 'file' =
 Yalniz degisecek alanlar gonderilir. Gorsel degisirse URL de YENI olmali.
 Plan: content/hb_gorsel_plan.json {"HBCV...": {"stokKodu": "...", "gorseller": ["repo/yolu.jpg" | "https://..."]}}
 
-python tools/hb_gorsel_api.py gonder HBCV... [HBCV...]   |  durum TRACKINGID
+python tools/hb_gorsel_api.py gonder HBCV... [HBCV...:video = yalniz plandaki "video"]   |  durum TRACKINGID
 """
 import json
 import os
@@ -35,13 +35,17 @@ def gonder(skular):
     for n, s in enumerate(skular):
         if n:
             time.sleep(6)
-        g = [u if u.startswith("http") else RAW + u for u in plan[s]["gorseller"]]
+        s, _, ne = s.partition(":")
+        if ne == "video":
+            g = [RAW + plan[s]["video"]]
+        else:
+            g = [u if u.startswith("http") else RAW + u for u in plan[s]["gorseller"]]
         assert 1 <= len(g) <= 10
         for u in g:
             k = requests.head(u, timeout=20)
             assert k.status_code == 200, (u, k.status_code)
         item = {"hbSku": s}
-        item.update({"image%d" % (i + 1): u for i, u in enumerate(g)})
+        item.update({"video": g[0]} if ne == "video" else {"image%d" % (i + 1): u for i, u in enumerate(g)})
         govde = json.dumps({"merchantId": MID, "items": [item]}, ensure_ascii=False).encode("utf8")
         r = requests.post(MPOP + "/import", headers=H, auth=AUTH, timeout=60,
                           files={"file": ("integrator-ticket-upload.json", govde, "application/json")})
