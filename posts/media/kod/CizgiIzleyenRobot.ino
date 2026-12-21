@@ -2,10 +2,12 @@
 // 4 kanal çizgi sensörü (S1 en sol ... S4 en sağ) + L298N + 2 DC motor
 // Ek kütüphane gerekmez.
 
-#define IN1 5    // Sol motor (Motor A)
-#define IN2 6
-#define IN3 9    // Sağ motor (Motor B)
-#define IN4 10
+#define IN1 4    // Sol motor (Motor A) yön
+#define IN2 7
+#define IN3 8    // Sağ motor (Motor B) yön
+#define IN4 9
+#define ENA 5    // Sol motor hız (PWM)
+#define ENB 6    // Sağ motor hız (PWM)
 
 #define S1 A0    // en sol prob
 #define S2 A1    // orta sol
@@ -17,17 +19,17 @@
 #define SIYAH HIGH
 
 int HIZ   = 150;   // düz giderken motor hızı (0-255)
-int DONUS = 130;   // dönüşte dıştaki tekerleğin hızı
+int DONUS = 130;   // dönüşte dıştaki tekerğin hızı
 int SERT  = 110;   // keskin dönüşte tekerleklerin hızı
 
 int sonYon = 0;    // çizgi kaybolursa: -1 sola, 1 sağa ara
 
 // sol / sag: -255 ... 255 (eksi = geri)
 void motor(int sol, int sag) {
-  if (sol >= 0) { analogWrite(IN1, sol);  digitalWrite(IN2, LOW); }
-  else          { digitalWrite(IN1, LOW); analogWrite(IN2, -sol); }
-  if (sag >= 0) { analogWrite(IN3, sag);  digitalWrite(IN4, LOW); }
-  else          { digitalWrite(IN3, LOW); analogWrite(IN4, -sag); }
+  digitalWrite(IN1, sol > 0); digitalWrite(IN2, sol < 0);
+  digitalWrite(IN3, sag > 0); digitalWrite(IN4, sag < 0);
+  analogWrite(ENA, abs(sol));
+  analogWrite(ENB, abs(sag));
 }
 
 bool siyahMi(int pin) { return digitalRead(pin) == SIYAH; }
@@ -35,6 +37,7 @@ bool siyahMi(int pin) { return digitalRead(pin) == SIYAH; }
 void setup() {
   pinMode(IN1, OUTPUT); pinMode(IN2, OUTPUT);
   pinMode(IN3, OUTPUT); pinMode(IN4, OUTPUT);
+  pinMode(ENA, OUTPUT); pinMode(ENB, OUTPUT);
   pinMode(S1, INPUT); pinMode(S2, INPUT);
   pinMode(S3, INPUT); pinMode(S4, INPUT);
   Serial.begin(9600);

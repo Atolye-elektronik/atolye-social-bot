@@ -274,12 +274,12 @@ def sema_bt():
 
 def sema_engel():
     s = Sema("Engelden Kaçan Robot Araba Kiti", "2WD Şasi + Arduino UNO + L298N + HC-SR04 + SG90 Servo + " + ("4'lü AA Pil Kutusu" if AA else "18650 Pil Yuvası") + " — blogdaki kodla uyumludur", "AE2WDEKRBT" if AA else "AE2WDEKRBT-LI",
-             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D12.",
+             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D9.",
               "HC-SR04 TRIG→A0, ECHO→A1. Servo (turuncu)→D3; servo 90 derecede sensör tam öne baksın.",
               "HC-SR04 ve servo L298N'in 5V çıkışından beslenir; L298N 5V jumper'ı takılı, GND'ler ortak.",
               "Arduino pilden VIN ile beslenir (" + ("6V" if AA else "7.4V") + "). 5V pinine güç verilmez.",
               "Hız koddaki ILERI/GERI/DONUS_HIZ: AA pilde ~200, 18650'de 120-150."])
-    robot_govde(s, bes_kullan=True, pwm=True, in4="D12")
+    robot_govde(s, bes_kullan=True, pwm=True)
     s.kutu("sr", 30, 290, 190, 140, RENK["lacivert"], "HC-SR04", "Ultrasonik", pins=(("VCC", "r", 0.2), ("TRIG", "r", 0.45), ("ECHO", "r", 0.7), ("GND", "t", 0.75)), font=22, hiza="sol")
     s.kutu("sv", 30, 520, 190, 120, RENK["lacivert"], "SG90", "Servo", pins=(("SIG", "r", 0.3), ("5V", "r", 0.55), ("GND", "r", 0.8)), font=24, hiza="sol")
     for n, o in (("A0", 0.62), ("A1", 0.72), ("D3", 0.85)):
@@ -298,20 +298,20 @@ def sema_engel():
 def sema_3u1(dort=False):
     if dort:
         s = Sema("4'ü 1 Arada Robot Araba Kiti", "Bluetooth + IR Kumanda + Engelden Kaçan + Çizgi İzleyen — " + ("4'lü AA" if AA else "18650") + "; tek şasi, tek kod", "AE4IN1ROBOT" if AA else "AE4IN1ROBOT-LI",
-             ["ENA→D5, ENB→D6 (PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D12.",
+             ["ENA→D5, ENB→D6 (PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D9.",
               "HC-06: TXD→D0, RXD→D1 (yüklerken çıkarın). IR OUT→D11.",
               "HC-SR04: TRIG→A0, ECHO→A1. Servo→D3 (90 derecede sensör öne baksın).",
               "Çizgi sensörü: OUT1…OUT4 → A2…A5 (S1 en sol).",
               "Mod: telefon A/C/M, kumanda OK/*/#. GND'ler ortak."])
     else:
       s = Sema("3'ü 1 Arada Robot Araba Kiti", "Bluetooth + IR Kumanda + Engelden Kaçan — " + ("4'lü AA Pil Kutusu" if AA else "18650 Pil Yuvası") + "; tek şasi, tek kod", "AE3IN1ROBOT" if AA else "AE3IN1ROBOT-LI",
-             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D12.",
+             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D9.",
               "HC-06: TXD→D0, RXD→D1 (kod yüklerken çıkarın). IR alıcı OUT→D11.",
               "HC-SR04: TRIG→A0, ECHO→A1. SG90 servo sinyal→D3.",
               "HC-06 ve IR alıcı Arduino 5V'tan; HC-SR04 ve servo L298N 5V çıkışından beslenir. Arduino VIN pilden (" + ("6V" if AA else "7.4V") + ").",
               "Tüm GND'ler ortak olmalı. Kod yüklerken pil şalteri kapalı.",
               "Blogdaki 3'ü 1 arada kod: IR tuşuyla ya da telefondan 'A' ile otonom mod."])
-    robot_govde(s, bes_kullan=True, ek_b=(("A2", 0.06), ("A3", 0.16), ("A4", 0.26), ("A5", 0.36)) if dort else (), pwm=True, in4="D12")
+    robot_govde(s, bes_kullan=True, ek_b=(("A2", 0.06), ("A3", 0.16), ("A4", 0.26), ("A5", 0.36)) if dort else (), pwm=True)
     s.kutu("sr", 40, 215, 170, 95, RENK["lacivert"], "HC-SR04", "TRIG A0 · ECHO A1", pins=(("", "r", 0.35), (" ", "r", 0.65), ("5V", "l", 0.5)), font=22)
     s.kutu("bt", 40, 345, 170, 95, RENK["lacivert"], "HC-06", "TXD D0 · RXD D1", pins=(("", "r", 0.35), (" ", "r", 0.65)), font=22)
     s.kutu("ir", 40, 475, 170, 90, RENK["lacivert"], "IR ALICI", "OUT D11", pins=(("", "r", 0.5),), font=22)
@@ -488,12 +488,12 @@ def sema_temel():
 
 def sema_cizgi():
     s = Sema("Çizgi İzleyen Robot Araba Kiti", "2WD Şasi + Arduino UNO + L298N + 4 Kanal Çizgi Sensörü + " + ("4'lü AA" if AA else "18650") + " — blog koduyla uyumlu", "AECIZGIRBT" if AA else "AECIZGIRBT-LI",
-             ["Kod pinleri: IN1→D5, IN2→D6, IN3→D9, IN4→D10; OUT1→A0 … OUT4→A3 (S1 en sol).",
+             ["ENA→D5, ENB→D6 (hız, PWM): ENA/ENB jumper'larını çıkarın. IN1→D4, IN2→D7, IN3→D8, IN4→D9. Sensör OUT1→A0 … OUT4→A3 (S1 en sol).",
               "Sensör kartı Arduino 5V'tan beslenir; problar renkli kablolarla takılır.",
               "Trimpotla ayarlayın: beyazda prob LED'i yanar, siyah bantta söner.",
               "Pil + → VIN (" + ("6V" if AA else "7.4V") + ") ve L298N +12V; GND'ler ortak.",
-              "ENA, ENB ve 5V jumper'ları takılı kalmalı; kod yüklerken pili kapatın."])
-    robot_govde(s)
+              "L298N 5V jumper'ı takılı kalmalı; kod yüklerken pili kapatın."])
+    robot_govde(s, pwm=True)
     s.kutu("cz", 30, 290, 190, 270, RENK["lacivert"], "", "", pins=(("VCC", "t", 0.5), ("GND", "b", 0.5), ("OUT1", "r", 0.2), ("OUT2", "r", 0.4), ("OUT3", "r", 0.6), ("OUT4", "r", 0.8)), font=22)
     s.yazi(80, 330, "4 KANAL", "#fff", 22, True, "middle"); s.yazi(80, 356, "ÇİZGİ", "#fff", 22, True, "middle"); s.yazi(80, 380, "SENSÖRÜ", "#cfd8e3", 16, anchor="middle")
     s.yazi(80, 520, "4x TCRT5000", "#cfd8e3", 14, anchor="middle")
