@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T10:53:43+00:00",
+  "guncelleme": "2026-12-21T13:02:58+00:00",
   "gunluk": {
     "2026-08-16": {
       "begeni": 2,
@@ -1077,6 +1077,16 @@
       "kaynak": "ag+dom",
       "paylasim": 0,
       "profil_goruntulenme": 8,
+      "takipci": 38,
+      "tekil_izleyici": 739,
+      "yorum": 0
+    },
+    "2026-12-21": {
+      "begeni": 3,
+      "goruntulenme": 1100,
+      "kaynak": "ag+dom",
+      "paylasim": 0,
+      "profil_goruntulenme": 7,
       "takipci": 38,
       "tekil_izleyici": 739,
       "yorum": 0
