@@ -5,7 +5,7 @@ Sunucu eski TLS istiyor (SECLEVEL=0 + legacy renegotiation) ve tek istek 10-60 s
 Yalniz son teklif tarihi gecmemis + daha once bildirilmemis + is adi bize uyan ilanlar gider. Bos sonucta mesaj YOK.
 Sonuclar ilan tarihine gore yeniden eskiye gelir; sayfada acik ilan kalmayinca sonraki sayfaya gecilmez.
 Durum: state/ekap_gorulen.json (DT no -> ilk gorulme).
-Kullanim: python tools/ekap_takip.py [--kuru] [--kelime arduino]
+Kullanim: python tools/ekap_takip.py [--kuru] [--hepsi] [--kelime arduino]  (--hepsi: daha once gonderilmis acik ilanlari da yeniden gonderir)
 """
 from __future__ import annotations
 
@@ -133,7 +133,7 @@ def main() -> None:
         ee_baslik = bool(re.search(r"ELEKTR|ARDU|ROBOT|KODLAMA|DENEY|DEVRE|SENS[ÖO]R", r.get("E2", ""), re.I))
         r["puan"] = sum(AGIRLIK.get(k, 2) for k in r["kw"]) if (dogrudan or ee_baslik) else 0
     # yalniz genis kategoriyle (temrinlik/egitim seti) eslesip basligi elektronikle ilgisiz olanlar elenir
-    yeni = [r for d, r in bulunan.items() if d not in gorulen and r["puan"] >= 1]
+    yeni = [r for d, r in bulunan.items() if ("--hepsi" in sys.argv or d not in gorulen) and r["puan"] >= 1]
     # once egitim kurumlari, sonra Antalya, sonra son tarihe gore
     yeni.sort(key=lambda r: (-r["puan"], 0 if EGITIM.search(r["E3"]) else 1,
                              0 if str(r.get("E12")) == "7" else 1, tarih(r["E7"]) or simdi))

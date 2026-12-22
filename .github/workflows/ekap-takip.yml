@@ -12,6 +12,14 @@ on:
         description: "Telegram'a gonderme, sadece logla"
         type: boolean
         default: false
+      hepsi:
+        description: "Daha once gonderilmis acik ilanlari da yeniden gonder"
+        type: boolean
+        default: false
+      kelime:
+        description: "Yalniz bu kelimeyle ara (bos = hepsi)"
+        type: string
+        default: ""
 
 concurrency:
   group: ekap-takip
@@ -33,7 +41,7 @@ jobs:
           PYTHONIOENCODING: utf-8
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python tools/ekap_takip.py ${{ inputs.kuru && '--kuru' || '' }}
+        run: python tools/ekap_takip.py ${{ inputs.kuru && '--kuru' || '' }} ${{ inputs.hepsi && '--hepsi' || '' }} ${{ inputs.kelime != '' && format('--kelime "{0}"', inputs.kelime) || '' }}
       - name: Durumu kaydet
         if: ${{ !inputs.kuru }}
         run: |
