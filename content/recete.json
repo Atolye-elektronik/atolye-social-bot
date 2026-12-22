@@ -1,5 +1,5 @@
 {
- "_aciklama": "Sanal set receteleri (05.09.2026, urun aciklamalarindaki kutu iceriklerinden birebir). Stok yalnizca parcalarda tutulur; set stogu = min(parca_stok // adet). Ic ice set desteklenir (bir setin parcasi baska bir set olabilir). 'yeni_parcalar': Shopify'da henuz urun karti olmayan, sadece stok takibi icin acilacak parcalar. 05.09 duzeltme: AET2WDRBT poset tek kalem; AEENDELK paket tek kalem, AEENDELKSET = kutu + 3 jumper + breadboard + paket (ayri kalemler). 06.12.2026: SESLI kitler <taban>-SES = taban kit + DFPlayer + 3W 8 ohm hoparlor (+1k direnc takipsiz; breadboardsuz kitlere AEBBKUCUK); AEDFPUNOSET = UNO + DFPlayer + hoparlor + kucuk breadboard + E-E jumper. 06.12: robot kitleri mini breadboard (AEBBKUCUK, Turnafor 'MİNİ BREADBOARD' @7-8) kullanır; AEBB170P = Turnafor 'BREADBOARD ORTA' (hazır proje kitleri), AEBB830P = büyük (Arduino setleri) — kullanıcı teyidi. 06.12: sesli kitler ve AEDFPUNOSET'te DFPlayer için ORTA breadboard (AEBB170P) — kullanıcı kararı. 21.12: AETRAFIKPS ve AETRAFIKPS-SES kutusuna 10 adet disi-erkek jumper da konur (40'li AEJK2040DE paketinden ayrilir; stoktan OTOMATIK DUSMEZ, 4 kitte 1 paket elle dusulur). 22.12.2026: MEB-11 setleri AEEE11ILERI/AEEE11TEMEL (kutu+breadboard+3 jumper+komponent paketi) ve AEMK11ILERI/AEMK11TEMEL (moduller ayri + kucuk parca paketi); LCD = I2C lehimli AE16X2LCD (ayri I2C yok, kullanici). Paket icerikleri 'uretim_paketleri'.",
+ "_aciklama": "Sanal set receteleri (05.09.2026, urun aciklamalarindaki kutu iceriklerinden birebir). Stok yalnizca parcalarda tutulur; set stogu = min(parca_stok // adet). Ic ice set desteklenir (bir setin parcasi baska bir set olabilir). 'yeni_parcalar': Shopify'da henuz urun karti olmayan, sadece stok takibi icin acilacak parcalar. 05.09 duzeltme: AET2WDRBT poset tek kalem; AEENDELK paket tek kalem, AEENDELKSET = kutu + 3 jumper + breadboard + paket (ayri kalemler). 06.12.2026: SESLI kitler <taban>-SES = taban kit + DFPlayer + 3W 8 ohm hoparlor (+1k direnc takipsiz; breadboardsuz kitlere AEBBKUCUK); AEDFPUNOSET = UNO + DFPlayer + hoparlor + kucuk breadboard + E-E jumper. 06.12: robot kitleri mini breadboard (AEBBKUCUK, Turnafor 'MİNİ BREADBOARD' @7-8) kullanır; AEBB170P = Turnafor 'BREADBOARD ORTA' (hazır proje kitleri), AEBB830P = büyük (Arduino setleri) — kullanıcı teyidi. 06.12: sesli kitler ve AEDFPUNOSET'te DFPlayer için ORTA breadboard (AEBB170P) — kullanıcı kararı. 21.12: AETRAFIKPS ve AETRAFIKPS-SES kutusuna 10 adet disi-erkek jumper da konur (40'li AEJK2040DE paketinden ayrilir; stoktan OTOMATIK DUSMEZ, 4 kitte 1 paket elle dusulur). 22.12.2026: MEB-11 setleri AEEE11ILERI/AEEE11TEMEL/AEMK11ILERI/AEMK11TEMEL hazir set olarak TEK KALEM (parca_olarak_kalan_setler); mevcut parca stogundan dusmez; icerik kaydi 'uretim_paketleri'.",
  "yeni_parcalar": {
   "AELED5K": "LED 5mm Kirmizi",
   "AELED5M": "LED 5mm Mavi",
@@ -18,15 +18,7 @@
   "AEKRK1": "Krokodil kablo (tekli)",
   "AELED5S": "LED 5mm Sari (22.11 trafik lambasi seti icin; Shopify DRAFT stok parcasi)",
   "AEDFPLAYER": "DFPlayer Mini MP3 modulu (06.12 Turnafor; Shopify DRAFT stok parcasi)",
-  "AEHOP3W8": "Hoparlor 3W 8 ohm (06.12 Turnafor; Shopify DRAFT stok parcasi). Sette ayrica 1 adet 1k direnc var — stokta takip edilmiyor (ihmal edilebilir maliyet).",
-  "AEEE11IPKT": "Endustriyel Elektronik-11 ILERI komponent paketi (22.12; tek kalem, icerik 'uretim_paketleri')",
-  "AEEE11TPKT": "Endustriyel Elektronik-11 TEMEL komponent paketi (22.12; tek kalem)",
-  "AEMK11IPKT": "Mikrodenetleyici-11 ILERI kucuk parca paketi (22.12; tek kalem)",
-  "AEMK11TPKT": "Mikrodenetleyici-11 TEMEL kucuk parca paketi (22.12; tek kalem)",
-  "AEKEYPAD44": "Keypad 4x4 membran (22.12, MK setleri)",
-  "AENODEMCU": "NodeMCU ESP8266 (22.12, MK Ileri)",
-  "AEMIKMOD": "Mikrofon modulu analog (22.12, MK Ileri)",
-  "AEREEDMOD": "Reed switch modulu (22.12, MK Ileri)"
+  "AEHOP3W8": "Hoparlor 3W 8 ohm (06.12 Turnafor; Shopify DRAFT stok parcasi). Sette ayrica 1 adet 1k direnc var — stokta takip edilmiyor (ihmal edilebilir maliyet)."
  },
  "coklu_paket": {
   "AEKRK5": {
@@ -2536,298 +2528,6 @@
     "AEJK2040DE",
     1
    ]
-  ],
-  "AEEE11ILERI": [
-   [
-    "AEPLSTKKT",
-    1
-   ],
-   [
-    "AEBB830P",
-    1
-   ],
-   [
-    "AEJK2040",
-    1
-   ],
-   [
-    "AEJK2040DD",
-    1
-   ],
-   [
-    "AEJK2040DE",
-    1
-   ],
-   [
-    "AEEE11IPKT",
-    1
-   ]
-  ],
-  "AEEE11TEMEL": [
-   [
-    "AEPLSTKKT",
-    1
-   ],
-   [
-    "AEBB830P",
-    1
-   ],
-   [
-    "AEJK2040",
-    1
-   ],
-   [
-    "AEJK2040DD",
-    1
-   ],
-   [
-    "AEJK2040DE",
-    1
-   ],
-   [
-    "AEEE11TPKT",
-    1
-   ]
-  ],
-  "AEMK11ILERI": [
-   [
-    "AEPLSTKKT",
-    1
-   ],
-   [
-    "AEUNOR3",
-    1
-   ],
-   [
-    "AEBB830P",
-    1
-   ],
-   [
-    "AEJK2040",
-    1
-   ],
-   [
-    "AEJK2040DE",
-    1
-   ],
-   [
-    "AE12V1A",
-    1
-   ],
-   [
-    "AEHC06BT",
-    1
-   ],
-   [
-    "AEHCSR04",
-    1
-   ],
-   [
-    "AEIRKMND",
-    1
-   ],
-   [
-    "AEKEYPAD44",
-    1
-   ],
-   [
-    "AEL298N",
-    1
-   ],
-   [
-    "AE16X2LCD",
-    1
-   ],
-   [
-    "AE3-6VMTR",
-    1
-   ],
-   [
-    "AESG90",
-    1
-   ],
-   [
-    "AELDR",
-    1
-   ],
-   [
-    "AEPOT10K",
-    1
-   ],
-   [
-    "AEBTN6X6",
-    2
-   ],
-   [
-    "AEBZZR5V",
-    1
-   ],
-   [
-    "AELED5S",
-    1
-   ],
-   [
-    "AELED5Y",
-    1
-   ],
-   [
-    "AELEDRGB",
-    1
-   ],
-   [
-    "AELED5K",
-    8
-   ],
-   [
-    "AEDIR10K",
-    8
-   ],
-   [
-    "AEDIR330",
-    8
-   ],
-   [
-    "AEDHT11",
-    1
-   ],
-   [
-    "AEHCSR501",
-    1
-   ],
-   [
-    "AEMIKMOD",
-    1
-   ],
-   [
-    "AENTC10K",
-    1
-   ],
-   [
-    "AENODEMCU",
-    1
-   ],
-   [
-    "AERC522RFID",
-    1
-   ],
-   [
-    "AEREEDMOD",
-    1
-   ],
-   [
-    "AETKRM5V",
-    1
-   ],
-   [
-    "AE28BYJ48",
-    1
-   ],
-   [
-    "AEMK11IPKT",
-    1
-   ]
-  ],
-  "AEMK11TEMEL": [
-   [
-    "AEPLSTKKT",
-    1
-   ],
-   [
-    "AEUNOR3",
-    1
-   ],
-   [
-    "AEBB830P",
-    1
-   ],
-   [
-    "AEJK2040",
-    1
-   ],
-   [
-    "AEJK2040DE",
-    1
-   ],
-   [
-    "AE12V1A",
-    1
-   ],
-   [
-    "AEHC06BT",
-    1
-   ],
-   [
-    "AEHCSR04",
-    1
-   ],
-   [
-    "AEIRKMND",
-    1
-   ],
-   [
-    "AEKEYPAD44",
-    1
-   ],
-   [
-    "AEL298N",
-    1
-   ],
-   [
-    "AE16X2LCD",
-    1
-   ],
-   [
-    "AE3-6VMTR",
-    1
-   ],
-   [
-    "AESG90",
-    1
-   ],
-   [
-    "AELDR",
-    1
-   ],
-   [
-    "AEPOT10K",
-    1
-   ],
-   [
-    "AEBTN6X6",
-    2
-   ],
-   [
-    "AEBZZR5V",
-    1
-   ],
-   [
-    "AELED5S",
-    1
-   ],
-   [
-    "AELED5Y",
-    1
-   ],
-   [
-    "AELEDRGB",
-    1
-   ],
-   [
-    "AELED5K",
-    3
-   ],
-   [
-    "AEDIR10K",
-    2
-   ],
-   [
-    "AEDIR330",
-    3
-   ],
-   [
-    "AEMK11TPKT",
-    1
-   ]
   ]
  },
  "parca_olarak_kalan_setler": {
@@ -2841,222 +2541,256 @@
   "AENANOTC": "Nano + Type-C kablo",
   "AET4WDRBT": "4WD robot sasisi (2 kat sasi + 4 sari motor + 4 teker + vida) — TEK KALEM, 16.11 Turnafor TRF..10898 'DC MOTOR' x50 @276,90 (22.11 kullanici: 4WD sasi). Shopify DRAFT stok parcasi.",
   "AET2WDRBT-P": "2WD robot kiti poseti: sasi + 2 sari motor + tekerler + sarhos teker + enkoder + 4'lu AA kutusu + vida — TEK KALEM (kullanici karari 05.09). Serbest sari motor stogu (AE3-6VMTR) ayri sayilir. 23.11: fiziksel poset kodu AET2WDRBT-P oldu (Shopify DRAFT stok parcasi); AET2WDRBT artik set = AET2WDRBT-P + AEBB170P (mini yesil breadboard her 2WD sasi/kitte).",
-  "AEEE11IPKT": "EE-11 Ileri komponent paketi (kullanici karari 22.12: tek parca; paket toplanirken 'uretim_paketleri.stoktan_dus' parcalari elle/uretimde duser)",
-  "AEEE11TPKT": "EE-11 Temel komponent paketi (kullanici karari 22.12: tek parca; paket toplanirken 'uretim_paketleri.stoktan_dus' parcalari elle/uretimde duser)",
-  "AEMK11IPKT": "MK-11 Ileri kucuk parca paketi (kullanici karari 22.12: tek parca; paket toplanirken 'uretim_paketleri.stoktan_dus' parcalari elle/uretimde duser)",
-  "AEMK11TPKT": "MK-11 Temel kucuk parca paketi (kullanici karari 22.12: tek parca; paket toplanirken 'uretim_paketleri.stoktan_dus' parcalari elle/uretimde duser)"
+  "AEEE11ILERI": "Endustriyel Elektronik-11 ILERI seviye seti — 22.12 kullanici: bir kerede 50 adet ayri malzemeyle toplanip kenara konur; mevcut parca stogundan DUSMEZ, stok setin kendisinde tutulur. Icerik: 'uretim_paketleri'.",
+  "AEEE11TEMEL": "Endustriyel Elektronik-11 TEMEL seti — 22.12 kullanici: bir kerede 50 adet ayri malzemeyle toplanip kenara konur; mevcut parca stogundan DUSMEZ, stok setin kendisinde tutulur. Icerik: 'uretim_paketleri'.",
+  "AEMK11ILERI": "Mikrodenetleyici-11 ILERI seviye seti — 22.12 kullanici: bir kerede 50 adet ayri malzemeyle toplanip kenara konur; mevcut parca stogundan DUSMEZ, stok setin kendisinde tutulur. Icerik: 'uretim_paketleri'.",
+  "AEMK11TEMEL": "Mikrodenetleyici-11 TEMEL seti — 22.12 kullanici: bir kerede 50 adet ayri malzemeyle toplanip kenara konur; mevcut parca stogundan DUSMEZ, stok setin kendisinde tutulur. Icerik: 'uretim_paketleri'."
  },
  "uretim_paketleri": {
-  "_not": "22.12.2026: MEB 11. sinif setleri (AEEE11ILERI/TEMEL, AEMK11ILERI/TEMEL). Paketler tek stok kalemi; motor bu bolumu OKUMAZ. Paket toplaninca 'stoktan_dus' parcalari Shopify'dan dusulur, paket stogu artirilir. Kaynak: D:/Masaustu/MEB-11-EGITIM-SETLERI-ILERI-TEMEL-06ARALIK.xlsx",
-  "AEEE11IPKT": {
-   "icerik": {
-    "2N5460 FET": 1,
-    "BC237": 3,
-    "BC327": 1,
-    "BC547": 2,
-    "BC548": 1,
-    "BC557": 1,
-    "BT136": 1,
-    "BT151": 1,
-    "IRF9Z24N": 1,
-    "IRFZ44N": 1,
-    "4017": 1,
-    "4N35": 1,
-    "555": 1,
-    "LM324": 1,
-    "LM35": 1,
-    "LM358": 1,
-    "LM741": 1,
-    "MOC3023": 1,
-    "1N4001": 2,
-    "1N4007": 2,
-    "1N4148": 4,
-    "DB3 diyak": 1,
-    "Zener 3,3 V": 1,
-    "R 1 kΩ": 3,
-    "R 1,2 kΩ": 2,
-    "R 10 kΩ": 5,
-    "R 100 kΩ": 1,
-    "R 100 Ω": 1,
-    "R 12 kΩ": 1,
-    "R 2,2 kΩ": 1,
-    "R 22 kΩ": 1,
-    "R 220 kΩ": 1,
-    "R 220 Ω": 1,
-    "R 33 kΩ": 1,
-    "R 330 Ω": 4,
-    "R 330 Ω 1 W": 1,
-    "R 4,7 MΩ": 1,
-    "R 4,7 kΩ": 3,
-    "R 47 kΩ": 1,
-    "R 47 Ω": 1,
-    "R 6,8 kΩ": 1,
-    "Pot 1 MΩ": 1,
-    "Pot 1 kΩ": 1,
-    "Pot 10 kΩ": 2,
-    "Pot 100 kΩ": 1,
-    "Pot 22 kΩ": 1,
-    "Pot 220 kΩ": 1,
-    "Pot 4,7 kΩ": 1,
-    "Pot 500 kΩ": 1,
-    "Trimpot 2,2 kΩ": 3,
-    "C 1 µF/25 V": 1,
-    "C 10 nF": 1,
-    "C 10 µF/16 V": 1,
-    "C 100 nF": 1,
-    "C 100 nF/400 V": 1,
-    "C 100 µF/16 V": 1,
-    "C 1000 µF/16 V": 1,
-    "C 22 µF/16 V": 1,
-    "C 4,7 nF": 1,
-    "C 4,7 µF/16 V": 1,
-    "C 470 pF": 1,
-    "Bobin 300 µH": 1,
-    "Buton": 2,
-    "Buzzer aktif": 1,
-    "DC motor 12 V": 1,
-    "Güneş pili 1,5 V": 1,
-    "Hall US1881": 1,
-    "IC199 yaylı buton": 2,
-    "IR alıcı 5 mm": 1,
-    "IR verici 5 mm": 1,
-    "LDR 10 kΩ": 1,
-    "LDR 100 kΩ": 1,
-    "LED kırmızı": 2,
-    "LED mavi": 1,
-    "Lamba 12 V 3 mm": 1,
-    "Loadcell yarım köprü": 1,
-    "Mikrofon kapasitif": 1,
-    "Mıknatıs": 1,
-    "NTC 10 kΩ": 1,
-    "PTC 82 Ω": 1,
-    "Pervane": 1,
-    "Piezo disk 15 mm": 1,
-    "Reed röle 14 mm": 1,
-    "Röle 12 V çift kontak (DPDT)": 1,
-    "Röle 5 V tek kontak (SPDT)": 1,
-    "Sürgülü anahtar": 1,
-    "TSOP1738": 1
-   },
-   "stoktan_dus": {
-    "AEDIR10K": 5,
-    "AEDIR330": 4,
-    "AEPOT10K": 2,
-    "AEBTN6X6": 2,
-    "AEBZZR5V": 1,
-    "AELDR": 1,
-    "AELED5K": 2,
-    "AELED5M": 1,
-    "AENTC10K": 1,
-    "AEPRV-1": 1
-   }
+  "_not": "22.12.2026 MEB-11 setleri: hazir set TEK STOK KALEMI. Bu bolum yalniz icerik kaydi; motor okumaz, parca stogundan dusum YOK (kullanici: 'elimizdeki stoklarla karistirmamak gerek'). LCD = I2C lehimli. Kaynak: D:/Masaustu/MEB-11-SETLER-50SER-EKSIK-LISTE-22ARALIK.xlsx",
+  "AEEE11ILERI": {
+   "2N5460 FET": 1,
+   "BC237": 3,
+   "BC327": 1,
+   "BC547": 2,
+   "BC548": 1,
+   "BC557": 1,
+   "BT136": 1,
+   "BT151": 1,
+   "IRF9Z24N": 1,
+   "IRFZ44N": 1,
+   "4017": 1,
+   "4N35": 1,
+   "555": 1,
+   "LM324": 1,
+   "LM35": 1,
+   "LM358": 1,
+   "LM741": 1,
+   "MOC3023": 1,
+   "1N4001": 2,
+   "1N4007": 2,
+   "1N4148": 4,
+   "DB3 diyak": 1,
+   "Zener 3,3 V": 1,
+   "R 1 kΩ": 3,
+   "R 1,2 kΩ": 2,
+   "R 10 kΩ": 5,
+   "R 100 kΩ": 1,
+   "R 100 Ω": 1,
+   "R 12 kΩ": 1,
+   "R 2,2 kΩ": 1,
+   "R 22 kΩ": 1,
+   "R 220 kΩ": 1,
+   "R 220 Ω": 1,
+   "R 33 kΩ": 1,
+   "R 330 Ω": 4,
+   "R 330 Ω 1 W": 1,
+   "R 4,7 MΩ": 1,
+   "R 4,7 kΩ": 3,
+   "R 47 kΩ": 1,
+   "R 47 Ω": 1,
+   "R 6,8 kΩ": 1,
+   "Pot 1 MΩ": 1,
+   "Pot 1 kΩ": 1,
+   "Pot 10 kΩ": 2,
+   "Pot 100 kΩ": 1,
+   "Pot 22 kΩ": 1,
+   "Pot 220 kΩ": 1,
+   "Pot 4,7 kΩ": 1,
+   "Pot 500 kΩ": 1,
+   "Trimpot 2,2 kΩ": 3,
+   "C 1 µF/25 V": 1,
+   "C 10 nF": 1,
+   "C 10 µF/16 V": 1,
+   "C 100 nF": 1,
+   "C 100 nF/400 V": 1,
+   "C 100 µF/16 V": 1,
+   "C 1000 µF/16 V": 1,
+   "C 22 µF/16 V": 1,
+   "C 4,7 nF": 1,
+   "C 4,7 µF/16 V": 1,
+   "C 470 pF": 1,
+   "Bobin 300 µH": 1,
+   "Buton": 2,
+   "Buzzer aktif": 1,
+   "DC motor 12 V": 1,
+   "Güneş pili 1,5 V": 1,
+   "Hall US1881": 1,
+   "IC199 yaylı buton": 2,
+   "IR alıcı 5 mm": 1,
+   "IR verici 5 mm": 1,
+   "LDR 10 kΩ": 1,
+   "LDR 100 kΩ": 1,
+   "LED kırmızı": 2,
+   "LED mavi": 1,
+   "Lamba 12 V 3 mm": 1,
+   "Loadcell yarım köprü": 1,
+   "Mikrofon kapasitif": 1,
+   "Mıknatıs": 1,
+   "NTC 10 kΩ": 1,
+   "PTC 82 Ω": 1,
+   "Pervane": 1,
+   "Piezo disk 15 mm": 1,
+   "Reed röle 14 mm": 1,
+   "Röle 12 V çift kontak (DPDT)": 1,
+   "Röle 5 V tek kontak (SPDT)": 1,
+   "Sürgülü anahtar": 1,
+   "TSOP1738": 1,
+   "Malzeme kutusu (AEPLSTKKT)": 1,
+   "Jumper E-E 40lı": 1,
+   "Jumper D-E 40lı": 1,
+   "Breadboard 830": 1,
+   "Jumper D-D 40lı": 1
   },
-  "AEEE11TPKT": {
-   "icerik": {
-    "BC237": 1,
-    "BC327": 1,
-    "BC547": 2,
-    "BC548": 1,
-    "BC557": 1,
-    "BT136": 1,
-    "BT151": 1,
-    "IRFZ44N": 1,
-    "4017": 1,
-    "4N35": 1,
-    "LM35": 1,
-    "LM358": 1,
-    "LM741": 1,
-    "1N4001": 1,
-    "1N4007": 1,
-    "1N4148": 4,
-    "Zener 3,3 V": 1,
-    "R 1 kΩ": 2,
-    "R 10 kΩ": 2,
-    "R 100 kΩ": 1,
-    "R 100 Ω": 1,
-    "R 12 kΩ": 1,
-    "R 2,2 kΩ": 1,
-    "R 22 kΩ": 1,
-    "R 220 Ω": 1,
-    "R 33 kΩ": 1,
-    "R 330 Ω": 1,
-    "R 330 Ω 1 W": 1,
-    "R 4,7 MΩ": 1,
-    "R 47 kΩ": 1,
-    "Pot 1 kΩ": 1,
-    "Pot 10 kΩ": 1,
-    "Pot 100 kΩ": 1,
-    "Pot 22 kΩ": 1,
-    "Pot 500 kΩ": 1,
-    "C 100 nF": 1,
-    "C 100 µF/16 V": 1,
-    "C 1000 µF/16 V": 1,
-    "C 22 µF/16 V": 1,
-    "C 4,7 nF": 1,
-    "C 4,7 µF/16 V": 1,
-    "Buton": 2,
-    "Buzzer aktif": 1,
-    "DC motor 12 V": 1,
-    "Hall US1881": 1,
-    "IC199 yaylı buton": 2,
-    "IR alıcı 5 mm": 1,
-    "IR verici 5 mm": 1,
-    "LDR 10 kΩ": 1,
-    "LED kırmızı": 2,
-    "Lamba 12 V 3 mm": 1,
-    "Mikrofon kapasitif": 1,
-    "Mıknatıs": 1,
-    "NTC 10 kΩ": 1,
-    "Pervane": 1,
-    "Piezo disk 15 mm": 1,
-    "Reed röle 14 mm": 1,
-    "Röle 12 V çift kontak (DPDT)": 1,
-    "Röle 5 V tek kontak (SPDT)": 1,
-    "Sürgülü anahtar": 1
-   },
-   "stoktan_dus": {
-    "AEDIR10K": 2,
-    "AEDIR330": 1,
-    "AEPOT10K": 1,
-    "AEBTN6X6": 2,
-    "AEBZZR5V": 1,
-    "AELDR": 1,
-    "AELED5K": 2,
-    "AENTC10K": 1,
-    "AEPRV-1": 1
-   }
+  "AEEE11TEMEL": {
+   "BC237": 1,
+   "BC327": 1,
+   "BC547": 2,
+   "BC548": 1,
+   "BC557": 1,
+   "BT136": 1,
+   "BT151": 1,
+   "IRFZ44N": 1,
+   "4017": 1,
+   "4N35": 1,
+   "LM35": 1,
+   "LM358": 1,
+   "LM741": 1,
+   "1N4001": 1,
+   "1N4007": 1,
+   "1N4148": 4,
+   "Zener 3,3 V": 1,
+   "R 1 kΩ": 2,
+   "R 10 kΩ": 2,
+   "R 100 kΩ": 1,
+   "R 100 Ω": 1,
+   "R 12 kΩ": 1,
+   "R 2,2 kΩ": 1,
+   "R 22 kΩ": 1,
+   "R 220 Ω": 1,
+   "R 33 kΩ": 1,
+   "R 330 Ω": 1,
+   "R 330 Ω 1 W": 1,
+   "R 4,7 MΩ": 1,
+   "R 47 kΩ": 1,
+   "Pot 1 kΩ": 1,
+   "Pot 10 kΩ": 1,
+   "Pot 100 kΩ": 1,
+   "Pot 22 kΩ": 1,
+   "Pot 500 kΩ": 1,
+   "C 100 nF": 1,
+   "C 100 µF/16 V": 1,
+   "C 1000 µF/16 V": 1,
+   "C 22 µF/16 V": 1,
+   "C 4,7 nF": 1,
+   "C 4,7 µF/16 V": 1,
+   "Buton": 2,
+   "Buzzer aktif": 1,
+   "DC motor 12 V": 1,
+   "Hall US1881": 1,
+   "IC199 yaylı buton": 2,
+   "IR alıcı 5 mm": 1,
+   "IR verici 5 mm": 1,
+   "LDR 10 kΩ": 1,
+   "LED kırmızı": 2,
+   "Lamba 12 V 3 mm": 1,
+   "Mikrofon kapasitif": 1,
+   "Mıknatıs": 1,
+   "NTC 10 kΩ": 1,
+   "Pervane": 1,
+   "Piezo disk 15 mm": 1,
+   "Reed röle 14 mm": 1,
+   "Röle 12 V çift kontak (DPDT)": 1,
+   "Röle 5 V tek kontak (SPDT)": 1,
+   "Sürgülü anahtar": 1,
+   "Malzeme kutusu (AEPLSTKKT)": 1,
+   "Jumper E-E 40lı": 1,
+   "Jumper D-E 40lı": 1,
+   "Breadboard 830": 1,
+   "Jumper D-D 40lı": 1
   },
-  "AEMK11IPKT": {
-   "icerik": {
-    "1N4001": 1,
-    "4077": 1,
-    "7400": 1,
-    "7402": 1,
-    "7404": 1,
-    "7407": 1,
-    "7408": 1,
-    "7432": 1,
-    "7486": 1,
-    "74HC165": 1,
-    "74HC595": 1,
-    "7 segment ortak katot": 1,
-    "DIP switch 8'li": 1,
-    "LM35": 1,
-    "Mıknatıs": 1,
-    "Optokuplör PC817/4N35": 1,
-    "R 1 kΩ": 1,
-    "Sürgülü anahtar": 2
-   },
-   "stoktan_dus": {}
+  "AEMK11ILERI": {
+   "4N35": 1,
+   "LM35": 1,
+   "1N4001": 1,
+   "R 1 kΩ": 1,
+   "R 10 kΩ": 8,
+   "R 330 Ω": 8,
+   "Pot 10 kΩ": 1,
+   "Buton": 2,
+   "Buzzer aktif": 1,
+   "LDR 10 kΩ": 1,
+   "LED kırmızı": 8,
+   "Mıknatıs": 1,
+   "NTC 10 kΩ": 1,
+   "Sürgülü anahtar": 2,
+   "28BYJ-48 + ULN2003": 1,
+   "4077": 1,
+   "7 segment ortak katot": 1,
+   "7400": 1,
+   "7402": 1,
+   "7404": 1,
+   "7407": 1,
+   "7408": 1,
+   "7432": 1,
+   "7486": 1,
+   "74HC165": 1,
+   "74HC595": 1,
+   "Adaptör 12 V 1 A": 1,
+   "Arduino Uno + USB kablo": 1,
+   "Bluetooth HC-05/06": 1,
+   "DC motor (redüktörlü) + tekerlek": 1,
+   "DHT11": 1,
+   "DIP switch 8'li": 1,
+   "HC-SR04": 1,
+   "HC-SR501 PIR": 1,
+   "IR alıcı + kumanda seti": 1,
+   "Keypad 4x4 membran": 1,
+   "L298N": 1,
+   "LCD 16x2": 1,
+   "LED sarı": 1,
+   "LED yeşil": 1,
+   "Mikrofon modülü (analog)": 1,
+   "NodeMCU ESP8266": 1,
+   "RC522 + kart/anahtarlık": 1,
+   "RGB LED": 1,
+   "Reed switch modülü": 1,
+   "Röle modülü 5 V 1 kanal": 1,
+   "SG90 servo": 1,
+   "Malzeme kutusu (AEPLSTKKT)": 1,
+   "Jumper E-E 40lı": 1,
+   "Jumper D-E 40lı": 1,
+   "Breadboard 830": 1
   },
-  "AEMK11TPKT": {
-   "icerik": {
-    "7404": 1,
-    "7408": 1,
-    "LM35": 1,
-    "Sürgülü anahtar": 2
-   },
-   "stoktan_dus": {}
+  "AEMK11TEMEL": {
+   "LM35": 1,
+   "R 10 kΩ": 2,
+   "R 330 Ω": 3,
+   "Pot 10 kΩ": 1,
+   "Buton": 2,
+   "Buzzer aktif": 1,
+   "LDR 10 kΩ": 1,
+   "LED kırmızı": 3,
+   "Sürgülü anahtar": 2,
+   "7404": 1,
+   "7408": 1,
+   "Adaptör 12 V 1 A": 1,
+   "Arduino Uno + USB kablo": 1,
+   "Bluetooth HC-05/06": 1,
+   "DC motor (redüktörlü) + tekerlek": 1,
+   "HC-SR04": 1,
+   "IR alıcı + kumanda seti": 1,
+   "Keypad 4x4 membran": 1,
+   "L298N": 1,
+   "LCD 16x2": 1,
+   "LED sarı": 1,
+   "LED yeşil": 1,
+   "RGB LED": 1,
+   "SG90 servo": 1,
+   "Malzeme kutusu (AEPLSTKKT)": 1,
+   "Jumper E-E 40lı": 1,
+   "Jumper D-E 40lı": 1,
+   "Breadboard 830": 1
   }
  }
 }
