@@ -9,7 +9,7 @@
       "dueDate": "2026-12-23T18:30:00",
       "barcode": "62755600792140",
       "packageNumber": "5560079214",
-      "cargoCompany": "hepsiJET",
+      "cargoCompany": "Sürat Kargo",
       "shippingAddressDetail": "Bosna Hersek Cd. No:37 C blok Daire 4 EMEK ÇANKAYA Ankara",
       "recipientName": "Caner Çakır",
       "shippingCountryCode": "TR",
@@ -256,6 +256,136 @@
       "customerName": "taner algın",
       "estimatedArrivalDate": "2026-12-29T15:30:00Z",
       "totalDeci": 0.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2aaae8-3a74-ce10-a52c-064006060606",
+      "status": "Open",
+      "customerId": "2255a12d-d8a2-4469-89bd-4e3422181513",
+      "orderDate": "2026-12-22T19:52:54",
+      "dueDate": "2026-12-23T18:30:00",
+      "barcode": "62955601475716",
+      "packageNumber": "5560147571",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "ŞİNGAH MAHALLESİ BAHAR SOKAK DORACAN APT. NO:29 DAİRE NO/2 ŞİNGAH MERKEZ Bayburt",
+      "recipientName": "FATİH YEŞİLOĞLU",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ŞİNGAH",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Bayburt",
+      "email": "4792193870_5560147571@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "FATİH YEŞİLOĞLU",
+      "billingAddress": "ŞİNGAH MAHALLESİ BAHAR SOKAK NO:29 kat:2 ŞİNGAH MERKEZ Bayburt",
+      "billingCity": "Bayburt",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "ŞİNGAH",
+      "billingPostalCode": "69010",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 633.24
+      },
+      "items": [
+        {
+          "lineItemId": "6b2aaae6-2509-695d-0d8d-67d506060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 633.24
+          },
+          "vat": 105.54,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 633.24
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 134.1
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 111.76
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 111.76
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 745
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 745
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4792193870",
+          "orderDate": "2026-12-22T19:52:54",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Fatih Yeşiloğlu",
+      "estimatedArrivalDate": "2026-12-28T15:30:00Z",
+      "totalDeci": 1,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
