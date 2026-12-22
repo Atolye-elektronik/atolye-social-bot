@@ -130,6 +130,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b2a9a34-2509-695d-0d61-26ec06060606",
+      "status": "Open",
+      "customerId": "30e42562-e110-4432-82c6-5eb802b60608",
+      "orderDate": "2026-12-22T18:41:38",
+      "dueDate": "2026-12-23T18:30:00",
+      "barcode": "62955601249926",
+      "packageNumber": "5560124992",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Fevzi Çakmak Bulv. Sankopark AVM 1. Bodrum Kat AWAX Oto Yıkama SARIGÜLLÜK ŞEHİTKAMİL Gaziantep",
+      "recipientName": "taner algın",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SARIGÜLLÜK",
+      "shippingTown": "ŞEHİTKAMİL",
+      "shippingCity": "Gaziantep",
+      "email": "4645334600_5560124992@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "ORNET OTO KORUMA VE TEMİZLİK MAKİNE İNŞAAT VE PAZARLAMA LTD ŞTİ ",
+      "billingAddress": "FEVZİ ÇAKMAK BULVARI SANKOPARK AVM 1. BODRUM KAT AWAX OTO YIKAMA 27060  SARIGÜLLÜK ŞEHİTKAMİL Gaziantep",
+      "billingCity": "Gaziantep",
+      "billingTown": "ŞEHİTKAMİL",
+      "billingDistrict": "SARIGÜLLÜK",
+      "billingPostalCode": "27060",
+      "billingCountryCode": "TR",
+      "taxOffice": "ŞAHİNBEY",
+      "taxNumber": "6470326837",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1639.65
+      },
+      "items": [
+        {
+          "lineItemId": "6b2a9a33-f01d-3f07-d096-eda806060606",
+          "listingId": "2b87e318-957a-4631-b47a-8630c443fd00",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EHBVWH",
+          "merchantSku": "AEARISES",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1639.65
+          },
+          "vat": 273.27999,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1639.65
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 347.22
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 289.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 289.35
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1929
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1929
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Arduino İleri Seviye Kutulu Eğitim Seti - 88 Parça 205 Adet - Türkçe Proje Kitabı + Örnek Kod",
+          "orderNumber": "4645334600",
+          "orderDate": "2026-12-22T18:41:38",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELARISES001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001800002270.jpg",
+          "deci": 0.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "taner algın",
+      "estimatedArrivalDate": "2026-12-29T15:30:00Z",
+      "totalDeci": 0.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
