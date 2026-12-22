@@ -28,8 +28,17 @@ from . import (
     youtube,
 )
 
+def _yalniz_hikaye(caption, media, is_video=False):
+    """Feed postu olmadan yalniz Instagram hikayesi (22.12.2026: karne videosunun
+    15 Ocak tekrari). Medya 9:16'ya cevrilir; hikaye aciklama almaz."""
+    ham = media[0] if isinstance(media, list) else media
+    return instagram.hikaye_yayinla(str(hikaye_gorsel.hikaye_surumu(ham, is_video)), is_video)
+
+
 PUBLISHERS = {
     "instagram": instagram.publish,
+    # instagram_hikaye → feed postu olmadan yalniz hikaye
+    "instagram_hikaye": _yalniz_hikaye,
     "facebook": facebook.publish,
     "threads": threads.publish,
     # tiktok        → resmî API; denetimden geçmemiş uygulamada taslak bırakır
