@@ -22,12 +22,17 @@ import urllib.request
 
 URL = "https://ekap.kik.gov.tr/EKAP/Ortak/YeniIhaleAramaData.ashx"
 DURUM = "state/ekap_gorulen.json"
+# 23.12 kullanici: "icerigi bizim sattigimiz / fiyat alip satabilecegimiz malzemeler olsun".
+# Detay sayfasi (kalem listesi) EKAP'ta dogrulama sorusu arkasinda -> otomatik okunmaz. Arama ucu ilan
+# ACIKLAMASINDA da aradigi icin kelimeler bizim urun adlarimiz; bir ilanda kac farkli urunumuz geciyorsa o kadar ust sirada.
 KELIMELER = [
-    "arduino", "robot", "robotik", "kodlama", "deney seti", "eğitim seti", "temrinlik",
-    "elektronik malzeme", "elektrik elektronik", "sensör", "mikrodenetleyici", "STEM",
-    "tasarım beceri", "lehim", "devre elemanları", "3d yazıcı", "bilim fuarı", "teknofest",
-    "atölye malzeme", "deneyap",
+    "arduino", "raspberry", "esp32", "mikrodenetleyici", "breadboard", "jumper", "multimetre", "havya",
+    "lehim istasyonu", "servo motor", "step motor", "robotik", "robot kiti", "robot araba", "kodlama seti",
+    "deney seti", "sensör seti", "ultrasonik", "röle modülü", "deneyap kart", "temrinlik", "elektronik devre",
+    "proje kiti", "eğitim seti",
 ]
+# eslesme agirligi: dogrudan sattigimiz urunler 2, genis kategori 1
+AGIRLIK = {"temrinlik": 1, "elektronik devre": 1, "eğitim seti": 1, "proje kiti": 1}
 # is adinda bunlardan biri gecmeli (bize uyan)
 UYGUN = re.compile(
     r"ARDU|ROBOT|DENEY SET|E[ĞG][İI]T[İI]M SET|KODLAMA|TEMR[İI]N|ELEKTR[İI]K.?ELEKTRON[İI]K|"
@@ -115,27 +120,33 @@ def main() -> None:
                 son = tarih(r.get("E7"))
                 if son and son >= simdi:
                     yeni_sayfa += 1
-                    if UYGUN.search(r.get("E2", "")) and not DISLA.search(r.get("E2", "") + " " + r.get("E3", "")):
-                        bulunan.setdefault(r["E1"], r)
+                    if not DISLA.search(r.get("E2", "") + " " + r.get("E3", "")):
+                        bulunan.setdefault(r["E1"], {**r, "kw": []})["kw"].append(k)
             print(f"{k} s{s}: {len(L)} kayit, {yeni_sayfa} acik")
             if len(L) < 100 or yeni_sayfa == 0:
                 break
             time.sleep(3)
         time.sleep(3)
-    yeni = [r for d, r in bulunan.items() if d not in gorulen]
+    for r in bulunan.values():
+        r["kw"] = sorted(set(r["kw"]))
+        dogrudan = any(k not in AGIRLIK for k in r["kw"])
+        ee_baslik = bool(re.search(r"ELEKTR|ARDU|ROBOT|KODLAMA|DENEY|DEVRE|SENS[ÖO]R", r.get("E2", ""), re.I))
+        r["puan"] = sum(AGIRLIK.get(k, 2) for k in r["kw"]) if (dogrudan or ee_baslik) else 0
+    # yalniz genis kategoriyle (temrinlik/egitim seti) eslesip basligi elektronikle ilgisiz olanlar elenir
+    yeni = [r for d, r in bulunan.items() if d not in gorulen and r["puan"] >= 1]
     # once egitim kurumlari, sonra Antalya, sonra son tarihe gore
-    yeni.sort(key=lambda r: (0 if EGITIM.search(r["E3"]) else 1, 0 if str(r.get("E12")) == "7" else 1,
-                             tarih(r["E7"]) or simdi))
+    yeni.sort(key=lambda r: (-r["puan"], 0 if EGITIM.search(r["E3"]) else 1,
+                             0 if str(r.get("E12")) == "7" else 1, tarih(r["E7"]) or simdi))
     print(f"acik uygun {len(bulunan)}, yeni {len(yeni)}")
     if yeni:
         satir = [f"🏫 <b>EKAP: {len(yeni)} yeni uygun doğrudan temin</b>"]
         for r in yeni[:15]:
             satir.append(
                 f"\n<b>{html.escape(r['E2'][:110])}</b>\n{html.escape(r['E3'][:110])} ({il_adi(r.get('E12'))})\n"
-                f"Son teklif: {r['E7']} · {r['E1']}")
+                f"İçerikte: {', '.join(r['kw'])}\nSon teklif: {r['E7']} · {r['E1']}")
         if len(yeni) > 15:
             satir.append(f"\n… +{len(yeni) - 15} ilan daha")
-        satir.append("\nEKAP'ta DT no ile ara: ekap.kik.gov.tr/EKAP/YeniIhaleArama.aspx")
+        satir.append("\nKalem listesi için EKAP'ta DT no ile ara (detay doğrulama sorusu ister): ekap.kik.gov.tr/EKAP/YeniIhaleArama.aspx")
         msg = "\n".join(satir)
         print(msg)
         if not kuru:
