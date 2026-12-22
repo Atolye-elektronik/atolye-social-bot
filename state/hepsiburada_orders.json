@@ -2,28 +2,28 @@
   "newOrderItems": [],
   "packages": [
     {
-      "id": "6b2a52db-ce4c-1ac2-da49-d13506060606",
+      "id": "6b2a7b51-336c-54ef-ea4c-8fa406060606",
       "status": "Open",
-      "customerId": "1ddfe481-2004-42e0-9070-7f60e9356f23",
-      "orderDate": "2026-12-22T13:37:14",
-      "dueDate": "2026-12-22T18:30:00",
-      "barcode": "62955600029565",
-      "packageNumber": "5560002956",
-      "cargoCompany": "Sürat Kargo",
-      "shippingAddressDetail": "Canan sokak NO:3 D:5 ZÜMRÜTEVLER MALTEPE İstanbul",
-      "recipientName": "Barış Mücahit Elbir",
+      "customerId": "ff9be225-decd-4f39-ad12-c5d898826979",
+      "orderDate": "2026-12-22T16:29:50",
+      "dueDate": "2026-12-23T18:30:00",
+      "barcode": "62755600792140",
+      "packageNumber": "5560079214",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Bosna Hersek Cd. No:37 C blok Daire 4 EMEK ÇANKAYA Ankara",
+      "recipientName": "Caner Çakır",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "ZÜMRÜTEVLER",
-      "shippingTown": "MALTEPE",
-      "shippingCity": "İstanbul",
-      "email": "4378696851_5560002956@hepsifatura.com",
+      "shippingDistrict": "EMEK",
+      "shippingTown": "ÇANKAYA",
+      "shippingCity": "Ankara",
+      "email": "4522857761_5560079214@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "Barış Mücahit Elbir",
-      "billingAddress": "Canan sokak NO:3 D:4 ZÜMRÜTEVLER MALTEPE İstanbul",
-      "billingCity": "İstanbul",
-      "billingTown": "MALTEPE",
-      "billingDistrict": "ZÜMRÜTEVLER",
-      "billingPostalCode": "34852",
+      "companyName": "Caner Çakır",
+      "billingAddress": "Bosna Hersek Cd. No:37 C blok Daire 4 EMEK ÇANKAYA Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "ÇANKAYA",
+      "billingDistrict": "EMEK",
+      "billingPostalCode": "06490",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -32,37 +32,37 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 633.25
+        "amount": 1529.15
       },
       "items": [
         {
-          "lineItemId": "6b2a52db-2f7e-e929-1ddc-96d006060606",
-          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "lineItemId": "6b2a7b4f-924c-7b01-58c7-7e5106060606",
+          "listingId": "f38fe6ca-716e-4e21-8049-3512cd6400d5",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV000071XAEU",
-          "merchantSku": "AEESP32TC",
+          "hbSku": "HBCV0000RL9ERC",
+          "merchantSku": "AE4WD3IN1-LI",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 633.25
+            "amount": 1529.15
           },
-          "vat": 105.54,
+          "vat": 254.86,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 633.25
+            "amount": 1529.15
           },
           "commission": {
             "currency": "TRY",
-            "amount": 134.1
+            "amount": 323.82
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 111.75
+            "amount": 269.85
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 111.75
+            "amount": 269.85
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -74,11 +74,11 @@
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 745
+            "amount": 1799
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 745
+            "amount": 1799
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -90,9 +90,9 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
-          "orderNumber": "4378696851",
-          "orderDate": "2026-12-22T13:37:14",
+          "productName": "Atölye Elektronik 4WD 3'ü 1 Arada Robot Araba Kiti 18650 Pil Yuvalı - Bluetooth + Ir Kumanda + Engelden Kaçan",
+          "orderNumber": "4522857761",
+          "orderDate": "2026-12-22T16:29:50",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -109,7 +109,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "0171020232357",
+          "productBarcode": "2920000600315",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -118,14 +118,14 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
-          "deci": 1
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003337897826.jpg",
+          "deci": 3
         }
       ],
       "isCargoChangable": true,
-      "customerName": "Mücahit Barış Elbir",
-      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
-      "totalDeci": 1,
+      "customerName": "Caner Çakır",
+      "estimatedArrivalDate": "2026-12-25T16:30:00Z",
+      "totalDeci": 3,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
