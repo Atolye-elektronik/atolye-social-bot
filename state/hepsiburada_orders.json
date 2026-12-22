@@ -1,4 +1,135 @@
 {
   "newOrderItems": [],
-  "packages": []
+  "packages": [
+    {
+      "id": "6b2a52db-ce4c-1ac2-da49-d13506060606",
+      "status": "Open",
+      "customerId": "1ddfe481-2004-42e0-9070-7f60e9356f23",
+      "orderDate": "2026-12-22T13:37:14",
+      "dueDate": "2026-12-22T18:30:00",
+      "barcode": "62955600029565",
+      "packageNumber": "5560002956",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Canan sokak NO:3 D:5 ZÜMRÜTEVLER MALTEPE İstanbul",
+      "recipientName": "Barış Mücahit Elbir",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ZÜMRÜTEVLER",
+      "shippingTown": "MALTEPE",
+      "shippingCity": "İstanbul",
+      "email": "4378696851_5560002956@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Barış Mücahit Elbir",
+      "billingAddress": "Canan sokak NO:3 D:4 ZÜMRÜTEVLER MALTEPE İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "MALTEPE",
+      "billingDistrict": "ZÜMRÜTEVLER",
+      "billingPostalCode": "34852",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 633.25
+      },
+      "items": [
+        {
+          "lineItemId": "6b2a52db-2f7e-e929-1ddc-96d006060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 633.25
+          },
+          "vat": 105.54,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 633.25
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 134.1
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 111.75
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 111.75
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 745
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 745
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4378696851",
+          "orderDate": "2026-12-22T13:37:14",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Mücahit Barış Elbir",
+      "estimatedArrivalDate": "2026-12-23T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    }
+  ]
 }
