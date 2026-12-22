@@ -177,13 +177,14 @@ W4 = False  # True: 4WD şasi (4 motor, aynı taraftakiler paralel)
 
 def motorlar(s, x=1190):
     if W4:
-        s.motor("mA", x, 222, "SOL ÖN", "(Motor A)")
-        s.motor("mA2", x, 334, "SOL ARKA", "(A'ya paralel)")
-        s.motor("mB", x, 456, "SAĞ ÖN", "(Motor B)")
-        s.motor("mB2", x, 568, "SAĞ ARKA", "(B'ye paralel)")
+        s.motor("mA", x, 222, "SAĞ ÖN", "(Motor A)")
+        s.motor("mA2", x, 334, "SAĞ ARKA", "(A'ya paralel)")
+        s.motor("mB", x, 456, "SOL ÖN", "(Motor B)")
+        s.motor("mB2", x, 568, "SOL ARKA", "(B'ye paralel)")
         return
-    s.motor("mA", x, 280, "SOL MOTOR", "(Motor A)")
-    s.motor("mB", x, 440, "SAĞ MOTOR", "(Motor B)")
+    # 22.12.2026: Tahir Hoca'nın denenmiş montajına göre OUT1-OUT2 = SAĞ motor, OUT3-OUT4 = SOL motor
+    s.motor("mA", x, 280, "SAĞ MOTOR", "(Motor A)")
+    s.motor("mB", x, 440, "SOL MOTOR", "(Motor B)")
 
 
 AA = False  # True: 4xAA (6V) pil kutusu
