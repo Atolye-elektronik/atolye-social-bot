@@ -225,5 +225,69 @@
    "https://productimages.hepsiburada.net/productimages-777/110003261211240.jpg",
    "https://raw.githubusercontent.com/Atolye-elektronik/atolye-social-bot/dd0836a1c36d8d13b3bea151951732e208690fbc/posts/media/sema/py/engelden-kacan-robot-4wd-py.jpg"
   ]
+ },
+ "HBCV0000HPA5S1": {
+  "stokKodu": "AEHC06RAK-LI",
+  "gorseller": [
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-LI-1.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-LI-2.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-LI-3.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-LI-4.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-LI-5.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-LI-6.jpg",
+   "posts/media/sema/py/bluetooth-robot-py.jpg"
+  ]
+ },
+ "HBCV0000GW2I94": {
+  "stokKodu": "AEHC06RAK",
+  "gorseller": [
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-1.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-2.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-3.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-4.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEHC06RAK-5.jpg",
+   "posts/media/sema/py/bluetooth-robot-aa-py.jpg"
+  ]
+ },
+ "HBCV0000RL91EH": {
+  "stokKodu": "AE4WDHC06-LI",
+  "gorseller": [
+   "posts/media/urun-foto/hb-22aralik/AE4WDHC06-LI-1.jpg",
+   "posts/media/urun-foto/hb-22aralik/AE4WDHC06-LI-2.jpg",
+   "posts/media/urun-foto/hb-22aralik/AE4WDHC06-LI-3.jpg",
+   "posts/media/urun-foto/hb-22aralik/AE4WDHC06-LI-4.jpg",
+   "posts/media/sema/py/bluetooth-robot-4wd-py.jpg"
+  ]
+ },
+ "HBCV0000GZW65D": {
+  "stokKodu": "AEIRRAK",
+  "gorseller": [
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-1.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-2.jpg",
+   "posts/media/sema/py/ir-robot-aa-py.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-4.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-5.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-6.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-7.jpg"
+  ]
+ },
+ "HBCV0000HPAYQ9": {
+  "stokKodu": "AEIRRAK-LI",
+  "gorseller": [
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-LI-1.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-LI-2.jpg",
+   "posts/media/urun-foto/hb-22aralik/AEIRRAK-LI-3.jpg",
+   "posts/media/sema/py/ir-robot-py.jpg"
+  ]
+ },
+ "HBCV0000RL8ZKY": {
+  "stokKodu": "AE4WDIRRAK-LI",
+  "gorseller": [
+   "posts/media/urun-foto/hb-22aralik/AE4WDIRRAK-LI-1.jpg",
+   "posts/media/urun-foto/hb-22aralik/AE4WDIRRAK-LI-2.jpg",
+   "posts/media/urun-foto/hb-22aralik/AE4WDIRRAK-LI-3.jpg",
+   "posts/media/urun-foto/hb-22aralik/AE4WDIRRAK-LI-4.jpg",
+   "posts/media/sema/py/ir-robot-4wd-py.jpg"
+  ]
  }
 }
