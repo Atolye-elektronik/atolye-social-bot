@@ -1,4 +1,5 @@
-"""14.12.2026 — Yayindaki YouTube videolarinin aciklamasina rehber + kod deposu altbilgisi ekler.
+"""22.12.2026: ATOLYE10 -> ATOLYE5 degisimi de yapilir.
+14.12.2026 — Yayindaki YouTube videolarinin aciklamasina rehber + kod deposu altbilgisi ekler.
 
 state/published.json'daki youtube id'lerini gezer; aciklamada rehber linki yoksa
 src/youtube._rehber_altbilgi ile ayni altbilgiyi sona ekler. 20.12.2026: projenin kod sayfasi linki de ilk satirin altina eklenir (kod_linki_ekle). Baslik/etiket/kategori korunur.
@@ -8,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 
 import requests
@@ -35,6 +37,8 @@ def main() -> None:
             sn = it["snippet"]
             eski = sn.get("description", "").replace("\r\n", "\n").strip()
             yeni = youtube.aciklama_hazirla(eski, sn.get("title", ""))
+            # 22.12.2026: eski indirim kodu ATOLYE10 (%10) -> guncel ATOLYE5 (%5)
+            yeni = re.sub(r"ATOLYE10 koduyla (sepette )?%10", r"ATOLYE5 koduyla \1%5", yeni)
             if yeni.strip() == eski:
                 continue
             print(f"  + {it['id']}  {sn['title'][:50]}  -> {len(eski)}->{len(yeni)} kr; "
