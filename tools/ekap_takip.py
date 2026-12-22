@@ -133,7 +133,7 @@ def main() -> None:
         ee_baslik = bool(re.search(r"ELEKTR|ARDU|ROBOT|KODLAMA|DENEY|DEVRE|SENS[ÖO]R", r.get("E2", ""), re.I))
         r["puan"] = sum(AGIRLIK.get(k, 2) for k in r["kw"]) if (dogrudan or ee_baslik) else 0
     # yalniz genis kategoriyle (temrinlik/egitim seti) eslesip basligi elektronikle ilgisiz olanlar elenir
-    yeni = [r for d, r in bulunan.items() if ("--hepsi" in sys.argv or d not in gorulen) and r["puan"] >= 1]
+    yeni = [r for d, r in bulunan.items() if "--hepsi" in sys.argv or (d not in gorulen and r["puan"] >= 1)]
     # once egitim kurumlari, sonra Antalya, sonra son tarihe gore
     yeni.sort(key=lambda r: (-r["puan"], 0 if EGITIM.search(r["E3"]) else 1,
                              0 if str(r.get("E12")) == "7" else 1, tarih(r["E7"]) or simdi))
