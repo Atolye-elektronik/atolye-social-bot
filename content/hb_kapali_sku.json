@@ -1,3 +1,5 @@
 {
-  "_not": "HB'de merchantSku'su bizim kodla ayni ama BASKA urunu gosteren ilanlar. Stok dagitimi bunlara her zaman 0 basar. Siparis toplama etkilenmez."
+  "_not": "HB'de merchantSku'su bizim kodla ayni ama BASKA urunu gosteren ilanlar. Stok dagitimi bunlara her zaman 0 basar. Siparis toplama etkilenmez.",
+  "AEESP32TC": "23.12.2026 kullanici: ESP32 30 pin stogu az, HB'de cok satiyor -> HB'de kapali (AEESP32-30 ilani)",
+  "AEESP32-30": "23.12.2026 ayni sebep"
 }
