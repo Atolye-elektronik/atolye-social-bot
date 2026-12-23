@@ -74,10 +74,10 @@
     "id": 4472039521,
     "channelId": 1,
     "shipmentPackageId": 4472039521,
-    "cargoTrackingNumber": 7270040344974625,
+    "cargoTrackingNumber": 7330040351537814,
     "sellerDeliveryMethod": "",
     "sellerOtpCode": "",
-    "cargoProviderName": "Sürat Kargo Marketplace",
+    "cargoProviderName": "Trendyol Express Marketplace",
     "lines": [
       {
         "quantity": 1,
@@ -114,7 +114,7 @@
         "vatBaseAmount": 20.0,
         "vatRate": 20.0,
         "barcode": "ATEL3-6VMTR02",
-        "orderLineItemStatusName": "ReadyToShip",
+        "orderLineItemStatusName": "Picking",
         "price": 313.0,
         "lineUnitPrice": 313.0,
         "fastDeliveryOptions": [
@@ -139,10 +139,14 @@
       {
         "createdDate": 1798044935290,
         "status": "Created"
+      },
+      {
+        "createdDate": 1798058194537,
+        "status": "Picking"
       }
     ],
-    "shipmentPackageStatus": "ReadyToShip",
-    "status": "Created",
+    "shipmentPackageStatus": "Picking",
+    "status": "Picking",
     "deliveryType": "normal",
     "timeSlotId": 0,
     "estimatedDeliveryStartDate": 1798145940000,
@@ -155,7 +159,7 @@
     "originShipmentDate": 1798044931566,
     "isPacked": false,
     "packedDate": null,
-    "lastModifiedDate": 1798044935290,
+    "lastModifiedDate": 1798058205509,
     "commercial": false,
     "fastDeliveryType": "FastDelivery",
     "deliveredByService": false,
