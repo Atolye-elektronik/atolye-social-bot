@@ -9,7 +9,7 @@
       "dueDate": "2026-12-23T18:30:00",
       "barcode": "62755600792140",
       "packageNumber": "5560079214",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Bosna Hersek Cd. No:37 C blok Daire 4 EMEK ÇANKAYA Ankara",
       "recipientName": "Caner Çakır",
       "shippingCountryCode": "TR",
@@ -386,6 +386,266 @@
       "customerName": "Fatih Yeşiloğlu",
       "estimatedArrivalDate": "2026-12-28T15:30:00Z",
       "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2aecd6-2f7e-e929-1d01-865c06060606",
+      "status": "Open",
+      "customerId": "3fa570d8-e197-4b33-a80b-bda8bf22d548",
+      "orderDate": "2026-12-23T00:34:13",
+      "dueDate": "2026-12-23T18:30:00",
+      "barcode": "62955602480098",
+      "packageNumber": "5560248009",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Şair Leyla Sk. Yonca han no7 d4 Beşiktaş İstanbul SİNANPAŞA BEŞİKTAŞ İstanbul",
+      "recipientName": "Veysel Neşenli",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SİNANPAŞA",
+      "shippingTown": "BEŞİKTAŞ",
+      "shippingCity": "İstanbul",
+      "email": "4871632168_5560248009@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Veysel Neşenli ",
+      "billingAddress": "Şair Leyla Sk. Yonca han no7 d4 Beşiktaş İstanbul SİNANPAŞA BEŞİKTAŞ İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BEŞİKTAŞ",
+      "billingDistrict": "SİNANPAŞA",
+      "billingPostalCode": "34351",
+      "billingCountryCode": "TR",
+      "taxOffice": "Beşiktaş",
+      "taxNumber": "6310078706",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 633.25
+      },
+      "items": [
+        {
+          "lineItemId": "6b2aecd5-a05d-124b-bb41-2b3506060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 633.25
+          },
+          "vat": 105.54,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 633.25
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 134.1
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 111.75
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 111.75
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 745
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 745
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4871632168",
+          "orderDate": "2026-12-23T00:34:13",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Veysel Neşenli",
+      "estimatedArrivalDate": "2026-12-24T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2b6423-377a-60d9-0f2c-1d5606060606",
+      "status": "Open",
+      "customerId": "daec8171-b941-4c37-a7b4-bc7765d23468",
+      "orderDate": "2026-12-23T09:03:11",
+      "dueDate": "2026-12-23T18:30:00",
+      "barcode": "62955603076184",
+      "packageNumber": "5560307618",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "yakacık mahallesi bahtiyar sokak no:6/8 keçiören ankara YAKACIK KEÇİÖREN Ankara",
+      "recipientName": "YASİN KURUOĞLU",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "YAKACIK",
+      "shippingTown": "KEÇİÖREN",
+      "shippingCity": "Ankara",
+      "email": "4429166880_5560307618@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "YASİN KURUOĞLU",
+      "billingAddress": "yakacık mahallesi bahtiyar sokak no:6/8 keçiören ankara YAKACIK KEÇİÖREN Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "KEÇİÖREN",
+      "billingDistrict": "YAKACIK",
+      "billingPostalCode": "06310",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 103.62
+      },
+      "items": [
+        {
+          "lineItemId": "6b2b6421-f01d-3f07-d0bb-760706060606",
+          "listingId": "0066aaa5-3276-4378-b634-dc25f8bab1e8",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000066JI28",
+          "merchantSku": "AEBZZR5V",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 103.62
+          },
+          "vat": 17.27,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 103.62
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 21.94
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 18.28
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 18.28
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 121.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 121.9
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Teknolog Hanım 5 Adet 5V Aktif Buzzer Ses Bileşeni",
+          "orderNumber": "4429166880",
+          "orderDate": "2026-12-23T09:03:11",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "TKNLGHNM-1052",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000663924743.jpg",
+          "deci": 1.7
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "YASİN KURUOĞLU",
+      "estimatedArrivalDate": "2026-12-24T15:30:00Z",
+      "totalDeci": 1.7,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
