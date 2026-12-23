@@ -650,6 +650,266 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b2bae32-a143-4368-2e8b-0ee506060606",
+      "status": "Open",
+      "customerId": "d05f3beb-807e-4c1d-b6f4-f3ff61b70b73",
+      "orderDate": "2026-12-23T14:19:06",
+      "dueDate": "2026-12-24T18:30:00",
+      "barcode": "62955604507900",
+      "packageNumber": "5560450790",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Seyfettin ince cad. Hürriyet Mahallesi Hürriyet 6. Sok. No:1 Dalaman Garden sitesi G blok kapı no 4.Site, sarsala konakları karşısında, ulaşamazsanız kapıdaki kahverengi ayakkabılığa bırakabilirsiniz HÜRRİYET DALAMAN Muğla",
+      "recipientName": "Alptuğ Berk KADIOĞLU",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "HÜRRİYET",
+      "shippingTown": "DALAMAN",
+      "shippingCity": "Muğla",
+      "email": "4538493738_5560450790@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Alptuğ Berk Kadıoğlu",
+      "billingAddress": "Hürriyet 8. Sk. No:1/G Kat:2 Daire:4 HÜRRİYET DALAMAN Muğla",
+      "billingCity": "Muğla",
+      "billingTown": "DALAMAN",
+      "billingDistrict": "HÜRRİYET",
+      "billingPostalCode": "48770",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 103.62
+      },
+      "items": [
+        {
+          "lineItemId": "6b2bae2c-8a60-99dc-b82d-731c06060606",
+          "listingId": "0066aaa5-3276-4378-b634-dc25f8bab1e8",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000066JI28",
+          "merchantSku": "AEBZZR5V",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 103.62
+          },
+          "vat": 17.27,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 103.62
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 21.94
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 18.28
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 18.28
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 121.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 121.9
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Teknolog Hanım 5 Adet 5V Aktif Buzzer Ses Bileşeni",
+          "orderNumber": "4538493738",
+          "orderDate": "2026-12-23T14:19:06",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "TKNLGHNM-1052",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000663924743.jpg",
+          "deci": 1.7
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "alptuğ berk kadıoğlu",
+      "estimatedArrivalDate": "2026-12-28T15:30:00Z",
+      "totalDeci": 1.7,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2bb738-d85d-dcf8-43b2-2ac406060606",
+      "status": "Open",
+      "customerId": "f005f02c-b521-4fd4-999c-9830c816d548",
+      "orderDate": "2026-12-23T14:57:43",
+      "dueDate": "2026-12-24T18:30:00",
+      "barcode": "62955604664153",
+      "packageNumber": "5560466415",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Küçükberk Mahallesi 517.Sokak Avlu Konakları A Blok No:38 Bolu KÜÇÜKBERK MERKEZ Bolu",
+      "recipientName": "Hüseyin Birbilener",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KÜÇÜKBERK",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Bolu",
+      "email": "4021603955_5560466415@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Hüseyin Birbilener",
+      "billingAddress": "517.Sk No:38 Avlu Konakları A Blok  KÜÇÜKBERK MERKEZ Bolu",
+      "billingCity": "Bolu",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "KÜÇÜKBERK",
+      "billingPostalCode": "14200",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1070.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b2bb738-c752-616a-48fc-c6e606060606",
+          "listingId": "28d4b7ea-e18d-4b82-80dc-1a959e8e9a89",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000GZW65D",
+          "merchantSku": "AEIRRAK",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1070.15
+          },
+          "vat": 178.36,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1070.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 226.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 188.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 188.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1259
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1259
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Ir Kumandalı Robot Araba Kiti (2WD + Arduino + Motor Sürücü + Kumanda) - Jumper Kablo Hediyeli",
+          "orderNumber": "4021603955",
+          "orderDate": "2026-12-23T14:57:43",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELIRRAK0001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003610795774.jpg",
+          "deci": 1.2
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "hüseyin birbilener",
+      "estimatedArrivalDate": "2027-01-04T15:30:00Z",
+      "totalDeci": 1.2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
