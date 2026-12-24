@@ -260,6 +260,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b2cf6ba-de62-6b49-073a-3b7206060606",
+      "status": "Open",
+      "customerId": "10ea024a-66dd-44c6-857a-3270f9d4b3b5",
+      "orderDate": "2026-12-24T13:40:56",
+      "dueDate": "2026-12-24T18:30:00",
+      "barcode": "62755608410075",
+      "packageNumber": "5560841007",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "YENİGÜN MAH. 292/27 SK.  NO: 4  İÇ KAPI NO: 2 YENİGÜN BUCA İzmir",
+      "recipientName": "EMRE GÖK",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "YENİGÜN",
+      "shippingTown": "BUCA",
+      "shippingCity": "İzmir",
+      "email": "4403528747_5560841007@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "EMRE GÖK",
+      "billingAddress": "YENİGÜN MAH. 292/27 SK.  NO: 4  İÇ KAPI NO: 2 YENİGÜN BUCA İzmir",
+      "billingCity": "İzmir",
+      "billingTown": "BUCA",
+      "billingDistrict": "YENİGÜN",
+      "billingPostalCode": "35390",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 135.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b2cf6b9-5924-1d02-299d-2aca06060606",
+          "listingId": "4e1b6870-9f09-42b5-b908-8da3cf096ad2",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000L4NJS6",
+          "merchantSku": "AEPOT10K-6",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 135.15
+          },
+          "vat": 22.52,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 135.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 28.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 23.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 23.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 10K Potansiyometre 6'lı Paket B10K Arduino Uyumlu",
+          "orderNumber": "4403528747",
+          "orderDate": "2026-12-24T13:40:56",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901880000624",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002444593340.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "EMRE GÖK",
+      "estimatedArrivalDate": "2026-12-26T16:30:00Z",
+      "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
