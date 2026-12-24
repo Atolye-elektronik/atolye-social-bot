@@ -2,28 +2,28 @@
   "newOrderItems": [],
   "packages": [
     {
-      "id": "6b2cf6ba-de62-6b49-073a-3b7206060606",
+      "id": "6b2d27cc-2964-c8ea-e674-1d5406060606",
       "status": "Open",
-      "customerId": "10ea024a-66dd-44c6-857a-3270f9d4b3b5",
-      "orderDate": "2026-12-24T13:40:56",
-      "dueDate": "2026-12-24T18:30:00",
-      "barcode": "62755608410075",
-      "packageNumber": "5560841007",
+      "customerId": "ca509def-6f68-45fe-81b6-f9dc0c3fc008",
+      "orderDate": "2026-12-24T17:10:19",
+      "dueDate": "2026-12-25T18:30:00",
+      "barcode": "62755609184177",
+      "packageNumber": "5560918417",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "YENİGÜN MAH. 292/27 SK.  NO: 4  İÇ KAPI NO: 2 YENİGÜN BUCA İzmir",
-      "recipientName": "EMRE GÖK",
+      "shippingAddressDetail": "GAZİ MAHALESİ ALBAY İBRAHİM KARAOGLANOGLU CADDESİ NO60 KAT3 DAİRE 10 GAZİEMİR GAZİ GAZİEMİR İzmir",
+      "recipientName": "RUKİYE KELEŞ",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "YENİGÜN",
-      "shippingTown": "BUCA",
+      "shippingDistrict": "GAZİ",
+      "shippingTown": "GAZİEMİR",
       "shippingCity": "İzmir",
-      "email": "4403528747_5560841007@hepsifatura.com",
+      "email": "4447742023_5560918417@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "EMRE GÖK",
-      "billingAddress": "YENİGÜN MAH. 292/27 SK.  NO: 4  İÇ KAPI NO: 2 YENİGÜN BUCA İzmir",
+      "companyName": "RUKİYE KELEŞ",
+      "billingAddress": "Albay İbrahim Karaoğlanoğlu caddesi no 60 kat.3 daire 10 Ata apt. GAZİ GAZİEMİR İzmir",
       "billingCity": "İzmir",
-      "billingTown": "BUCA",
-      "billingDistrict": "YENİGÜN",
-      "billingPostalCode": "35390",
+      "billingTown": "GAZİEMİR",
+      "billingDistrict": "GAZİ",
+      "billingPostalCode": "35410",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -32,37 +32,37 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 135.15
+        "amount": 1427.15
       },
       "items": [
         {
-          "lineItemId": "6b2cf6b9-5924-1d02-299d-2aca06060606",
-          "listingId": "4e1b6870-9f09-42b5-b908-8da3cf096ad2",
+          "lineItemId": "6b2d27cb-f44e-f518-1c86-4a3b06060606",
+          "listingId": "6199077c-97a2-42ee-a6f1-d4de25a86803",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV0000L4NJS6",
-          "merchantSku": "AEPOT10K-6",
+          "hbSku": "HBCV0000RNCB8T",
+          "merchantSku": "AEESP4WD-LI",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 135.15
+            "amount": 1427.15
           },
-          "vat": 22.52,
+          "vat": 237.86,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 135.15
+            "amount": 1427.15
           },
           "commission": {
             "currency": "TRY",
-            "amount": 28.62
+            "amount": 302.22
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 23.85
+            "amount": 251.85
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 23.85
+            "amount": 251.85
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -74,11 +74,11 @@
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 159
+            "amount": 1679
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 159
+            "amount": 1679
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -90,9 +90,9 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "Atölye Elektronik 10K Potansiyometre 6'lı Paket B10K Arduino Uyumlu",
-          "orderNumber": "4403528747",
-          "orderDate": "2026-12-24T13:40:56",
+          "productName": "Atölye Elektronik ESP32 Wi-Fi Kontrollü 4WD Robot Araba Kiti - 18650 Pil Yuvalı (L298N + HC-SR04 + SG90) - Jumper Kablo Hediyeli",
+          "orderNumber": "4447742023",
+          "orderDate": "2026-12-24T17:10:19",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -109,7 +109,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "2901880000624",
+          "productBarcode": "2920000600353",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -118,14 +118,144 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002444593340.jpg",
-          "deci": 1.1
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003610906019.jpg",
+          "deci": 2
         }
       ],
       "isCargoChangable": true,
-      "customerName": "EMRE GÖK",
-      "estimatedArrivalDate": "2026-12-26T16:30:00Z",
-      "totalDeci": 1.1,
+      "customerName": "RUKİYE KELEŞ",
+      "estimatedArrivalDate": "2026-12-27T16:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2d3243-d259-5437-e5d5-5fa106060606",
+      "status": "Open",
+      "customerId": "17e04b03-3e4e-47c1-a061-d5f3d850058d",
+      "orderDate": "2026-12-24T17:54:54",
+      "dueDate": "2026-12-25T18:30:00",
+      "barcode": "62955609320157",
+      "packageNumber": "5560932015",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Erenköy Cd. Kırmızıevler Sitesi 26/3\n ERENKÖY MELİKGAZİ Kayseri",
+      "recipientName": "Alp Eren Gürler",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ERENKÖY",
+      "shippingTown": "MELİKGAZİ",
+      "shippingCity": "Kayseri",
+      "email": "4544484121_5560932015@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Alp Eren Gürler",
+      "billingAddress": "Erenköy Cd. Kırmızıevler Sitesi 26/3\n ERENKÖY MELİKGAZİ Kayseri",
+      "billingCity": "Kayseri",
+      "billingTown": "MELİKGAZİ",
+      "billingDistrict": "ERENKÖY",
+      "billingPostalCode": "38150",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 120.54
+      },
+      "items": [
+        {
+          "lineItemId": "6b2d3240-9a18-1941-8ad7-956006060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 60.27
+          },
+          "vat": 20.09,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 120.54
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 10.63
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 21.26
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 141.8
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4544484121",
+          "orderDate": "2026-12-24T17:54:54",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "alperen alperen",
+      "estimatedArrivalDate": "2026-12-31T15:30:00Z",
+      "totalDeci": 2,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
