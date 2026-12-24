@@ -11,4 +11,6 @@ Projelerinize kablosuz kontrol kabiliyeti kazandırmak için ihtiyacınız olan 
 
 Hemen incele 👉 https://atolyeelektronik.com/products/ir-alici-verici-kumanda-seti-arduino-uyumlu
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

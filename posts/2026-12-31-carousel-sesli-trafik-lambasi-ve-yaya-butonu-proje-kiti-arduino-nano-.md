@@ -12,4 +12,6 @@ Görme engelliler için sesli yaya geçidi! Butona basınca "İsteğiniz alınd�
 
 Sipariş için 👉 https://atolyeelektronik.com/products/sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

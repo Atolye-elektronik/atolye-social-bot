@@ -15,4 +15,6 @@ Engelden Kaçan Robot Araba Kiti — bağlantı şeması ve hazır Arduino kodu 
 
 Sipariş 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-demonte-robot-araba-kiti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #robotik #arduino #projeödevi #okulprojesi #stem

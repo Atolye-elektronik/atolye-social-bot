@@ -13,4 +13,6 @@ Küçük boyutlu projeleriniz, sensör modülü testleri veya çalışma alanın
 
 Tüm çeşitler 👉 https://atolyeelektronik.com/products/miniboy-breadboard-170-pin
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #makerturkiye #elektronikhobi #diy #tamir

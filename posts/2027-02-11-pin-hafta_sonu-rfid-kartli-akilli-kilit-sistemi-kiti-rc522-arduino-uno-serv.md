@@ -13,4 +13,6 @@ Elinin altında RFID Kartlı Akıllı Kilit Sistemi Kiti (RC522 + Arduino Uno + 
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/rfid-kartli-akilli-kilit-sistemi-kiti-rc522-arduino-uno-servo-motor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

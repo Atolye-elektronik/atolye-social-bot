@@ -13,4 +13,6 @@ DS1302 gerçek zamanlı saat modülü + 16x2 LCD + Arduino Uno. Modülün kendi 
 
 Sipariş 👉 https://atolyeelektronik.com/products/dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #arduino #ds1302 #rtc #kodlama #elektronik

@@ -13,4 +13,6 @@ Kumandayla 4 çeker robot sürmek ister misin? 🤖
 
 Sipariş 👉 https://atolyeelektronik.com/products/4wd-ir-kumandali-robot-araba-kiti-18650-pil-yuvali-arduino-motor-surucu-kumanda-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #irkumanda #robotik #arduino #robotkiti #4wd #kodlama

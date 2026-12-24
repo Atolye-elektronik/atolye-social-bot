@@ -13,4 +13,6 @@ RC522 kartı tanır, servo kilidi açar; yetkisiz kartta hoparlör "Erişim redd
 
 Sipariş 👉 https://atolyeelektronik.com/products/sesli-rfid-kartli-akilli-kilit-kiti-rc522-servo-dfplayer-hoparlor-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #rfid #akillikilit #dfplayer #mp3 #arduino #arduinoproje #Shorts

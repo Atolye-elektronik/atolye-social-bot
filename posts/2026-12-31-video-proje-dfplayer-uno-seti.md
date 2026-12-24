@@ -13,4 +13,6 @@ Uno R3 uyumlu kart, DFPlayer Mini ve 3W hoparlör: bağla, kodu yükle, MP3 çal
 
 Sipariş 👉 https://atolyeelektronik.com/products/arduino-uno-dfplayer-mini-mp3-hoparlor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduinouno #sesliproje #dfplayer #mp3 #arduino #arduinoproje #Shorts

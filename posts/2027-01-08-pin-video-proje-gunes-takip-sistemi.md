@@ -13,4 +13,6 @@ Güneş paneli güneşi nasıl takip eder? 🔌
 
 Sipariş 👉 https://atolyeelektronik.com/products/gunes-takip-sistemi-proje-kiti-4-ldr-2-sg90-servo-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #gunesenerjisi #yenilenebilirenerji #ldr #servo #arduino #arduinoproje

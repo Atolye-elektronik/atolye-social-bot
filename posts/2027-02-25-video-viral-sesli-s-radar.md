@@ -13,4 +13,6 @@ Sen olsan çöp kutusu ne söylesin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli Radar ve Akıllı Çöp Kutusu Kiti 👉 https://atolyeelektronik.com/products/sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #akillicopkutusu #radar #dfplayer #seslikit #stem #3d #atolyeelektronik #Shorts

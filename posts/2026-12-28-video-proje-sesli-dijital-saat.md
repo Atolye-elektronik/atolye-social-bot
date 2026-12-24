@@ -13,4 +13,6 @@ DS1302 saati tutar, LCD gösterir; hoparlör saati sesli okur. Kurulumu bu kutud
 
 Sipariş 👉 https://atolyeelektronik.com/products/sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #rtc #dijitalsaat #dfplayer #mp3 #arduino #arduinoproje #Shorts

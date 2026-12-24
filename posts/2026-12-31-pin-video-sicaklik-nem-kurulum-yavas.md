@@ -21,4 +21,6 @@ Ekranda yazı görünmüyorsa arkadaki mavi ayarı çevir; yine çıkmazsa kodda
 Hazır kod ve yazılı anlatım: https://atolyeelektronik.com/blogs/haberler/arduino-ile-mini-hava-istasyonu-nasil-yapilir
 Kit: https://atolyeelektronik.com/products/sicaklik-nem-izleme-ekran-kiti-dht11-lcd-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dht11 #lcd #kodlama #atolyeelektronik

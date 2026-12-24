@@ -13,4 +13,6 @@ Hassas konumlandırma gerektiren projeleriniz için ideal, redüktörlü step mo
 
 Tüm ürünler 👉 https://atolyeelektronik.com/products/28bjy-48-reduktorlu-step-motor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronikmalzeme #hobielektronik #antalya

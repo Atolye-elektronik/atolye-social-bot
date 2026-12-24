@@ -16,4 +16,6 @@ Telefonda BT Car Control uygulaması yeterli (Android). Yerleşim sana kalmış:
 🛒 Bluetooth Kontrollü Robot Kiti — 1.099 TL
 Satın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/bluetooth-kontrollu-robot-kiti-3-7v-li-ion-sarjli-tam-set-arduino-motor-surucu-dahil
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotik #robotaraba #bluetooth #kodlama #atolyeelektronik #Shorts

@@ -13,4 +13,6 @@ PIR sensör hareketi algılar; röle ve buzzer devreye girer, hoparlör "Dikkat,
 
 Sipariş 👉 https://atolyeelektronik.com/products/sesli-hareket-algilayan-alarm-kiti-pir-role-dfplayer-hoparlor-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #pir #alarm #dfplayer #mp3 #arduino #arduinoproje #Shorts

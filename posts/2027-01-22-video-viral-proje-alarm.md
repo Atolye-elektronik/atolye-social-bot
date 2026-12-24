@@ -15,4 +15,6 @@ Alarm kitinin bütün kabloları ekranda. Kaçıncı saniyede bulduğunu yoruma 
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #pirsensor #alarm #arduinoproje #role #elektronik #kodlama #atolyeelektronik #Shorts

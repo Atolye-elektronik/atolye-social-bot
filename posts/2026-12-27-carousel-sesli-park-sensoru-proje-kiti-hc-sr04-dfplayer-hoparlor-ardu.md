@@ -12,4 +12,6 @@ Park sensörü artık konuşuyor! Engel yaklaşınca "Engel yaklaşıyor", çok 
 
 Sipariş için 👉 https://atolyeelektronik.com/products/sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-arduino-uno
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

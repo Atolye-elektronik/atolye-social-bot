@@ -13,4 +13,6 @@ Motoru tam istediğin açıya çevir. ⚙️
 
 Sipariş 👉 https://atolyeelektronik.com/products/step-motor-ile-hassas-konumlandirma-kiti-28bjy-48-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #stepmotor #28byj48 #uln2003 #arduino #arduinoproje #kodlama

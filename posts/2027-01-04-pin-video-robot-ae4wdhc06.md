@@ -13,4 +13,6 @@ HC-06 Bluetooth ve Android uygulamasıyla kablosuz kontrol.
 
 Sipariş 👉 https://atolyeelektronik.com/products/4wd-bluetooth-kontrollu-robot-araba-kiti-18650-pil-yuvali-arduino-hc-06-motor-surucu-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #bluetooth #robotik #arduino #robotkiti #4wd #kodlama

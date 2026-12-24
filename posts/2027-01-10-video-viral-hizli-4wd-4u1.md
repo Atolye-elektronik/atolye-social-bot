@@ -13,4 +13,6 @@ Bluetooth, IR kumanda, engelden kaçma ve çizgi izleme tek robotta, tek kodda. 
 📐 Şema ve hazır kod kitin içinde.
 🛒 4WD 4'ü 1 Arada Robot Kiti 👉 https://atolyeelektronik.com/products/4wd-4u-1-arada-robot-araba-kiti-18650-pil-yuvali-bluetooth-ir-engelden-kacan-cizgi-izleyen-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #4wd #robotaraba #robotik #arduinoproje #l298n #kodlama #atolyeelektronik #Shorts

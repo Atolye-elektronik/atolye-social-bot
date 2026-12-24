@@ -13,4 +13,6 @@ Elektronik ve yazılım dünyasında kendini geliştirmek, ortam verilerini okum
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/arduino-proje-ve-uygulama-gelistirme-seti-56-parca
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

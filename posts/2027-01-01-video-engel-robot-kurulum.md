@@ -16,4 +16,6 @@ Servo ortada (90°) dururken sensör tam öne baksın. Yerleşim sana kalmış: 
 🛒 2WD Servolu Engelden Kaçan Robot Kiti — 1.059 TL
 Satın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotik #robotaraba #engeldenkacanrobot #kodlama #atolyeelektronik #Shorts

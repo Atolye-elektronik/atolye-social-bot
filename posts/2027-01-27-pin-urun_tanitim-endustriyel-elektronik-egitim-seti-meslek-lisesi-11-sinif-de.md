@@ -11,4 +11,6 @@ Endüstriyel Elektronik dersi müfredatına tam uyumlu olarak hazırlanan bu set
 
 Hemen incele 👉 https://atolyeelektronik.com/products/endustriyel-elektronik-egitim-seti-meslek-lisesi-11-sinif-dersi
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

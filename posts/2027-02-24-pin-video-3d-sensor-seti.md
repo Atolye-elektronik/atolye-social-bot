@@ -11,4 +11,6 @@ Röle, LCD, RFID, servo, motor sürücü, mesafe sensörü… Proje ödevini se�
 
 Sipariş 👉 https://atolyeelektronik.com/products/akilli-proje-ve-sensor-modulleri-seti-10-parca
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #arduino #sensor #projeodevi #robotikkodlama #stem #arduinorobot #arduinoproje #sensorseti

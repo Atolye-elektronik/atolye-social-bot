@@ -15,4 +15,6 @@ Arduino, DHT11 ve LCD ile baştan sona kurulum: sensörü tak, ekranı bağla, k
 🛒 Sıcaklık-Nem İzleme Ekran Kiti — 669 TL
 Satın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/sicaklik-nem-izleme-ekran-kiti-dht11-lcd-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dht11 #elektronik #kodlama #arduinoprojeleri #atolyeelektronik #Shorts

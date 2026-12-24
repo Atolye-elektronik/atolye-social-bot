@@ -15,4 +15,6 @@ Kurmak kaç dakika sürer sence? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 4WD Engelden Kaçan Robot Kiti 👉 https://atolyeelektronik.com/products/4wd-servolu-engelden-kacan-robot-araba-kiti-18650-pil-yuvali-arduino-hc-sr04-sg90-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #engeldenkacanrobot #hcsr04 #robotkiti #3d #stem #kodlama #atolyeelektronik #Shorts

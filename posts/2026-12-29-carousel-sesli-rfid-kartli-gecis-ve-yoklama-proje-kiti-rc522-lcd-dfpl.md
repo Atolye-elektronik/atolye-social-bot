@@ -12,4 +12,6 @@ Kart okutulunca "Hoş geldiniz, yoklamanız alındı"! Kayıtlı kartta LCD'de i
 
 Sipariş için 👉 https://atolyeelektronik.com/products/sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

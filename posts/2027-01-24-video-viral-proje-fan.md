@@ -15,4 +15,6 @@ Akıllı fan kitinin bütün kabloları ekranda. Kaçıncı saniyede bulduğunu 
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dht11 #termostat #arduinoproje #role #lcd #kodlama #atolyeelektronik #Shorts

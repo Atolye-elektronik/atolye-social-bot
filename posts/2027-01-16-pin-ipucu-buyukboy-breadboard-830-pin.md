@@ -13,4 +13,6 @@ Elektronik devrelerinizi lehim yapmaya gerek duymadan, hızlı ve güvenli bir �
 
 Tüm çeşitler 👉 https://atolyeelektronik.com/products/buyukboy-breadboard-830-pin
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #makerturkiye #elektronikhobi #diy #tamir

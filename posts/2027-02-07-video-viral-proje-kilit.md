@@ -15,4 +15,6 @@ Kaçıncı saniyede bulduğunu yoruma yaz 👇
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #rfid #rc522 #akillikilit #servo #arduinoproje #stem #atolyeelektronik #Shorts

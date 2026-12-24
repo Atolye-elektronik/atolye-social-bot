@@ -13,4 +13,6 @@ Kendi akıllı robotunu tasarlamak, engelden kaçan, çizgi izleyen veya Bluetoo
 
 Mağazayı gez 👉 https://atolyeelektronik.com/products/2wd-robot-araba-kiti-demonte-robotik-govde
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronikmalzeme #hobielektronik #antalya

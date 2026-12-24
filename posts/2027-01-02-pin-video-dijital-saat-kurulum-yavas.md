@@ -20,4 +20,6 @@ Modülün pili sayesinde elektrik kesilse de saat doğru kalır. İlk yüklemede
 Hazır kod ve yazılı anlatım: https://atolyeelektronik.com/blogs/haberler/arduino-ile-dijital-saat-ve-takvim-projesi-nasil-yapilir
 Kit: https://atolyeelektronik.com/products/dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #ds1302 #dijitalsaat #kodlama #atolyeelektronik

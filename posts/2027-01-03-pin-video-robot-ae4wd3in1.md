@@ -13,4 +13,6 @@ Telefonla sür, kumandayla sür ya da engellerden kendi kaçsın.
 
 Sipariş 👉 https://atolyeelektronik.com/products/4wd-3u-1-arada-robot-araba-kiti-18650-pil-yuvali-bluetooth-ir-kumanda-engelden-kacan-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #robotyarismasi #robotik #arduino #robotkiti #4wd #kodlama

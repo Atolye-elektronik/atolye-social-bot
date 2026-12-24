@@ -15,4 +15,6 @@ Arduino, DS1302 ve LCD ile baştan sona kurulum: saat modülünü bağla, ekran�
 🛒 Dijital Saat & Takvim Projesi Kiti — 659 TL
 Satın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/dijital-saat-takvim-projesi-kiti-ds1302-lcd-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dijitalsaat #elektronik #kodlama #arduinoprojeleri #atolyeelektronik #Shorts

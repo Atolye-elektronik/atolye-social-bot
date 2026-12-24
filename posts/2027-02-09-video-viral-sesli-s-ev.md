@@ -13,4 +13,6 @@ Sen olsan evine ne söyletirdin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli Bluetooth Ev Otomasyonu Kiti 👉 https://atolyeelektronik.com/products/sesli-bluetooth-ev-otomasyonu-proje-kiti-hc-06-2-role-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #bluetooth #evotomasyonu #dfplayer #seslikit #stem #3d #atolyeelektronik #Shorts

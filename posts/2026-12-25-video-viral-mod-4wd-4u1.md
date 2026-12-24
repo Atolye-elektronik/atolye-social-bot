@@ -15,4 +15,6 @@ Sen ilk hangi modu denerdin? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 4WD 4'ü 1 Arada Robot Kiti 👉 https://atolyeelektronik.com/products/4wd-4u-1-arada-robot-araba-kiti-18650-pil-yuvali-bluetooth-ir-engelden-kacan-cizgi-izleyen-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotkiti #4u1arada #cizgiizleyen #bluetooth #engeldenkacan #3d #stem #atolyeelektronik #Shorts

@@ -15,4 +15,6 @@ Trafik lambası kitinin bütün kabloları ekranda. Kaçıncı saniyede bulduğu
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #trafiklambasi #arduinonano #arduinoproje #elektronik #stem #kodlama #atolyeelektronik #Shorts

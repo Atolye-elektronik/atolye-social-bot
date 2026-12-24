@@ -15,4 +15,6 @@ Kurmak kaç dakika sürer sence? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 4WD Bluetooth Kontrollü Robot Kiti 👉 https://atolyeelektronik.com/products/4wd-bluetooth-kontrollu-robot-araba-kiti-18650-pil-yuvali-arduino-hc-06-motor-surucu-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #bluetooth #hc06 #robotkiti #3d #stem #kodlama #atolyeelektronik #Shorts

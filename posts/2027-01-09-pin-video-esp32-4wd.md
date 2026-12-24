@@ -13,4 +13,6 @@ Wi-Fi ile kontrol, tek dokunuşla engelden kaçma modu.
 
 Sipariş 👉 https://atolyeelektronik.com/products/esp32-wifi-kontrollu-4wd-robot-araba-kiti-18650-pil-yuvali
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #esp32 #robotik #wifi #robotkiti #4wd #arduino

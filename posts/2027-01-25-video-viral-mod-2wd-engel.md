@@ -15,4 +15,6 @@ Kurmak kaç dakika sürer sence? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 2WD Engelden Kaçan Robot Kiti 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #engeldenkacanrobot #hcsr04 #robotkiti #3d #stem #kodlama #atolyeelektronik #Shorts

@@ -12,4 +12,6 @@ Konuşan akıllı çöp kutusu! El yaklaşınca kapak açılır ve "Kapak açıl
 
 Sipariş için 👉 https://atolyeelektronik.com/products/sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

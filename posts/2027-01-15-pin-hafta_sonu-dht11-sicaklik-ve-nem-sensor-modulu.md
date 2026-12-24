@@ -13,4 +13,6 @@ Ortamın hem sıcaklığını hem de nem oranını dijital olarak ölçebilen, d
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/dht11-sicaklik-ve-nem-sensor-modulu
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

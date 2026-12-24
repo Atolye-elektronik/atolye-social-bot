@@ -16,4 +16,6 @@ Her seviyede kablo sayısı artıyor. Hangi seviyede olduğunu yoruma 1, 2, 3 ya
 📐 Hepsinin renkli şeması ve hazır kodu kitin içinde.
 🛒 Robot kitleri 👉 https://atolyeelektronik.com/collections/robot-araba-kitleri
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotaraba #robotik #arduinoproje #bluetoothrobot #engeldenkacanrobot #kodlama #atolyeelektronik #Shorts

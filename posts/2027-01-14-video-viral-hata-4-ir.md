@@ -15,4 +15,6 @@ IR kumandalı robotun bütün bağlantıları ekranda. Kaçıncı saniyede buldu
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #irkumanda #robotaraba #robotik #arduinoproje #l298n #kodlama #atolyeelektronik #Shorts

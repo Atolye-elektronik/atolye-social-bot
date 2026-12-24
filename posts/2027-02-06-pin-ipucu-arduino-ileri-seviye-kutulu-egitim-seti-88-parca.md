@@ -13,4 +13,6 @@ Elektronik dünyasına adım atmış ve artık kendi projelerini tasarlamak iste
 
 Tüm çeşitler 👉 https://atolyeelektronik.com/products/arduino-ileri-seviye-kutulu-egitim-seti-88-parca
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #makerturkiye #elektronikhobi #diy #tamir

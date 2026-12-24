@@ -13,4 +13,6 @@ Elektronik projeleriniz ve Arduino sistemleriniz için kararlı ve güvenilir bi
 
 Tüm çeşitler 👉 https://atolyeelektronik.com/products/12v-1a-adaptor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #makerturkiye #elektronikhobi #diy #tamir

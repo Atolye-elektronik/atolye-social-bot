@@ -13,4 +13,6 @@ Sen olsan kapı ne söylesin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli RFID Kartlı Akıllı Kilit Kiti 👉 https://atolyeelektronik.com/products/sesli-rfid-kartli-akilli-kilit-kiti-rc522-servo-dfplayer-hoparlor-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #rfid #akillikilit #dfplayer #seslikit #stem #3d #atolyeelektronik #Shorts

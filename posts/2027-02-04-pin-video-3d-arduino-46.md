@@ -13,4 +13,6 @@ Mikrodenetleyiciler ve Robotik Kodlama dersine birebir.
 
 Sipariş 👉 https://atolyeelektronik.com/products/arduino-baslangic-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #arduino #robotikkodlama #mikrodenetleyici #mesleklisesi #stem #arduinoseti #arduinorobot #elektronikset

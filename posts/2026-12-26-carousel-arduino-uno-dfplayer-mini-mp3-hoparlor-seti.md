@@ -12,4 +12,6 @@ Arduino ile ses projelerine hazır başlangıç! Arduino Uno, DFPlayer Mini MP3 
 
 Sipariş için 👉 https://atolyeelektronik.com/products/arduino-uno-dfplayer-mini-mp3-hoparlor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

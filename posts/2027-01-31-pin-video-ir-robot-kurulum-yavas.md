@@ -20,4 +20,6 @@ Bağlantılar şema üzerinde tek tek çizilerek gösteriliyor. Videoda 18650 pi
 Hazır kod ve yazılı anlatım: https://atolyeelektronik.com/blogs/haberler/kumandayla-kontrol-edilen-robot-araba-nasil-yapilir
 Robot kiti: https://atolyeelektronik.com/products/ir-kumandali-robot-araba-kiti-3-7v-li-ion-sarjli-set-2wd-arduino-motor-surucu-kumanda
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotik #robotaraba #kodlama #atolyeelektronik

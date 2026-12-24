@@ -13,4 +13,6 @@ HC-06 Bluetooth ve 2 röle modülü ile ilk akıllı ev projen.
 
 Sipariş 👉 https://atolyeelektronik.com/products/bluetooth-ev-otomasyonu-proje-kiti-hc-06-2-role-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #akilliev #evotomasyonu #bluetooth #role #arduino #arduinoproje

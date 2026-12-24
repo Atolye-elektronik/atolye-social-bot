@@ -15,4 +15,6 @@ Bu robot neden çalışmıyor? 🤔 Bir kablo eksik, 5 saniyede bulabilir misin?
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #cizgiizleyenrobot #robotik #arduinoproje #l298n #elektronik #kodlama #atolyeelektronik #Shorts

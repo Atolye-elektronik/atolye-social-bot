@@ -13,4 +13,6 @@ RC522 kartı tanır, LCD ismi yazar, servo kapıyı açar.
 
 Sipariş 👉 https://atolyeelektronik.com/products/rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-servo-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #rfid #rc522 #yoklama #lcd #arduino #arduinoproje

@@ -13,4 +13,6 @@ Bluetooth, kumanda, engelden kaçma ve çizgi izleme aynı robotta.
 
 Sipariş 👉 https://atolyeelektronik.com/products/4wd-4u-1-arada-robot-araba-kiti-18650-pil-yuvali-bluetooth-ir-engelden-kacan-cizgi-izleyen-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #robotyarismasi #robotik #arduino #robotkiti #4wd #kodlama

@@ -13,4 +13,6 @@ Sen olsan ne söyletirdin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli Trafik Lambası ve Yaya Butonu Kiti 👉 https://atolyeelektronik.com/products/sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dfplayer #trafiklambasi #seslikit #arduinoproje #stem #3d #atolyeelektronik #Shorts

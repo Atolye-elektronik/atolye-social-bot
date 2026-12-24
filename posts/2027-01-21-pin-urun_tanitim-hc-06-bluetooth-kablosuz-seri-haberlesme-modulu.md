@@ -11,4 +11,6 @@ HC-06 Bluetooth modülü, Arduino, Raspberry Pi ve diğer mikrodenetleyicilerini
 
 Detaylar ve sipariş 👉 https://atolyeelektronik.com/products/hc-06-bluetooth-kablosuz-seri-haberlesme-modulu
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

@@ -11,4 +11,6 @@ link: https://atolyeelektronik.com/products/2li-aa-kalem-pil-kutusu-yuvasi-3v-ka
 
 Hemen incele 👉 https://atolyeelektronik.com/products/2li-aa-kalem-pil-kutusu-yuvasi-3v-kablolu-kalem-pil-yuvasi
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

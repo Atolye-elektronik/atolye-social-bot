@@ -13,4 +13,6 @@ Arduino, sensör ve motor sürücünü ekle, robotun hazır.
 
 Sipariş 👉 https://atolyeelektronik.com/products/2wd-robot-araba-kiti-demonte-robotik-govde
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #robotkiti #arduino #robotikkodlama #2wd #robotaraba #stem #mesleklisesi

@@ -13,4 +13,6 @@ Sen olsan alarm ne söylesin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli Hareket Algılayan Alarm Kiti 👉 https://atolyeelektronik.com/products/sesli-hareket-algilayan-alarm-kiti-pir-role-dfplayer-hoparlor-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #pir #alarm #dfplayer #seslikit #stem #3d #atolyeelektronik #Shorts

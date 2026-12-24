@@ -13,4 +13,6 @@ Lehimleme sırasında oluşan hataları düzeltmek veya eski devrelerdeki parça
 
 Mağazayı gez 👉 https://atolyeelektronik.com/products/lehim-pompasi-metal
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronikmalzeme #hobielektronik #antalya

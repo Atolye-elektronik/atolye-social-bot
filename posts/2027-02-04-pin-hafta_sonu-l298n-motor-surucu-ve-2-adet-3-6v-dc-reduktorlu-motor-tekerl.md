@@ -13,4 +13,6 @@ L298N Çift Kanallı Step/DC Motor Sürücü Modülü Robotik projelerinizde yü
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/l298n-motor-surucu-ve-2-adet-3-6v-dc-reduktorlu-motor-tekerlek-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

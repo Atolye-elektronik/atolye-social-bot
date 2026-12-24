@@ -11,4 +11,6 @@ Sensörlü projeye geçme vakti ⚡
 
 Sipariş 👉 https://atolyeelektronik.com/products/arduino-proje-ve-uygulama-gelistirme-seti-56-parca
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #arduino #robotikkodlama #projeodevi #mesleklisesi #stem #arduinoseti #arduinorobot #arduinoproje

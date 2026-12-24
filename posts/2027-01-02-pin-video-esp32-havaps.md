@@ -13,4 +13,6 @@ Sıcaklık, nem ve ışık: LCD'de ve telefonda canlı grafik.
 
 Sipariş 👉 https://atolyeelektronik.com/products/esp32-wifi-hava-istasyonu-kiti-dht11-lcd-ldr
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #esp32 #havaistasyonu #iot #arduino #kodlama #stem

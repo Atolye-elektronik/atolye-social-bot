@@ -11,4 +11,6 @@ Elektronik projelerinize kartlı giriş veya güvenlik sistemleri eklemek için 
 
 Hemen incele 👉 https://atolyeelektronik.com/products/rc522-rfid-okuyucu-13-56-mhz
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

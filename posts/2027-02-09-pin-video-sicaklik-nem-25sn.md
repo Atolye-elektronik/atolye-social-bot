@@ -13,4 +13,6 @@ DHT11 sensör + 16x2 LCD + Arduino Uno: odanın sıcaklığı ve nemi anında ek
 
 Sipariş 👉 https://atolyeelektronik.com/products/sicaklik-nem-izleme-ekran-kiti-dht11-lcd-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #arduino #dht11 #sensor #kodlama #elektronik

@@ -13,4 +13,6 @@ Bu bizim kitimiz; atölyede kurup test ettik.
 
 Sipariş 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #robotik #arduino #robotkiti #engeldenkacanrobot #kodlama #stem

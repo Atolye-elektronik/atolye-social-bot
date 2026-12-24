@@ -13,4 +13,6 @@ Aynı kutudan iki proje: dönen radar ve akıllı çöp kutusu.
 
 Sipariş 👉 https://atolyeelektronik.com/products/radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-servo-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #radar #akillicopkutusu #servo #arduino #arduinoproje #kodlama

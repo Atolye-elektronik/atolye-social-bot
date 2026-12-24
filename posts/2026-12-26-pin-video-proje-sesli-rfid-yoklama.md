@@ -14,4 +14,6 @@ RC522 kartı tanır, LCD'de adı yazar, hoparlör "Hoş geldin" der; servo kapı
 
 Sipariş 👉 https://atolyeelektronik.com/products/sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #rfid #rc522 #dfplayer #mp3 #arduino #arduinoproje

@@ -13,4 +13,6 @@ HC-06 ile telefondan röleleri aç-kapat; her komutta hoparlör "Işık açıld�
 
 Sipariş 👉 https://atolyeelektronik.com/products/sesli-bluetooth-ev-otomasyonu-proje-kiti-hc-06-2-role-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #akilliev #bluetooth #dfplayer #mp3 #arduino #arduinoproje #Shorts

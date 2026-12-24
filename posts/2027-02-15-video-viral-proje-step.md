@@ -15,4 +15,6 @@ Kaçıncı saniyede bulduğunu yoruma yaz 👇
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #stepmotor #28byj48 #uln2003 #arduinoproje #elektronik #stem #atolyeelektronik #Shorts

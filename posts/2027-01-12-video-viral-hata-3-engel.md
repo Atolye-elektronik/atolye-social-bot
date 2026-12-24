@@ -15,4 +15,6 @@ Engelden kaçan robotun bütün kabloları ekranda. Kaçıncı saniyede bulduğu
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #engeldenkacanrobot #hcsr04 #robotik #arduinoproje #servo #kodlama #atolyeelektronik #Shorts

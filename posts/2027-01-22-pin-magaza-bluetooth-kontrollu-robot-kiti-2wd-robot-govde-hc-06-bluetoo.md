@@ -13,4 +13,6 @@ Elektronik ve hobi malzemelerinde ihtiyacın olan her şey tek adreste. Öne ç�
 
 Tüm ürünler 👉 https://atolyeelektronik.com/products/bluetooth-kontrollu-robot-kiti-2wd-robot-govde-hc-06-bluetooth-modulu
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronikmalzeme #hobielektronik #antalya

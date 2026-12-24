@@ -13,4 +13,6 @@ Sen olsan ilk hangi parçayı takardın? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 Engelden Kaçan Robot Kiti 👉 https://atolyeelektronik.com/products/arduino-2wd-servolu-engelden-kacan-robot-araba-kiti-3-7v-li-ion-sarjli-set
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotik #engeldenkacanrobot #robotkiti #3d #stem #kodlama #atolyeelektronik #Shorts

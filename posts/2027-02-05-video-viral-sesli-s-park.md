@@ -13,4 +13,6 @@ Sen olsan ne söyletirdin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli Park Sensörü Kiti 👉 https://atolyeelektronik.com/products/sesli-park-sensoru-proje-kiti-hc-sr04-dfplayer-hoparlor-arduino-uno
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #parksensoru #dfplayer #seslikit #hcsr04 #stem #3d #atolyeelektronik #Shorts

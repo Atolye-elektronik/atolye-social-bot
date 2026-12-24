@@ -13,4 +13,6 @@ Sınıfında olsa ne söylesin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli RFID Kartlı Geçiş ve Yoklama Kiti 👉 https://atolyeelektronik.com/products/sesli-rfid-kartli-gecis-ve-yoklama-proje-kiti-rc522-lcd-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #rfid #yoklama #dfplayer #seslikit #okul #3d #atolyeelektronik #Shorts

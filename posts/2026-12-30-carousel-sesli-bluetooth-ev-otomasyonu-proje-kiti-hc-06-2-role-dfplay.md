@@ -12,4 +12,6 @@ Akıllı ev sesli geri bildirim veriyor! Telefondan gönderilen her komutta "Lam
 
 Sipariş için 👉 https://atolyeelektronik.com/products/sesli-bluetooth-ev-otomasyonu-proje-kiti-hc-06-2-role-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

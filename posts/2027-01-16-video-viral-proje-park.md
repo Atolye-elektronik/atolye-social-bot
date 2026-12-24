@@ -15,4 +15,6 @@ Park sensörü kitinin bütün kabloları ekranda. Kaçıncı saniyede bulduğun
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #parksensoru #hcsr04 #arduinoproje #elektronik #kodlama #stem #atolyeelektronik #Shorts

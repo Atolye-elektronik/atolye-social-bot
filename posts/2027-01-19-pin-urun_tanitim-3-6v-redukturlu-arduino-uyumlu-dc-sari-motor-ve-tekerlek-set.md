@@ -11,4 +11,6 @@ Kendi yürüyen robotunu, engel tanıyan aracını veya Bluetooth kontrollü pro
 
 Hemen incele 👉 https://atolyeelektronik.com/products/3-6v-redukturlu-arduino-uyumlu-dc-sari-motor-ve-tekerlek-seti-4-adet-motor-teker
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

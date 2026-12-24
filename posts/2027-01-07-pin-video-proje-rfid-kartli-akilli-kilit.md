@@ -13,4 +13,6 @@ RC522 kartı tanır, servo kilidi açar; yetkisiz kartta kilit kapalı kalır. K
 
 Sipariş 👉 https://atolyeelektronik.com/products/rfid-kartli-akilli-kilit-sistemi-kiti-rc522-arduino-uno-servo-motor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #rfid #rc522 #akillikilit #arduino #arduinoproje #kodlama

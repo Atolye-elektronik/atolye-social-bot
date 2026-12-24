@@ -13,4 +13,6 @@ Doğru malzeme, işin yarısı. Hareket Algılayan Sesli Alarm Sistemi Kiti (PIR
 
 Tüm çeşitler 👉 https://atolyeelektronik.com/products/hareket-algilayan-alarm-sistemi-kiti-pir-role-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #makerturkiye #elektronikhobi #diy #tamir

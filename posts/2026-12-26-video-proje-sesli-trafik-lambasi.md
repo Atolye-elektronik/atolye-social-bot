@@ -13,4 +13,6 @@ Araç ve yaya ışıkları sırayla yanar; yeşilde hoparlör sesli yönlendirir
 
 Sipariş 👉 https://atolyeelektronik.com/products/sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-dfplayer-hoparlor
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #trafiklambasi #arduinonano #dfplayer #mp3 #arduino #arduinoproje #Shorts

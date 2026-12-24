@@ -11,4 +11,6 @@ Bir yıl yetecek tek kutu 📦
 
 Sipariş 👉 https://atolyeelektronik.com/products/arduino-ileri-seviye-kutulu-egitim-seti-88-parca
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #arduino #robotikkodlama #mikrodenetleyici #mesleklisesi #stem #arduinoseti #arduinorobot #elektronikset

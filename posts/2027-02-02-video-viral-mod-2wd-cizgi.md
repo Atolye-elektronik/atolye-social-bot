@@ -15,4 +15,6 @@ Kurmak kaç dakika sürer sence? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 2WD Çizgi İzleyen Robot Kiti 👉 https://atolyeelektronik.com/products/cizgi-izleyen-robot-araba-kiti-18650-pil-yuvali
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #cizgiizleyenrobot #robotkiti #3d #stem #kodlama #robotik #atolyeelektronik #Shorts

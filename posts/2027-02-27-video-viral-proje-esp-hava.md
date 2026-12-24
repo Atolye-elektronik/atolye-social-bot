@@ -15,4 +15,6 @@ Kaçıncı saniyede bulduğunu yoruma yaz 👇
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #esp32 #wifi #havaistasyonu #dht11 #iot #elektronik #stem #atolyeelektronik #Shorts

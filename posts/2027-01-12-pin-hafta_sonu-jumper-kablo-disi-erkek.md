@@ -13,4 +13,6 @@ Jumper Kablo Esnek ve Ayrılabilir Yapı: 40 adet kablo birbirine bitişik şeri
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/jumper-kablo-disi-erkek
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

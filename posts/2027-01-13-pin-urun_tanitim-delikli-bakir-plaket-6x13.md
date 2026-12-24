@@ -11,4 +11,6 @@ Tasarladığınız devreleri kalıcı ve taşınabilir hale getirmeniz için ide
 
 Hemen incele 👉 https://atolyeelektronik.com/products/delikli-bakir-plaket-6x13
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

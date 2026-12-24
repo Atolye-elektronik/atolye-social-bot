@@ -11,4 +11,6 @@ Gerilim, akım, direnç, süreklilik — buzzerlı olduğu için kopuk devreyi e
 
 Sipariş 👉 https://atolyeelektronik.com/products/dijital-multimetre-dt830d
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #multimetre #elektrikelektronik #atolye #mesleklisesi #olcme #dijitalmultimetre #elektronikolcum

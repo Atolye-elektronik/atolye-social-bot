@@ -13,4 +13,6 @@ Elinin altında Bluetooth Kontrollü Robot Kiti - 18650 Pil Yuvalı Tam Set (Ard
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/bluetooth-kontrollu-robot-kiti-3-7v-li-ion-sarjli-tam-set-arduino-motor-surucu-dahil
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

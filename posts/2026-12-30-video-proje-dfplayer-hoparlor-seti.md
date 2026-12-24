@@ -13,4 +13,6 @@ DFPlayer Mini MP3 çalar + 3W hoparlör: Arduino projene iki kabloyla ses ekle. 
 
 Sipariş 👉 https://atolyeelektronik.com/products/dfplayer-mini-mp3-modulu-hoparlor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #mp3 #hoparlor #dfplayer #mp3 #arduino #arduinoproje #Shorts

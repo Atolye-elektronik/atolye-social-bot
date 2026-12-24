@@ -13,4 +13,6 @@ Tekli de var, sınıf paketi de.
 
 Sipariş 👉 https://atolyeelektronik.com/products/temrin-defteri
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #temrindefteri #mesleklisesi #atolye #okuladonus #elektrikelektronik #temrindefteriotomasyon #stajdefteri

@@ -13,4 +13,6 @@ Kırmızı, sarı, yeşil LED, buton ve buzzer ile gerçek bir kavşak.
 
 Sipariş 👉 https://atolyeelektronik.com/products/trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-led-buton-buzzer-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #trafiklambasi #arduinonano #led #arduino #arduinoproje #kodlama

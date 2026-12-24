@@ -15,4 +15,6 @@ Sen ilk hangi modu denerdin? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 2WD 3'ü 1 Arada Robot Kiti 👉 https://atolyeelektronik.com/products/3u-1-arada-cok-fonksiyonlu-robot-araba-kiti-3-7v-li-ion-sarjli-set-bluetooth-ir-kumanda-engelden-kacan
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotkiti #3u1arada #bluetooth #irkumanda #engeldenkacan #3d #stem #atolyeelektronik #Shorts

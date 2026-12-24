@@ -11,4 +11,6 @@ Arduino setleriniz, devre kartlarınız ve atölye ekipmanlarınız için tasarl
 
 Detaylar ve sipariş 👉 https://atolyeelektronik.com/products/renkli-cok-amacli-malzeme-kutusu-26-5-x-17-5-x-8
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

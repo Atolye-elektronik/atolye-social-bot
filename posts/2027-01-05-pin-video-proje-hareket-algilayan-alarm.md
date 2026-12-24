@@ -13,4 +13,6 @@ PIR sensör hareketi algılar, röle ve buzzer anında devreye girer. Kurulumu b
 
 Sipariş 👉 https://atolyeelektronik.com/products/hareket-algilayan-alarm-sistemi-kiti-pir-role-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #pir #hareketsensoru #alarm #arduino #arduinoproje #kodlama

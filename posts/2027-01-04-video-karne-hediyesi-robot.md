@@ -12,4 +12,6 @@ Bu yıl ekran yerine kendi robotunu yapsın. Engelden kaçan robot kitinde şasi
 
 Robot kitleri 👉 https://atolyeelektronik.com/collections/robot-araba-kitleri
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #karnehediyesi #robotkiti #arduino #kodlama #stem #robotik #ortaokul #lise #eğiticihediye #atolyeelektronik #Shorts

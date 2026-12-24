@@ -13,4 +13,6 @@ HC-SR04, ses dalgalarını kullanarak engelleri tespit etmenizi ve 2 cm ile 400 
 
 Tüm çeşitler 👉 https://atolyeelektronik.com/products/hc-sr04-ultrasonik-mesafe-sensoru-arduino-uyumlu-temassiz-olcum-modulu
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #makerturkiye #elektronikhobi #diy #tamir

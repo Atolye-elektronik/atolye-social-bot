@@ -12,4 +12,6 @@ Projelerinize ses katın! DFPlayer Mini MP3 modülü, 3W 8Ω hoparlör ve bağla
 
 Sipariş için 👉 https://atolyeelektronik.com/products/dfplayer-mini-mp3-modulu-hoparlor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #arduino #maker #hobi #antalya

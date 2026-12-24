@@ -13,4 +13,6 @@ Sen olsan saat başı ne söyletirdin? Yoruma yaz 👇
 📐 Şema, kod ve ses dosyaları kitin içinde, kutudaki karekodda.
 🛒 Sesli Dijital Saat & Takvim Kiti 👉 https://atolyeelektronik.com/products/sesli-dijital-saat-takvim-kiti-ds1302-lcd-dfplayer-hoparlor-arduino
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #ds1302 #dijitalsaat #dfplayer #seslikit #stem #3d #atolyeelektronik #Shorts

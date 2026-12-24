@@ -13,4 +13,6 @@ Ultrasonik sensör mesafeyi ölçer, buzzer yaklaştıkça hızlanır. Cevabı b
 
 Sipariş 👉 https://atolyeelektronik.com/products/park-sensoru-proje-kiti-hc-sr04-buzzer-led-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #parksensoru #hcsr04 #arduino #arduinoproje #kodlama #stem

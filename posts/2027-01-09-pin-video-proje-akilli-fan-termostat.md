@@ -13,4 +13,6 @@ DHT11 sıcaklığı ölçer, LCD gösterir, röle fanı açar. Gerçek bir termo
 
 Sipariş 👉 https://atolyeelektronik.com/products/akilli-fan-termostat-proje-kiti-dht11-lcd-role-motor-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #termostat #dht11 #lcd #role #arduino #arduinoproje

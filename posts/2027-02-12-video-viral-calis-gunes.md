@@ -13,4 +13,6 @@ Sen bunu evde nerede kullanırdın? Yoruma yaz 👇
 📐 Şema ve hazır kod kitin içinde, kutudaki karekodda.
 🛒 Güneş Takip Sistemi Kiti 👉 https://atolyeelektronik.com/products/gunes-takip-sistemi-proje-kiti-4-ldr-2-sg90-servo-arduino-uno-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #gunestakip #gunespaneli #ldr #servo #stem #3d #robotik #atolyeelektronik #Shorts

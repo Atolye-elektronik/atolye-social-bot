@@ -11,4 +11,6 @@ Elektronik ve yazılım dünyasında projelerini bir üst seviyeye taşımak ist
 
 Detaylar ve sipariş 👉 https://atolyeelektronik.com/products/akilli-proje-ve-sensor-modulleri-seti-10-parca
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

@@ -13,4 +13,6 @@ Ortamdaki canlıların yaydığı kızılötesi dalgaları algılayarak hareket 
 
 Malzeme listesi mağazamızda 👉 https://atolyeelektronik.com/products/hc-sr501-ayarlanabilir-hareket-sensoru
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #haftasonuprojesi #maker #arduino #diy

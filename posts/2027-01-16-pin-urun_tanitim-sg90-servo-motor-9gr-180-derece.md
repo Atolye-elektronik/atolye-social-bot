@@ -11,4 +11,6 @@ Robotik ve hobi projelerinin en popüler hareket mekanizması olan SG90 Mikro Se
 
 Detaylar ve sipariş 👉 https://atolyeelektronik.com/products/sg90-servo-motor-9gr-180-derece
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

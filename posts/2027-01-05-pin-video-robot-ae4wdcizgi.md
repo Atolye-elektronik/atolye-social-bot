@@ -13,4 +13,6 @@ link: https://atolyeelektronik.com/products/4wd-cizgi-izleyen-robot-araba-kiti-1
 
 Sipariş 👉 https://atolyeelektronik.com/products/4wd-cizgi-izleyen-robot-araba-kiti-18650-pil-yuvali-arduino-motor-surucu-4-kanal-sensor-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #cizgiizleyenrobot #robotik #arduino #robotkiti #4wd #kodlama

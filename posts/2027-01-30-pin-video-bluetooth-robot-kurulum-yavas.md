@@ -20,4 +20,6 @@ Bağlantılar şema üzerinde tek tek çizilerek gösteriliyor. Videoda 18650 pi
 Hazır kod ve yazılı anlatım: https://atolyeelektronik.com/blogs/haberler/bluetooth-ile-kontrol-edilen-robot-nasil-yapilir
 Robot kiti: https://atolyeelektronik.com/products/bluetooth-kontrollu-robot-kiti-3-7v-li-ion-sarjli-tam-set-arduino-motor-surucu-dahil
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotik #robotaraba #kodlama #atolyeelektronik

@@ -13,4 +13,6 @@ HC-SR04 sağa sola bakar, en açık yöne döner.
 
 Sipariş 👉 https://atolyeelektronik.com/products/4wd-servolu-engelden-kacan-robot-araba-kiti-18650-pil-yuvali-arduino-hc-sr04-sg90-jumper-kablo-hediyeli
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #engeldenkacanrobot #robotik #arduino #robotkiti #4wd #kodlama

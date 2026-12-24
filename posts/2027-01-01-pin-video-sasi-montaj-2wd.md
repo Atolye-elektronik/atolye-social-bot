@@ -19,4 +19,6 @@ Yerleşim tamamen sana kalmış: hazır delikleri kullan, matkabın varsa yeni d
 
 Satın almak için profildeki ve hikayedeki linke tıkla 👉 https://atolyeelektronik.com/products/2wd-robot-araba-kiti-demonte-robotik-govde
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #robotik #robotaraba #robotkiti #mesleklisesi #atolyeelektronik

@@ -13,4 +13,6 @@ Projene ilk ne söyletirdin? Yoruma yaz 👇
 📐 Şema, kod ve örnek ses dosyaları hazır, kutudaki karekodda.
 🛒 DFPlayer Mini MP3 + Hoparlör Seti 👉 https://atolyeelektronik.com/products/dfplayer-mini-mp3-modulu-hoparlor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dfplayer #mp3 #hoparlor #seslikit #stem #3d #elektronik #atolyeelektronik #Shorts

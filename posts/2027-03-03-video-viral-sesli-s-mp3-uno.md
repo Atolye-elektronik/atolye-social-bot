@@ -13,4 +13,6 @@ Sen olsan ne söyletirdin? Yoruma yaz 👇
 📐 Şema, kod ve örnek ses dosyaları hazır, kutudaki karekodda.
 🛒 Arduino Uno + DFPlayer MP3 Seti 👉 https://atolyeelektronik.com/products/arduino-uno-dfplayer-mini-mp3-hoparlor-seti
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #dfplayer #mp3 #hoparlor #seslikit #stem #3d #kodlama #atolyeelektronik #Shorts

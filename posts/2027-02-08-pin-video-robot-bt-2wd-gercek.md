@@ -13,4 +13,6 @@ Telefonu aç, Bluetooth'a bağlan, robotu sür. 📱🤖
 
 Sipariş 👉 https://atolyeelektronik.com/products/bluetooth-kontrollu-robot-kiti-3-7v-li-ion-sarjli-tam-set-arduino-motor-surucu-dahil
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #robotik #arduino #bluetooth #robotkiti #kodlama #stem

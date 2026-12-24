@@ -11,4 +11,6 @@ Projelerinizdeki verileri anlık olarak takip etmenin en şık yolu! 16 sütun v
 
 Hemen incele 👉 https://atolyeelektronik.com/products/16x2-lcd-ekran-i2c-modullu-mavi-arduino-uyumlu-1
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronik #maker #hobi #antalya

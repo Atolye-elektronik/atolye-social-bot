@@ -15,4 +15,6 @@ Bluetooth robotun bütün bağlantıları ekranda. Cevap videonun ortasında; ka
 
 Her hafta yeni bulmaca için takip et.
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #arduino #bluetoothrobot #hc06 #robotik #arduinoproje #l298n #kodlama #atolyeelektronik #Shorts

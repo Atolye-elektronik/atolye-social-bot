@@ -13,4 +13,6 @@ Arduino ve diğer mikrodenetleyicilerle yüksek voltajlı cihazları (Lamba, mot
 
 Tüm ürünler 👉 https://atolyeelektronik.com/products/tek-kanalli-5v-role-modulu
 
+🎁 İlk siparişe %5 indirim: sepette ATOLYE5 kodunu yaz.
+
 #atolyeelektronik #elektronikmalzeme #hobielektronik #antalya
