@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads]
+platforms: [instagram, facebook, threads, pinterest_studio]
 media: [posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/01-kapak.jpg, posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/02-urun.jpg, posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/03-urun.jpg, posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/04-urun.jpg, posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/05-urun.jpg, posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/06-urun.jpg, posts/media/carousel/2026-12-28-carousel-sesli-radar-ve-akilli-cop-kutusu-proje-kiti-hc-sr04-sg90-dfp/07-kapanis.jpg]
 publish_at: 2026-12-28 19:10
 ---

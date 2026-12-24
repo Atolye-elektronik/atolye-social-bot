@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-seviye-4-robot.mp4
 publish_at: 2027-01-06 12:00
 youtube_title: 4 Robot 4 Seviye - Sen Hangisini Yaparsın? Arduino Robot Araba

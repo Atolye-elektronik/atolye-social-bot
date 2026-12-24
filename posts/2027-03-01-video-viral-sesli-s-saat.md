@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-saat.mp4
 publish_at: 2027-03-01 12:00
 youtube_title: Bu Saat Konuşuyor! Saat Başı Sesli Anons (3D)

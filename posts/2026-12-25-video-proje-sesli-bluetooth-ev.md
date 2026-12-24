@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, tiktok_studio, youtube]
+platforms: [instagram, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/sesli-bluetooth-ev.mp4
 publish_at: 2026-12-25 12:00
 youtube_title: Sesli Bluetooth Ev Otomasyonu - Arduino

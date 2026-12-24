@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-radar.mp4
 publish_at: 2027-02-25 12:00
 youtube_title: Bu Çöp Kutusu Konuşuyor! Sesli Akıllı Çöp Kutusu (3D)

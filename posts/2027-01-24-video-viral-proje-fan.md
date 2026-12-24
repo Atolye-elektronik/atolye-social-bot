@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-proje-fan.mp4
 publish_at: 2027-01-24 12:00
 youtube_title: Bu Proje Neden Çalışmıyor? Eksik Kabloyu Bul - Akıllı Fan / Termostat

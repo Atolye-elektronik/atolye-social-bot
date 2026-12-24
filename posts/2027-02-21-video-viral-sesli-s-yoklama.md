@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-yoklama.mp4
 publish_at: 2027-02-21 12:00
 youtube_title: Bu Yoklama Sistemi Konuşuyor! Sesli RFID Yoklama (3D)

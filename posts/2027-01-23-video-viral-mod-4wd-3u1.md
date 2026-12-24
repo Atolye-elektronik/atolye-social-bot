@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-mod-4wd-3u1.mp4
 publish_at: 2027-01-23 12:00
 youtube_title: 4WD 3'ü 1 Arada Robot Ne Yapabiliyor? Tüm Modlar 3D Animasyon

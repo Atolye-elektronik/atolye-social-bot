@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-trafik.mp4
 publish_at: 2027-02-01 12:00
 youtube_title: Bu Trafik Lambası Konuşuyor! Sesli Yaya Butonu Projesi (3D)

@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, tiktok_studio, youtube]
+platforms: [instagram, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/sesli-dijital-saat.mp4
 publish_at: 2026-12-28 12:00
 youtube_title: Sesli Dijital Saat - Arduino DS1302

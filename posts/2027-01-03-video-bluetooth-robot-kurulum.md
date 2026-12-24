@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/bluetooth-robot-kurulum.mp4
 publish_at: 2027-01-03 12:00
 youtube_title: Bluetooth Kontrollü Robot Kurulumu - Şema Çizimi + Kod

@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/dijital-saat-kurulum.mp4
 publish_at: 2027-01-07 12:00
 youtube_title: Arduino ile Dijital Saat ve Takvim Nasıl Yapılır? Şema + Kod

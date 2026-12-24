@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads]
+platforms: [instagram, facebook, threads, pinterest_studio]
 media: [posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/01-kapak.jpg, posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/02-urun.jpg, posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/03-urun.jpg, posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/04-urun.jpg, posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/05-urun.jpg, posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/06-urun.jpg, posts/media/carousel/2026-12-31-carousel-sesli-trafik-lambasi-ve-yaya-butonu-proje-kiti-arduino-nano-/07-kapanis.jpg]
 publish_at: 2026-12-31 19:10
 ---

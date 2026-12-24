@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/karne-hediyesi-robot.mp4
 publish_at: 2027-01-04 12:00
 youtube_title: Karne Hediyesi - Engelden Kaçan Robot Kurulumu

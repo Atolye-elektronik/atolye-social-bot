@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-proje-step.mp4
 publish_at: 2027-02-15 12:00
 youtube_title: Bu Proje Neden Çalışmıyor? Eksik Kabloyu Bul - Step Motor

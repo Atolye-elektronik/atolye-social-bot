@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-mp3.mp4
 publish_at: 2027-03-07 12:00
 youtube_title: Projene Ses Ekle! DFPlayer Mini + Hoparlör (3D)

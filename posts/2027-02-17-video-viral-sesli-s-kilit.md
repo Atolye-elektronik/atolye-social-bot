@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-kilit.mp4
 publish_at: 2027-02-17 12:00
 youtube_title: Bu Kapı Konuşuyor! Sesli RFID Akıllı Kilit (3D)

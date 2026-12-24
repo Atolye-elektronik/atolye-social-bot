@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, tiktok_studio, youtube]
+platforms: [instagram, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/sesli-trafik-lambasi.mp4
 publish_at: 2026-12-26 12:00
 youtube_title: Sesli Trafik Lambasi - Arduino Nano

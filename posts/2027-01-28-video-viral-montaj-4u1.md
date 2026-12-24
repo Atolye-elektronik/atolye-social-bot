@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-montaj-4u1.mp4
 publish_at: 2027-01-28 12:00
 youtube_title: 4WD 4'ü 1 Arada Robot Parça Parça Nasıl Toplanır? (3D Montaj)

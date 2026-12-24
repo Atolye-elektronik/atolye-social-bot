@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-hata-4-ir.mp4
 publish_at: 2027-01-14 12:00
 youtube_title: Bu Robot Neden Çalışmıyor? Eksik Kabloyu Bul #4 - IR Kumandalı Robot

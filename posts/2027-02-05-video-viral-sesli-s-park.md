@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-sesli-s-park.mp4
 publish_at: 2027-02-05 12:00
 youtube_title: Bu Park Sensörü Konuşuyor! "Dur, Çok Yakın" (3D Animasyon)

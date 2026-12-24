@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-mod-2wd-bt.mp4
 publish_at: 2027-01-29 12:00
 youtube_title: 2WD Bluetooth Kontrollü Robot Nasıl Çalışır? 3D Animasyon + Kablolama

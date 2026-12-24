@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, tiktok_studio, youtube]
+platforms: [instagram, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/dfplayer-hoparlor-seti.mp4
 publish_at: 2026-12-30 12:00
 youtube_title: DFPlayer Mini MP3 + Hoparlor - Arduino

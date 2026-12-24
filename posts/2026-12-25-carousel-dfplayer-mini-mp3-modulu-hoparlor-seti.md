@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads]
+platforms: [instagram, facebook, threads, pinterest_studio]
 media: [posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/01-kapak.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/02-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/03-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/04-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/05-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/06-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/07-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/08-urun.jpg, posts/media/carousel/2026-12-25-carousel-dfplayer-mini-mp3-modulu-hoparlor-seti/09-kapanis.jpg]
 publish_at: 2026-12-25 19:10
 ---

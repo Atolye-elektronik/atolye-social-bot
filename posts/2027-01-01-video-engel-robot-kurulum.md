@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, facebook, threads, tiktok_studio, youtube]
+platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/engel-robot-kurulum.mp4
 publish_at: 2027-01-01 12:00
 youtube_title: Engelden Kaçan Robot Kurulumu - Şema Çizimi + Kod

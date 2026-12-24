@@ -1,5 +1,5 @@
 ---
-platforms: [instagram, tiktok_studio, youtube]
+platforms: [instagram, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/dfplayer-uno-seti.mp4
 publish_at: 2026-12-31 12:00
 youtube_title: Arduino ile MP3 Calma - DFPlayer Seti
