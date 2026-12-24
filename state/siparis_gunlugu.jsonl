@@ -1716,3 +1716,4 @@
 {"an": "2026-12-24T10:42", "kanal": "hepsiburada", "no": "4403528747", "kod": "AEPOT10K-6", "adet": 1, "dusum": {"AEPOT10K": 6}, "kuru": false}
 {"an": "2026-12-24T14:13", "kanal": "hepsiburada", "no": "4447742023", "kod": "AEESP4WD-LI", "adet": 1, "dusum": {"AET4WDRBT": 1, "AEPY18650": 1, "AEESP32-30": 1, "AEL298N": 1, "AEHCSR04": 1, "AESG90": 1, "AEDIR330": 3, "AEBBKUCUK": 1, "AEJK2040DD": 1, "AEJK2040DE": 1}, "kuru": false}
 {"an": "2026-12-24T14:42", "kanal": "idefix", "no": "IDE6b2d247b26504", "kod": "AETCS18P", "adet": 1, "dusum": {"AETC162": 1, "AEYNKSK160": 1, "AEPNS180": 1, "AEKB1602": 1, "AE5X100DT": 1, "AE5X100YT": 1, "AEKNTKLM": 1, "AES400IGG": 1}, "kuru": false}
+{"an": "2026-12-24T15:12", "kanal": "hepsiburada", "no": "4544484121", "kod": "AEPY18650", "adet": 2, "dusum": {"AEPY18650": 2}, "kuru": false}
