@@ -51,9 +51,67 @@ def gorsel_hikaye(kaynak: str | pathlib.Path, hedef: str | pathlib.Path | None =
     return hedef
 
 
+HIKAYE_MAX_SN = 59.0      # Instagram video hikaye siniri 60 sn
+ON_IZLEME_SN = 20.0       # uzun videoda hikayeye giden bas kisim
+DEVAMI_SN = 4.0           # sona eklenen "Tamami Reels'te" karti
+
+
+def _sure(p: pathlib.Path) -> float:
+    o = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                        "-of", "csv=p=0", str(p)], capture_output=True, text=True, timeout=60)
+    return float(o.stdout.strip() or 0)
+
+
+def _devami_karti(hedef: pathlib.Path) -> pathlib.Path:
+    """Yari saydam alt bant: 'Tamamı Reels'te ▶ profile dokun'."""
+    from PIL import ImageDraw, ImageFont
+    kok = pathlib.Path(__file__).resolve().parent.parent / "assets" / "fonts"
+    try:
+        f1 = ImageFont.truetype(str(kok / "Montserrat-ExtraBold.ttf"), 76)
+        f2 = ImageFont.truetype(str(kok / "Montserrat-SemiBold.ttf"), 46)
+    except OSError:
+        f1 = f2 = ImageFont.load_default()
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((70, 1330, W - 70, 1640), 48, fill=(11, 20, 32, 225), outline=(255, 196, 0, 255), width=6)
+    for txt, font, y, renk in (("Tamamı Reels'te", f1, 1410, (255, 196, 0, 255)),
+                               ("Devamı için profile dokun", f2, 1545, (255, 255, 255, 255))):
+        w = d.textlength(txt, font=font)
+        d.text(((W - w) / 2, y), txt, font=font, fill=renk, anchor="lm")
+    img.save(hedef)
+    return hedef
+
+
+def uzun_video_hikaye(kaynak: pathlib.Path, hedef: pathlib.Path) -> pathlib.Path:
+    """60 sn'yi asan videonun ilk ON_IZLEME_SN saniyesi + son DEVAMI_SN sn'de
+    'Tamamı Reels'te' karti. 25.12.2026: 63 sn'lik Reels'in hikayesi API'de
+    'Fatal' ile dustu; kullanici 'en azindan basini at, devami Reels'te' dedi."""
+    kart = hedef.with_suffix(".kart.png")
+    _devami_karti(kart)
+    t0 = ON_IZLEME_SN - DEVAMI_SN
+    fc = ("[0:v]scale=%d:%d:force_original_aspect_ratio=decrease,pad=%d:%d:(ow-iw)/2:(oh-ih)/2:color=0x0B1420,"
+          "setsar=1[v];[v][1:v]overlay=0:0:enable='gte(t,%.2f)'[o];[0:a]afade=t=out:st=%.2f:d=1.5[a]"
+          % (W, H, W, H, t0, ON_IZLEME_SN - 1.5))
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-t", "%.2f" % ON_IZLEME_SN, "-i", str(kaynak),
+                        "-loop", "1", "-t", "%.2f" % ON_IZLEME_SN, "-i", str(kart),
+                        "-filter_complex", fc, "-map", "[o]", "-map", "[a]",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(hedef)],
+                       capture_output=True, text=True, timeout=900)
+    kart.unlink(missing_ok=True)
+    if r.returncode != 0:
+        print("  ! uzun video hikaye:", r.stderr[-300:])
+    return hedef if r.returncode == 0 and hedef.exists() else kaynak
+
+
 def video_hikaye(kaynak: str | pathlib.Path, hedef: str | pathlib.Path | None = None) -> pathlib.Path:
     kaynak = pathlib.Path(kaynak)
     hedef = pathlib.Path(hedef) if hedef else hikaye_yolu(kaynak)
+    try:
+        if _sure(kaynak) > HIKAYE_MAX_SN:
+            return uzun_video_hikaye(kaynak, hedef)
+    except Exception:
+        pass
     try:
         o = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
                             "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(kaynak)],
@@ -120,6 +178,42 @@ def eksikleri_uret(kok: str | pathlib.Path = "posts/media") -> int:
                 n += 1
         except Exception as e:
             print("  ! %s: %s" % (p.name, str(e)[:80]))
+    n += _uzun_videolar(kok)
+    return n
+
+
+def _uzun_videolar(kok: pathlib.Path) -> int:
+    """Instagram'a gidecek, 60 sn'yi asan videolarin kisa hikaye surumu.
+    Runner'da uretilip depoya itilir (raw URL 404 olmasin). Yalniz son 1 gun /
+    onumuzdeki 2 gunun postlari taranir; tum arsivi bastan uretmeyiz."""
+    import datetime as _dt
+    import re
+    posts = kok.parent
+    bugun = _dt.date.today()
+    n = 0
+    for md in sorted(posts.glob("*.md")):
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", md.name)
+        if not m:
+            continue
+        try:
+            fark = (_dt.date.fromisoformat(m.group(1)) - bugun).days
+        except ValueError:
+            continue
+        if not -1 <= fark <= 2:
+            continue
+        metin = md.read_text(encoding="utf-8", errors="ignore")
+        if "instagram" not in metin:
+            continue
+        for yol in re.findall(r"media[/\\][^\s\"'\],]+?\.(?:mp4|mov|m4v)", metin):
+            p = posts / yol.replace("\\", "/")
+            if not p.exists() or EK in p.stem or hikaye_yolu(p).exists():
+                continue
+            try:
+                if _sure(p) > HIKAYE_MAX_SN and uzun_video_hikaye(p, hikaye_yolu(p)) != p:
+                    n += 1
+                    print("  + uzun video hikaye:", hikaye_yolu(p).name)
+            except Exception as e:
+                print("  ! %s: %s" % (p.name, str(e)[:80]))
     return n
 
 
