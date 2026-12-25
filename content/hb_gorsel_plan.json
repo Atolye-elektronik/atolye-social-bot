@@ -289,5 +289,25 @@
    "posts/media/urun-foto/hb-22aralik/AE4WDIRRAK-LI-4.jpg",
    "posts/media/sema/py/ir-robot-4wd-py.jpg"
   ]
+ },
+ "HBCV0000TOL15J": {
+  "stokKodu": "AEHSPS-SES",
+  "gorseller": [
+   "posts/media/urun-foto/sesli/AEHSPS-SES-kapak.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/sesli-pir-alarm-kiti.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-ust-3x2_e0041e61-01e6-44ef-a90d-ba74b0489cfd.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-pinout-3x2.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-hoparlor-arka-3x2_2a0b0509-5a42-4235-9722-88967f2308f2.jpg"
+  ]
+ },
+ "HBCV0000TOKP65": {
+  "stokKodu": "AERTCPS-SES",
+  "gorseller": [
+   "posts/media/urun-foto/sesli/AERTCPS-SES-kapak.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/sesli-rtc-saat-kiti.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-ust-3x2_7f086169-46bf-4945-82ce-79a3f91c7878.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-pinout-3x2.jpg",
+   "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-hoparlor-arka-3x2_465aee36-3a12-46ee-8d83-c342a24bd56d.jpg"
+  ]
  }
 }
