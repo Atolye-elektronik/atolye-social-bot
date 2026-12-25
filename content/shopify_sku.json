@@ -1397,6 +1397,34 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AEMIFAREKART": {
+   "variant": 69777441685733,
+   "item": 71792344826085,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DKABUKUGUR": {
+   "variant": 69777442373861,
+   "item": 71792346104037,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DKABUKSES": {
+   "variant": 69778157633765,
+   "item": 71793062412517,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DKABUKBEKCI": {
+   "variant": 69778157699301,
+   "item": 71793062478053,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {
