@@ -1376,6 +1376,27 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AEKARTKOD-LI": {
+   "variant": 69775141339365,
+   "item": 71790037172453,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEESPSES-LI": {
+   "variant": 69775189246181,
+   "item": 71790077051109,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEESPBEKCI-LI": {
+   "variant": 69775246557413,
+   "item": 71790142488805,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {

@@ -1,5 +1,5 @@
 {
- "_aciklama": "Sanal set receteleri (05.09.2026, urun aciklamalarindaki kutu iceriklerinden birebir). Stok yalnizca parcalarda tutulur; set stogu = min(parca_stok // adet). Ic ice set desteklenir (bir setin parcasi baska bir set olabilir). 'yeni_parcalar': Shopify'da henuz urun karti olmayan, sadece stok takibi icin acilacak parcalar. 05.09 duzeltme: AET2WDRBT poset tek kalem; AEENDELK paket tek kalem, AEENDELKSET = kutu + 3 jumper + breadboard + paket (ayri kalemler). 06.12.2026: SESLI kitler <taban>-SES = taban kit + DFPlayer + 3W 8 ohm hoparlor (+1k direnc takipsiz; breadboardsuz kitlere AEBBKUCUK); AEDFPUNOSET = UNO + DFPlayer + hoparlor + kucuk breadboard + E-E jumper. 06.12: robot kitleri mini breadboard (AEBBKUCUK, Turnafor 'MİNİ BREADBOARD' @7-8) kullanır; AEBB170P = Turnafor 'BREADBOARD ORTA' (hazır proje kitleri), AEBB830P = büyük (Arduino setleri) — kullanıcı teyidi. 06.12: sesli kitler ve AEDFPUNOSET'te DFPlayer için ORTA breadboard (AEBB170P) — kullanıcı kararı. 21.12: AETRAFIKPS ve AETRAFIKPS-SES kutusuna 10 adet disi-erkek jumper da konur (40'li AEJK2040DE paketinden ayrilir; stoktan OTOMATIK DUSMEZ, 4 kitte 1 paket elle dusulur). 22.12.2026: MEB-11 setleri AEEE11ILERI/AEEE11TEMEL/AEMK11ILERI/AEMK11TEMEL hazir set olarak TEK KALEM (parca_olarak_kalan_setler); mevcut parca stogundan dusmez; icerik kaydi 'uretim_paketleri'. 25.12.2026: AEHSPS-SES ve AERTCPS-SES kutusuna erkek-erkek jumper (AEJK2040) eklendi (DFPlayer breadboard'da Arduino'ya baglanabilsin; kullanici karari).",
+ "_aciklama": "Sanal set receteleri (05.09.2026, urun aciklamalarindaki kutu iceriklerinden birebir). Stok yalnizca parcalarda tutulur; set stogu = min(parca_stok // adet). Ic ice set desteklenir (bir setin parcasi baska bir set olabilir). 'yeni_parcalar': Shopify'da henuz urun karti olmayan, sadece stok takibi icin acilacak parcalar. 05.09 duzeltme: AET2WDRBT poset tek kalem; AEENDELK paket tek kalem, AEENDELKSET = kutu + 3 jumper + breadboard + paket (ayri kalemler). 06.12.2026: SESLI kitler <taban>-SES = taban kit + DFPlayer + 3W 8 ohm hoparlor (+1k direnc takipsiz; breadboardsuz kitlere AEBBKUCUK); AEDFPUNOSET = UNO + DFPlayer + hoparlor + kucuk breadboard + E-E jumper. 06.12: robot kitleri mini breadboard (AEBBKUCUK, Turnafor 'MİNİ BREADBOARD' @7-8) kullanır; AEBB170P = Turnafor 'BREADBOARD ORTA' (hazır proje kitleri), AEBB830P = büyük (Arduino setleri) — kullanıcı teyidi. 06.12: sesli kitler ve AEDFPUNOSET'te DFPlayer için ORTA breadboard (AEBB170P) — kullanıcı kararı. 21.12: AETRAFIKPS ve AETRAFIKPS-SES kutusuna 10 adet disi-erkek jumper da konur (40'li AEJK2040DE paketinden ayrilir; stoktan OTOMATIK DUSMEZ, 4 kitte 1 paket elle dusulur). 22.12.2026: MEB-11 setleri AEEE11ILERI/AEEE11TEMEL/AEMK11ILERI/AEMK11TEMEL hazir set olarak TEK KALEM (parca_olarak_kalan_setler); mevcut parca stogundan dusmez; icerik kaydi 'uretim_paketleri'. 25.12.2026: AEHSPS-SES ve AERTCPS-SES kutusuna erkek-erkek jumper (AEJK2040) eklendi (DFPlayer breadboard'da Arduino'ya baglanabilsin; kullanici karari). 25.12.2026: yeni robotlar AEKARTKOD-LI (kartla kodlama; 3 RC522 seti = 1 okuyucu + 6 kart), AEESPSES-LI (ESP32 sesli komut + LCD + MP3 + LM2596), AEESPBEKCI-LI (ESP32 + PIR + buzzer).",
  "yeni_parcalar": {
   "AELED5K": "LED 5mm Kirmizi",
   "AELED5M": "LED 5mm Mavi",
@@ -2534,6 +2534,72 @@
    ],
    [
     "AEJK2040DE",
+    1
+   ]
+  ],
+  "AEKARTKOD-LI": [
+   [
+    "AET2WDRBT-LI",
+    1
+   ],
+   [
+    "AEUNOR3",
+    1
+   ],
+   [
+    "AEL298N",
+    1
+   ],
+   [
+    "AERC522RFID",
+    3
+   ],
+   [
+    "AEBZZR5V",
+    1
+   ],
+   [
+    "AEJK2040DE",
+    1
+   ],
+   [
+    "AEJK2040",
+    1
+   ]
+  ],
+  "AEESPSES-LI": [
+   [
+    "AEESP2WD-LI",
+    1
+   ],
+   [
+    "AEDFPSET",
+    1
+   ],
+   [
+    "AE16X2LCD",
+    1
+   ],
+   [
+    "AELM2596",
+    1
+   ],
+   [
+    "AEJK2040DE",
+    1
+   ]
+  ],
+  "AEESPBEKCI-LI": [
+   [
+    "AEESP2WD-LI",
+    1
+   ],
+   [
+    "AEHCSR501",
+    1
+   ],
+   [
+    "AEBZZR5V",
     1
    ]
   ]
