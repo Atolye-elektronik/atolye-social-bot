@@ -130,6 +130,266 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b2ed066-2563-c0ee-eb4d-b8c206060606",
+      "status": "Open",
+      "customerId": "32f7e45c-62b9-45f8-a64c-1d7490105dba",
+      "orderDate": "2026-12-25T23:21:57",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955613782637",
+      "packageNumber": "5561378263",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "2621 sokak numara 19 kat2 OSMANGAZİ ESENYURT İstanbul",
+      "recipientName": "hamza bora",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "OSMANGAZİ",
+      "shippingTown": "ESENYURT",
+      "shippingCity": "İstanbul",
+      "email": "4268261449_5561378263@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "hamza bora",
+      "billingAddress": "2621 sokak numara 19 kat2 OSMANGAZİ ESENYURT İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "ESENYURT",
+      "billingDistrict": "OSMANGAZİ",
+      "billingPostalCode": "34518",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 680
+      },
+      "items": [
+        {
+          "lineItemId": "6b2ed065-c115-8a19-8bf2-5a5506060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 680
+          },
+          "vat": 113.33,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 680
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 144
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 120
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 120
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 800
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 800
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4268261449",
+          "orderDate": "2026-12-25T23:21:57",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Hamza Bora",
+      "estimatedArrivalDate": "2026-12-29T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b2ed457-c50b-9f76-fadd-c70406060606",
+      "status": "Open",
+      "customerId": "9fd4002b-4c0e-438a-b30c-ab26a4f14b19",
+      "orderDate": "2026-12-25T23:38:45",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955613828975",
+      "packageNumber": "5561382897",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Gençlik Ve Spor Bakanlığı Bartın Mehmet Rıfat Efendi Erkek Öğrenci Yurdu  SİREMİRÇAVUŞ MERKEZ Bartın",
+      "recipientName": "Talha Yiğit ALTIPARMAK",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SİREMİRÇAVUŞ",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Bartın",
+      "email": "4535103442_5561382897@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Talha Yiğit ALTIPARMAK",
+      "billingAddress": "denizkent çıkmaz sokak k blok kat 1 daire 1 no 4 HİSAR ARKASI KİLİMLİ Zonguldak",
+      "billingCity": "Zonguldak",
+      "billingTown": "KİLİMLİ",
+      "billingDistrict": "HİSAR ARKASI",
+      "billingPostalCode": "67500",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 679.99
+      },
+      "items": [
+        {
+          "lineItemId": "6b2ed456-6464-27d0-86a0-aa6d06060606",
+          "listingId": "b2f6f6d5-7a6a-43bf-9e74-1e1ac325a3c9",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV000071XAEU",
+          "merchantSku": "AEESP32TC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 679.99
+          },
+          "vat": 113.33,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 679.99
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 144
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 120.01
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 120.01
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 800
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 800
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "TLS Robotik ESP-WROOM-32 Geliştirme Kartı (CH340 - 30 Pin - Type-C) WiFi ve Bluetooth Bağlantısı Özellikli",
+          "orderNumber": "4535103442",
+          "orderDate": "2026-12-25T23:38:45",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "0171020232357",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000807538794.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Talha Yiğit ALTIPARMAK",
+      "estimatedArrivalDate": "2026-12-31T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
