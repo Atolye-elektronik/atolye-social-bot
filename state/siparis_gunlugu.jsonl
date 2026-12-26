@@ -1729,3 +1729,7 @@
 {"an": "2026-12-25T20:30", "kanal": "hepsiburada", "no": "4268261449", "kod": "AEESP32-30", "adet": 1, "dusum": {"AEESP32-30": 1}, "kuru": false}
 {"an": "2026-12-25T20:54", "kanal": "hepsiburada", "no": "4535103442", "kod": "AEESP32-30", "adet": 1, "dusum": {"AEESP32-30": 1}, "kuru": false}
 {"an": "2026-12-26T05:42", "kanal": "idefix", "no": "IDE6b2f4d48b1b50", "kod": "AECIZGIRBT", "adet": 1, "dusum": {"AET2WDRBT-P": 1, "AEBBKUCUK": 1, "AECIZGI4": 1, "AEUNOR3": 1, "AEL298N": 1, "AEJK2040DE": 1, "AEJK2040": 1}, "kuru": false}
+{"an": "2026-12-26T10:15", "kanal": "trendyol", "no": "11982880155", "kod": "AE9VPILSKT1", "adet": 3, "dusum": {"AE9VPILSKT1": 3}, "kuru": false}
+{"an": "2026-12-26T10:15", "kanal": "trendyol", "no": "11982825476", "kod": "AESTJDFTR", "adet": 1, "dusum": {"AESTJDFTR": 1}, "kuru": false}
+{"an": "2026-12-26T10:15", "kanal": "trendyol", "no": "11982823831", "kod": "AESTJDFTR", "adet": 1, "dusum": {"AESTJDFTR": 1}, "kuru": false}
+{"an": "2026-12-26T10:15", "kanal": "trendyol", "no": "11982749452", "kod": "AE4WD4IN1-LI", "adet": 1, "dusum": {"AET4WDRBT": 1, "AEPY18650": 1, "AEUNOR3": 1, "AEL298N": 1, "AEHC06BT": 1, "AEIRKMND": 1, "AEHCSR04": 1, "AESG90": 1, "AEJK2040DE": 1, "AEJK2040": 1, "AECIZGI4": 1, "AEBBKUCUK": 1}, "kuru": false}
