@@ -62,8 +62,32 @@ def gonder(skular):
         durum(t)
 
 
+def oku(skular):
+    """merchantSku listesi: hbSku + Image1..10 + aciklamada 'tutucu' var mi (JSON satiri)."""
+    istenen, sayfa = set(skular), 0
+    while True:
+        r = requests.get("https://mpop.hepsiburada.com/product/api/products/all-products-of-merchant/%s" % MID,
+                         params={"page": sayfa, "size": 100}, headers=H, auth=AUTH, timeout=60)
+        d = r.json(); L = d.get("data") if isinstance(d, dict) else d
+        if not L:
+            break
+        for p in L:
+            b = p.get("baseAttributes") or []
+            a = {x.get("name"): x.get("value") for x in b} if isinstance(b, list) else dict(b)
+            ms = a.get("merchantSku") or p.get("merchantSku")
+            if ms in istenen:
+                img = [a.get("Image%d" % i) for i in range(1, 11) if a.get("Image%d" % i)]
+                print("HBOKU", json.dumps({"sku": ms, "hbSku": p.get("hbSku") or a.get("hbSku"), "img": img,
+                                           "tutucu": "tutucu" in (a.get("UrunAciklamasi") or "").lower()}, ensure_ascii=False))
+        sayfa += 1
+        if sayfa > 20:
+            break
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "gonder":
+    if sys.argv[1] == "oku":
+        oku(sys.argv[2:])
+    elif sys.argv[1] == "gonder":
         gonder(sys.argv[2:])
     else:
         durum(sys.argv[2])

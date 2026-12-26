@@ -7,9 +7,9 @@ on:
         type: choice
         required: true
         default: gonder
-        options: [gonder, durum]
+        options: [gonder, durum, oku]
       deger:
-        description: "gonder: HBCV... (boşlukla birden çok) | durum: trackingId"
+        description: "gonder: HBCV... (boşlukla birden çok) | durum: trackingId | oku: stok kodları"
         type: string
         required: true
 permissions:
