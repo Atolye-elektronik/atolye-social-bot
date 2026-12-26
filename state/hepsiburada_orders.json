@@ -1,4 +1,135 @@
 {
   "newOrderItems": [],
-  "packages": []
+  "packages": [
+    {
+      "id": "6b2ffb30-2f37-d01a-043e-634a06060606",
+      "status": "Open",
+      "customerId": "f8e4fcb1-5a60-4667-9e35-93de09195a76",
+      "orderDate": "2026-12-26T15:40:32",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955616428101",
+      "packageNumber": "5561642810",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Kırklarsırtı Mah 2664 Sok GoldCity Sitesi B Blok Kat 6 No  12Tarsus MERSIN  KIRKLARSIRTI TARSUS Mersin",
+      "recipientName": "Ramazan Akkoca",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KIRKLARSIRTI",
+      "shippingTown": "TARSUS",
+      "shippingCity": "Mersin",
+      "email": "4172846930_5561642810@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Ramazan Akkoca",
+      "billingAddress": "Kırklarsırtı Mah 2664 Sk GoldCity Sitesi B Blok Kat 6No 12 Tarsus Mersin KIRKLARSIRTI TARSUS Mersin",
+      "billingCity": "Mersin",
+      "billingTown": "TARSUS",
+      "billingDistrict": "KIRKLARSIRTI",
+      "billingPostalCode": "33480",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 120.52
+      },
+      "items": [
+        {
+          "lineItemId": "6b2fb5c1-5e2b-551d-5817-694106060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 60.26
+          },
+          "vat": 20.09,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 120.52
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 10.64
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 21.28
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 141.8
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4172846930",
+          "orderDate": "2026-12-26T15:40:32",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "RAMAZAN AKKOCA",
+      "estimatedArrivalDate": "2026-12-30T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    }
+  ]
 }
