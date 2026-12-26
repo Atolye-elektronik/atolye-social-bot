@@ -1425,6 +1425,20 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AECIZIMRBT-LI": {
+   "variant": 69790637359333,
+   "item": 71805702537445,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DCIZIMGOVDE": {
+   "variant": 69790637392101,
+   "item": 71805702570213,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {
