@@ -1,0 +1,39 @@
+name: EKAP kalem degerlendirme
+
+# 27.12.2026 (kullanici talebi): EKAP DT ilaninin kalem listesi (marka/model/adet) -> bizde var mi,
+# Motorobit'te var mi, bulunamayanlar, teklif toplami, teslim suresi -> Telegram satis grubu.
+# Kalemleri EKAP detay sayfasindan (dogrulama sorusunu kullanici cevaplar) kopyalayip buraya yapistir.
+on:
+  workflow_dispatch:
+    inputs:
+      kalemler:
+        description: "Kalem listesi (her satir bir kalem, adet satirda)"
+        type: string
+        required: true
+      ilan:
+        description: "Ilan no + idare (mesaj basligi)"
+        type: string
+        default: ""
+
+jobs:
+  degerlendir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Degerlendir ve Telegram'a gonder
+        env:
+          PYTHONIOENCODING: utf-8
+          KALEMLER: ${{ inputs.kalemler }}
+          ILAN: ${{ inputs.ilan }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+        run: python tools/ekap_kalem.py --metin "$KALEMLER" --ilan "$ILAN" --telegram
