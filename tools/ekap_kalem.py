@@ -2,7 +2,7 @@
 
 EKAP detay sayfasi dogrulama sorusu arkasinda -> kalemleri kullanici acar / kopyalar, bu arac degerlendirir:
   - bizde var mi (Shopify SKU + stok + site fiyati)
-  - yoksa Motorobit'te var mi (canli fiyat + stok; motorobit.com arama sayfasindaki PRODUCT_DATA)
+  - yoksa tedarikcilerde var mi: Motorobit, Robotistan, Direnc.net, Robolink, Robotus (canli fiyat + stok, en ucuz stoklu)
   - bulunamayanlar (Turnafor / Sivas Robotik elle bakilir: Turnafor sitesi giris istiyor)
   - tahmini teslim suresi ve teklif fiyati
 
@@ -32,7 +32,7 @@ if os.path.exists(os.path.join(KOK, ".env")):
 
 H = {"User-Agent": "Mozilla/5.0 (atolye-ekap-kalem)"}
 KAR_TEDARIK = 1.35          # tedarikten gelen kalemde teklif = alis (KDV dahil) x 1,35
-TESLIM = {"bizde": (1, 2), "motorobit": (3, 5), "yok": None}   # is gunu: kuruma teslim
+TESLIM = {"bizde": (1, 2), "tedarik": (3, 5), "yok": None}   # is gunu: kuruma teslim
 DOLGU = set("adet ad tane takim set paket li lu lü adet. ve ile icin için model marka tip tipi turu türü uyumlu "
             "veya muadili muadil esdeger eşdeğer orijinal en az ozellikli özellikli cm mm".split())
 
@@ -125,37 +125,86 @@ def bizde_bul(kalem, urunler):
     return None
 
 
-# ---------------- Motorobit ----------------
-def motorobit(kalem):
+# ---------------- tedarikciler ----------------
+# 27.12 kullanici: "butun saticilardan tedarik edebiliriz, sen bulursun, biz fiyat aliriz".
+# Hepsi T-Soft altyapisi (arama sayfasinda PRODUCT_DATA). Turnafor (SPA/giris) ve Sivas Robotik (SSL) okunamiyor.
+TEDARIKCILER = [
+    ("Motorobit", "https://www.motorobit.com"),
+    ("Robotistan", "https://www.robotistan.com"),
+    ("Direnc.net", "https://www.direnc.net"),
+    ("Robolink", "https://www.robolinkmarket.com"),
+    ("Robotus", "https://www.robotus.net"),
+]
+
+
+# adayda olup kalemde olmayan bu kelimeler baska urun demek (SG90 -> "SG90 tutucu", osiloskop -> "osiloskop kiti")
+AKSESUAR = set("tutucu tutucusu aparat aparati braket kilif kutu kutusu shield kablo kablosu kit kiti 360 yedek "
+               "kapak kapagi stand standi soket montaj parcasi parca seti".split())
+
+
+# kalemde yoksa farkli kart/model demek (Uno R3 -> "Uno Q", "Uno R4 WiFi")
+VARYANT = set("q r4 wifi minima mega nano mini leonardo due micro pro 2gb 4gb".split())
+
+
+def tsoft_ara(firma, kok, kalem):
     q = " ".join(jetonlar(kalem)[:5])
     if not q:
-        return None
+        return []
     try:
-        t = requests.get("https://www.motorobit.com/arama", params={"q": q}, headers=H, timeout=40).text
+        t = requests.get(kok + "/arama", params={"q": q}, headers=H, timeout=40).text
     except Exception:
-        return None
-    adaylar = []
+        return []
+    kj = jetonlar(kalem)
+    out = []
     for m in re.finditer(r"PRODUCT_DATA\.push\(JSON\.parse\('(.+?)'\)\);", t):
         try:
             ham = m.group(1).replace("\\\\", "\x00").replace('\\"', '"').replace("\\'", "'").replace("\x00", "\\")
             d = json.loads(ham)
+            fiyat = float(d.get("total_sale_price") or 0)
         except Exception:
             continue
-        adaylar.append(d)
-    kj = jetonlar(kalem)
-    iyi = []
-    for d in adaylar:
+        if fiyat <= 0:
+            continue
         aj = set(jetonlar(d["name"] + " " + (d.get("brand") or "")))
         p = puan(kj, aj)
-        if p >= 0.5:
-            iyi.append((p, -len(aj - set(kj)), d))
-    if not iyi:
-        return None
-    stokta = [x for x in iyi if x[2].get("available")]
-    p, _, d = max(stokta or iyi, key=lambda x: (x[0], x[1], -float(x[2].get("total_sale_price") or 9e9)))
-    return {"ad": html.unescape(d["name"]), "fiyat": float(d["total_sale_price"]),
-            "stok": d.get("quantity") if d.get("available") else 0,
-            "url": "https://www.motorobit.com" + d["url"].replace("\\/", "/")}
+        fazla = aj - set(kj)
+        if "hediye" in d["name"].lower() or "hediyeli" in d["name"].lower():
+            fazla -= {"kablo", "kablosu", "kutu", "kutusu"}
+        if p < 0.5 or fazla & AKSESUAR or (set(norm(d["name"]).split()) - set(norm(kalem).split())) & VARYANT:
+            continue
+        try:
+            adet = int(float(d.get("quantity") or 0))
+        except Exception:
+            adet = 0
+        if d.get("available") is False:
+            adet = 0
+        u = str(d.get("url") or "").replace("\\/", "/")
+        out.append({"firma": firma, "ad": html.unescape(d["name"]), "fiyat": fiyat, "stok": adet,
+                    "puan": p, "fazla": len(aj - set(kj)), "url": u if u.startswith("http") else kok + "/" + u.lstrip("/")})
+    return out
+
+
+def tedarik(kalem, adet):
+    """Tum tedarikcilerde arar. Doner: (secilen | None, en iyi stoksuz | None, stoklu aday sayisi)."""
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(len(TEDARIKCILER)) as ex:
+        hepsi = [x for L in ex.map(lambda f: tsoft_ara(f[0], f[1], kalem), TEDARIKCILER) for x in L]
+    if not hepsi:
+        return None, None, 0
+    eniyi = max(x["puan"] for x in hepsi)
+    uygun = [x for x in hepsi if x["puan"] >= eniyi - 0.01]            # en iyi eslesenler arasinda
+    yeter = [x for x in uygun if x["stok"] >= adet]
+    sira = lambda x: (x["fazla"], x["fiyat"])                          # az fazlalik kelime, sonra ucuz
+    if yeter:
+        firmalar = {x["firma"] for x in yeter}
+        return min(yeter, key=sira), None, len(firmalar)
+    stoklu = [x for x in uygun if x["stok"] > 0]
+    return None, min(stoklu or uygun, key=sira), 0
+
+
+def motorobit(kalem):  # geriye uyum
+    s, z, _ = tedarik(kalem, 1)
+    return s or z
 
 
 def degerlendir(satirlar):
@@ -170,48 +219,50 @@ def degerlendir(satirlar):
             sonuc.append({"kalem": ad, "adet": adet, "kaynak": "bizde", "urun": "%s (%s)" % (b["ad"], b["sku"]),
                           "stok": b["stok"], "birim": b["fiyat"], "maliyet": None})
             continue
-        m = motorobit(ad)
-        time.sleep(1.5)
-        if m and (m["stok"] is None or m["stok"] >= adet):
-            not_ = "bizde %s adet var, eksik Motorobit'ten" % b["stok"] if b else ""
-            sonuc.append({"kalem": ad, "adet": adet, "kaynak": "motorobit", "urun": m["ad"], "stok": m["stok"],
-                          "birim": round(m["fiyat"] * KAR_TEDARIK, 2), "maliyet": m["fiyat"], "url": m["url"], "not": not_})
+        m, z, nfirma = tedarik(ad, adet)
+        if m:
+            nt = ["bizde %s adet var, eksik tedarikten" % b["stok"]] if b else []
+            if nfirma > 1:
+                nt.append("%d firmada stok var, en uygun eşleşen + ucuz olanı seçildi" % nfirma)
+            sonuc.append({"kalem": ad, "adet": adet, "kaynak": "tedarik", "tedarikci": m["firma"], "urun": m["ad"],
+                          "stok": m["stok"], "birim": round(m["fiyat"] * KAR_TEDARIK, 2), "maliyet": m["fiyat"],
+                          "url": m["url"], "not": " · ".join(nt)})
         else:
             nt = []
             if b:
                 nt.append("bizde yalnız %s adet" % b["stok"])
-            if m:
-                nt.append("Motorobit'te var ama stok %s (%s, %.2f TL)" % (m["stok"], m["ad"][:50], m["fiyat"]))
-            nt.append("Turnafor / Sivas Robotik'e elle bak")
+            if z:
+                nt.append("%s'ta var ama stok %s (%s, %.2f TL)" % (z["firma"], z["stok"], z["ad"][:50], z["fiyat"]))
+            nt.append("Turnafor / Sivas Robotik / diğer satıcılara elle sor")
             sonuc.append({"kalem": ad, "adet": adet, "kaynak": "yok", "not": " · ".join(nt)})
     return sonuc
 
 
 def rapor(sonuc, ilan=""):
-    say = {k: sum(1 for x in sonuc if x["kaynak"] == k) for k in ("bizde", "motorobit", "yok")}
+    say = {k: sum(1 for x in sonuc if x["kaynak"] == k) for k in ("bizde", "tedarik", "yok")}
     toplam = sum(x["birim"] * x["adet"] for x in sonuc if x.get("birim"))
     maliyet = sum(x["maliyet"] * x["adet"] for x in sonuc if x.get("maliyet"))
     gunler = [TESLIM[x["kaynak"]][1] for x in sonuc if TESLIM.get(x["kaynak"])]
     L = ["<b>EKAP kalem değerlendirmesi</b>" + (" — " + html.escape(ilan) if ilan else ""),
-         "%d kalem: ✅ bizde %d · 🛒 Motorobit %d · ❌ bulunamadı %d" % (len(sonuc), say["bizde"], say["motorobit"], say["yok"]), ""]
+         "%d kalem: ✅ bizde %d · 🛒 tedarikten %d · ❌ bulunamadı %d" % (len(sonuc), say["bizde"], say["tedarik"], say["yok"]), ""]
     for x in sonuc:
-        isaret = {"bizde": "✅", "motorobit": "🛒", "yok": "❌"}[x["kaynak"]]
+        isaret = {"bizde": "✅", "tedarik": "🛒", "yok": "❌"}[x["kaynak"]]
         satir = "%s %d × %s" % (isaret, x["adet"], html.escape(x["kalem"][:70]))
         if x["kaynak"] == "bizde":
             satir += "\n   → %s · stok %s · %s TL" % (html.escape(x["urun"][:60]), x["stok"], f'{x["birim"]:.2f}')
-        elif x["kaynak"] == "motorobit":
-            satir += "\n   → Motorobit: %s · stok %s · alış %s TL → teklif %s TL" % (
-                html.escape(x["urun"][:60]), x["stok"], f'{x["maliyet"]:.2f}', f'{x["birim"]:.2f}')
+        elif x["kaynak"] == "tedarik":
+            satir += "\n   → %s: <a href=\"%s\">%s</a> · stok %s · alış %s TL → teklif %s TL" % (
+                x["tedarikci"], html.escape(x["url"]), html.escape(x["urun"][:60]), x["stok"], f'{x["maliyet"]:.2f}', f'{x["birim"]:.2f}')
         if x.get("not"):
             satir += "\n   ⚠ " + html.escape(x["not"], quote=False)
         L.append(satir)
     L += ["", "Bulunan kalemler toplamı (KDV dahil): <b>%s TL</b>" % f"{toplam:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."),
           "Tedarik alış toplamı: %s TL" % f"{maliyet:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")]
     if gunler:
-        L.append("Tahmini teslim: %d–%d iş günü (bizde olanlar 1–2, Motorobit'ten gelenler 3–5)" % (
-            min(TESLIM[k][0] for k in ("bizde", "motorobit") if say[k]), max(gunler)))
+        L.append("Tahmini teslim: %d–%d iş günü (bizde olanlar 1–2, tedarikten gelenler 3–5)" % (
+            min(TESLIM[k][0] for k in ("bizde", "tedarik") if say[k]), max(gunler)))
     if say["yok"]:
-        L.append("❌ %d kalem bulunamadı → teklif vermeden önce Turnafor/Sivas'a sor ya da o kalemleri muadille karşıla." % say["yok"])
+        L.append("❌ %d kalem bulunamadı → teklif vermeden önce Turnafor/Sivas/diğer satıcılara sor ya da muadille karşıla." % say["yok"])
     return "\n".join(L)
 
 
