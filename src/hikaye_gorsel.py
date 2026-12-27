@@ -19,6 +19,8 @@ import subprocess
 
 from PIL import Image
 
+from . import medya_cdn
+
 W, H = 1080, 1920
 EK = "-hikaye"
 VIDEO_UZANTI = (".mp4", ".mov", ".m4v")
@@ -138,7 +140,7 @@ def hikaye_surumu(kaynak: str | pathlib.Path, video: bool = False) -> pathlib.Pa
     exists() False donuyordu ve ham kare gorsel hikayeye gidip kirpiliyordu."""
     kaynak = pathlib.Path(str(kaynak).replace("\\", "/"))
     hazir = hikaye_yolu(kaynak)
-    if hazir.exists():
+    if hazir.exists() or medya_cdn.adres(hazir):
         return hazir
     if not kaynak.exists():
         return kaynak

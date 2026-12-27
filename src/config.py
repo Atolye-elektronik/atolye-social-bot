@@ -88,6 +88,10 @@ def media_url(relative_path: str) -> str:
     if relative_path.startswith("http://") or relative_path.startswith("https://"):
         return relative_path
 
+    from . import medya_cdn  # 27.12.2026: buyuk videolar depoda degil, CDN'de
+    if cdn := medya_cdn.adres(relative_path):
+        return cdn
+
     rel = relative_path.lstrip("/")
 
     if MEDIA_BASE_URL:

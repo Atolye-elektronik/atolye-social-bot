@@ -7,7 +7,7 @@ import datetime as dt
 import os
 import sys
 
-from .. import config, posts, state
+from .. import config, medya_cdn, posts, state
 from . import analytics, comments, upload
 from .session import OturumDustu, StudioError, saglik_kontrol
 
@@ -73,10 +73,11 @@ def zamanla(gun: int, maks: int) -> int:
     for post in aday[:maks]:
         print(f"→ {post.slug} → {post.tiktok_at:%Y-%m-%d %H:%M}")
         try:
+            medya_cdn.hazirla(post.media)
             sonuc = upload.studio_paylas(post.tiktok_caption, post.tiktok_media, post.tiktok_at)
             state.mark_published(durum, post.slug, PLATFORM, str(sonuc))
             print(f"  ✅ {sonuc}")
-        except (OturumDustu, StudioError) as exc:
+        except (OturumDustu, StudioError, OSError, RuntimeError) as exc:
             hata += 1
             print(f"  ❌ {exc}")
             # Oturum düştüyse kalanları denemenin anlamı yok.
@@ -99,6 +100,7 @@ def tek_post(slug: str, hemen: bool) -> int:
 
     ne_zaman = None if hemen else hedef.tiktok_at
     try:
+        medya_cdn.hazirla(hedef.media)
         sonuc = upload.studio_paylas(hedef.tiktok_caption, hedef.tiktok_media, ne_zaman)
     except (OturumDustu, StudioError) as exc:
         print(f"❌ {exc}")

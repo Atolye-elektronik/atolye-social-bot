@@ -17,6 +17,7 @@ from . import (
     facebook,
     hikaye_gorsel,
     instagram,
+    medya_cdn,
     pinterest,
     pinterest_studio,
     posts,
@@ -205,6 +206,8 @@ def run(only: str | None = None, force: bool = False, max_per_run: int | None = 
             print(f"→ {post.slug} → {platform}")
             did_anything = True
             try:
+                for m in post.media_list:
+                    medya_cdn.hazirla(m)
                 result_id = _call(publisher, post)
                 state.mark_published(published_state, post.slug, platform, str(result_id))
                 print(f"  ✅ paylaşıldı (id: {result_id})")
