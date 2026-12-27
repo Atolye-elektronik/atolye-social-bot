@@ -105,10 +105,33 @@ ROB={ # sku: (hero_kaynak, (kablo,p1,p2))
 'AEESP2WD-LI':(('montaj-engel',.3),('kablo-wifi-2',.6,.9)),
 'AEESP4WD-LI':(('montaj-engel-4',.24),('kablo-wifi-4',.7,.97)),
 }
-if __name__=='__main__':
+if __name__=='__main__' and sys.argv[1:2]!=['proje']:
     sec=sys.argv[1:] or list(ROB)
     for sku in sec:
         h,(kb,p1,p2)=ROB[sku]
         if isinstance(h,str): hero=kirp(M(h),0.5,1.9)
         else: hero=kirp(kare(*h),0.5,1.9)
         kart(sku,hero,kirp(a:=kare(kb,p1),etiket_y(a),2.18),kirp(b:=kare(kb,p2),etiket_y(b),2.18)); print(sku)
+
+# 27.12 hazır proje kitleri (sesli dahil) + ESP32 projeleri: hero = proje-<k> son karesi, kablo = pkablo-<k>
+PROJE={'AEPARKPS':'park','AERADARPS':'radar','AETRAFIKPS':'trafik','AEHSPS':'alarm','AEFANPS':'fan','AESTEPPS':'step',
+'AERFIDPS':'kilit','AERFIDLCD':'yoklama','AEBTEVPS':'ev','AEESPEVPS':'esp-ev','AEESPHAVAPS':'esp-hava','AEGUNESPS':'gunes',
+'AEDFPUNOSET':'mp3','AEDHT11PS':'nem','AERTCPS':'saat','AEPARKPS-SES':'s-park','AERADARPS-SES':'s-radar',
+'AETRAFIKPS-SES':'s-trafik','AEHSPS-SES':'s-alarm','AERFIDPS-SES':'s-kilit','AERFIDLCD-SES':'s-yoklama',
+'AEBTEVPS-SES':'s-ev','AERTCPS-SES':'s-saat'}
+def etiketli(d):
+    """kablo karelerinden sarı etiketi en belirgin iki kare (biri ilk yarı, biri ikinci yarı)"""
+    import numpy as np
+    fs=sorted(glob.glob(R+d+'/*.jpg')); n=len(fs); sk=[]
+    for i in range(int(n*.15),n,max(1,n//60)):
+        a=np.asarray(Image.open(fs[i]).resize((135,240))).astype(int)
+        m=int(((a[...,0]>215)&(a[...,1]>185)&(a[...,2]<120)).sum()); sk.append((m if 300<m<6000 else 0,i))
+    y1=max(x for x in sk if x[1]<n*.6); y2=max(x for x in sk if x[1]>=n*.6)
+    return Image.open(fs[y1[1]]).convert('RGB'),Image.open(fs[y2[1]]).convert('RGB')
+def proje_kart(sku, hp=0.999):
+    k=PROJE[sku]; hero=kirp(kare('proje-'+k,hp),0.5,1.9)
+    a,b=etiketli('pkablo-'+k)
+    kart(sku,hero,kirp(a,etiket_y(a),2.18),kirp(b,etiket_y(b),2.18))
+
+if __name__=='__main__' and sys.argv[1:2]==['proje']:
+    for sku in (sys.argv[2:] or list(PROJE)): proje_kart(sku); print(sku)
