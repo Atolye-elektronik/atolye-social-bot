@@ -146,7 +146,9 @@ def main() -> None:
                 f"İçerikte: {', '.join(r['kw'])}\nSon teklif: {r['E7']} · {r['E1']}")
         if len(yeni) > 15:
             satir.append(f"\n… +{len(yeni) - 15} ilan daha")
-        satir.append("\nKalem listesi için EKAP'ta DT no ile ara (detay doğrulama sorusu ister): ekap.kik.gov.tr/EKAP/YeniIhaleArama.aspx")
+        satir.append("\nKalem listesi: EKAP'ta DT no ile ara (ekap.kik.gov.tr/EKAP/YeniIhaleArama.aspx), doğrulama sorusunu cevapla, "
+                     "kalem tablosunu kopyala → buraya <code>/kalem DT no</code> yazıp altına yapıştır. "
+                     "Bizde/Motorobit/teklif/teslim değerlendirmesi ~10 dk içinde cevap gelir.")
         msg = "\n".join(satir)
         print(msg)
         if not kuru:

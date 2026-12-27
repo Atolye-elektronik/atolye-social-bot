@@ -1,0 +1,44 @@
+name: EKAP Telegram /kalem
+
+# 27.12.2026 (kullanici talebi): Telegram'a "/kalem ilan + kalem listesi" yazilinca bizde/Motorobit/yok
+# degerlendirmesi ayni mesaja cevap olarak gelir. 10 dakikada bir bakar (komut yoksa hicbir sey gondermez).
+on:
+  schedule:
+    - cron: "*/10 4-19 * * *"   # 07:00-22:59 TR
+  workflow_dispatch:
+
+concurrency:
+  group: ekap-telegram
+  cancel-in-progress: false
+
+jobs:
+  dinle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Komutlari isle
+        env:
+          PYTHONIOENCODING: utf-8
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+        run: python tools/ekap_telegram.py
+      - name: Offset kaydet
+        run: |
+          git config user.name "ekap-bot"
+          git config user.email "ekap-bot@users.noreply.github.com"
+          [ -f state/ekap_tg_offset.json ] && git add state/ekap_tg_offset.json
+          git diff --cached --quiet && exit 0
+          git commit -m "ekap: telegram offset $(date -u +%Y-%m-%dT%H:%M)"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash --quiet origin main && git push --quiet; then echo kaydedildi; break; fi
+            sleep $((i*7))
+          done
