@@ -981,7 +981,84 @@ def sema_esp_robot(wd2=False):
     return s
 
 
+# 27.12.2026 (kullanıcı): TP4056 Type-C + tekli 18650 — yalnız şarj ve çalışan sistem (motor + LED + anahtar)
+def _tp4056(s, x, y, k=1.0, vurgu=("B+", "B-")):
+    """Modül üstten: Type-C solda, OUT+ B+ B− OUT− uçları sağ kenarda (üstten alta, gerçek kartla aynı sıra)."""
+    w, h = 460 * k, 290 * k; q = s.parts
+    q.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#114c9e" stroke="#0b356f" stroke-width="3"/>')
+    q.append(f'<rect x="{x - 26 * k}" y="{y + 70 * k}" width="{125 * k}" height="{150 * k}" rx="{16 * k}" fill="#cfd5dc" stroke="#7d8894" stroke-width="3"/><rect x="{x - 26 * k}" y="{y + 88 * k}" width="{12 * k}" height="{114 * k}" rx="{5 * k}" fill="#2b2f36"/>')
+    q.append(f'<text x="{x + 40 * k}" y="{y + 152 * k}" text-anchor="middle" font-size="{21 * k:.0f}" font-weight="800" fill="#2b2f36">Type-C</text>')
+    for cx, cy, cw, ch in ((190, 105, 92, 80), (318, 146, 50, 66), (322, 60, 42, 50)):
+        q.append(f'<rect x="{x + cx * k}" y="{y + cy * k}" width="{cw * k}" height="{ch * k}" rx="4" fill="#16181b"/>')
+        for i in range(4):
+            for yy in (cy - 9, cy + ch): q.append(f'<rect x="{x + (cx + 6 + i * (cw - 12) / 3.4) * k:.1f}" y="{y + yy * k}" width="{7 * k}" height="{9 * k}" fill="#cfd5dc"/>')
+    for cx, r, ad in ((150, "#ff3b30", "şarj"), (232, "#3f8cff", "doldu")):
+        q.append(f'<rect x="{x + cx * k}" y="{y + 18 * k}" width="{40 * k}" height="{22 * k}" rx="4" fill="{r}" stroke="#fff" stroke-width="2"/><text x="{x + (cx + 20) * k}" y="{y + 60 * k}" text-anchor="middle" font-size="{16 * k:.0f}" fill="#dbe8ff">{ad}</text>')
+    q.append(f'<text x="{x + 205 * k}" y="{y + 262 * k}" text-anchor="middle" font-size="{34 * k:.0f}" font-weight="800" fill="#fff">TP4056</text>')
+    for ad, oy in (("OUT+", 0.12), ("B+", 0.36), ("B-", 0.64), ("OUT-", 0.88)):
+        py = y + h * oy; on = ad in vurgu
+        q.append(f'<rect x="{x + w - 34 * k}" y="{py - 17 * k}" width="{34 * k}" height="{34 * k}" fill="#d5dae0" stroke="#8b95a1" stroke-width="2"/><circle cx="{x + w - 17 * k}" cy="{py}" r="{7 * k}" fill="#20252c"/>')
+        q.append(f'<text x="{x + w - 44 * k}" y="{py + 9 * k}" text-anchor="end" font-size="{(26 if on else 22) * k:.0f}" font-weight="800" fill="{"#ffe14a" if on else "#cfe0ff"}">{ad.replace("-", "−")}</text>')
+        s.pins[("tp", ad)] = (x + w - 17 * k, py, "r")
+
+
+def _yuva18650(s, x, y, w=470, h=120):
+    """Tekli yuva + pil, üstten. Çıkıntılı uç = artı (sol), yay = eksi (sağ). Kablolar yuvanın iki ucundan."""
+    q = s.parts; q.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="#1b1b1e"/>')
+    q.append(f'<rect x="{x + 34}" y="{y + 40}" width="16" height="{h - 80}" rx="4" fill="#cfd5dc"/><rect x="{x + 48}" y="{y + 16}" width="{w - 112}" height="{h - 32}" rx="14" fill="#15803d"/><rect x="{x + 48}" y="{y + 16}" width="52" height="{h - 32}" rx="14" fill="#f7c52b"/>')
+    d = f"M {x + w - 62} {y + h / 2}" + "".join(f" L {x + w - 58 + i * 7} {y + h / 2 + (26 if i % 2 else -26)}" for i in range(6)); q.append(f'<path d="{d}" fill="none" stroke="#cfd5dc" stroke-width="4" stroke-linejoin="round"/>')
+    q.append(f'<text x="{x + 74}" y="{y + h / 2 + 15}" text-anchor="middle" font-size="46" font-weight="800" fill="#c21d1d">+</text><text x="{x + w - 88}" y="{y + h / 2 + 14}" text-anchor="middle" font-size="46" font-weight="800" fill="#fff">−</text>')
+    q.append(f'<text x="{x + w / 2 - 6}" y="{y + h / 2 + 10}" text-anchor="middle" font-size="{28 if w > 450 else 23}" font-weight="800" fill="#fff">18650 Li-ion 3,7 V</text>')
+    s.pins[("yv", "+")] = (x, y + h / 2, "l"); s.pins[("yv", "-")] = (x + w, y + h / 2, "r")
+
+
+def sema_tp4056_sarj():
+    s = Sema("TP4056 ile Tekli 18650 Şarj Devresi", "TP4056 Type-C şarj modülü + tekli 18650 pil yuvası — yalnız şarj için 2 kablo yeter", "AESARJKT1",
+             ["Kırmızı kablo → B+, siyah kablo → B−. İkisi de lehimlenir.", "OUT+ ve OUT− uçları yalnız şarj için boş kalır.", "Lehim yaparken yuvada pil olmasın; pili ters takmayın.",
+              "Kırmızı ışık: şarj oluyor. Diğer ışık: pil doldu.", "Yalnız TEK hücreli 3,7 V Li-ion / Li-Po pil içindir."])
+    _tp4056(s, 300, 330, 1.15); _yuva18650(s, 1010, 330)
+    s.tel("koyu", [(80, 497), (262, 497)], 22); s.parts.append('<rect x="196" y="450" width="74" height="94" rx="14" fill="#f4f4f6" stroke="#9aa5b1" stroke-width="3"/>')
+    s.yazi(60, 440, "Telefon şarj aleti", RENK["baslik"], 21, True); s.yazi(60, 466, "5 V, Type-C", RENK["gri"], 18)
+    ax, ay, _ = s.pins[("tp", "B+")]; bx, by, _ = s.pins[("yv", "+")]; s.tel("red", [(ax, ay), (930, ay), (930, by), (bx, by)], 8); s.dugum(ax, ay, "red"); s.dugum(bx, by, "red")
+    ax, ay, _ = s.pins[("tp", "B-")]; bx, by, _ = s.pins[("yv", "-")]; s.tel("blk", [(ax, ay), (930, ay), (930, 600), (1530, 600), (1530, by), (bx, by)], 8); s.dugum(ax, ay, "blk"); s.dugum(bx, by, "blk")
+    s.yazi(1245, 310, "Tekli 18650 pil yuvası", RENK["baslik"], 24, True, "middle"); s.yazi(565, 310, "TP4056 Type-C şarj modülü", RENK["baslik"], 24, True, "middle")
+    s.etiket(850, 352, "KIRMIZI → B+", 146); s.etiket(1160, 612, "SİYAH → B−", 140)
+    for i, (r, a, b) in enumerate((("red", "Kırmızı kablo", "yuvanın artı ucu → B+"), ("blk", "Siyah kablo", "yuvanın yaylı eksi ucu → B−"))):
+        s.tel(r, [(70, 790 + i * 52), (150, 790 + i * 52)], 9); s.yazi(170, 797 + i * 52, a, RENK["baslik"], 23, True); s.yazi(345, 797 + i * 52, b, RENK["gri"], 22)
+    s.yazi(70, 740, "Kablo listesi", RENK["baslik"], 26, True)
+    return s
+
+
+def sema_tp4056_sistem():
+    s = Sema("TP4056 ile Şarjlı Motor + LED Devresi", "TP4056 Type-C + tekli 18650 + açma/kapama anahtarı + 3–6 V motor + LED — tek pille çalışır, Type-C ile şarj olur", "TP4056",
+             ["Pil B+ / B− uçlarına, motor ve LED OUT+ / OUT− uçlarına.", "Motor ve LED paralel: anahtar ikisini birlikte açar.", "LED'e 330 Ω direnç şart; uzun bacak dirence gelir.",
+              "Şarj ederken anahtarı kapatın.", "İlk takışta çıkış yoksa Type-C kabloyu bir kez takın.", "Çıkış pil gerilimidir (3–4,2 V), 5 V değildir."])
+    _tp4056(s, 130, 420, 1.0, ("OUT+", "B+", "B-", "OUT-")); _yuva18650(s, 760, 505, 440, 110)
+    s.tel("koyu", [(24, 565), (70, 565)], 16); s.parts.append('<rect x="56" y="524" width="50" height="82" rx="12" fill="#f4f4f6" stroke="#9aa5b1" stroke-width="3"/>'); s.yazi(18, 500, "5 V şarj", RENK["gri"], 18, True)
+    P = lambda a, b: s.pins[(a, b)][:2]
+    ax, ay = P("tp", "B+"); bx, by = P("yv", "+"); s.tel("red", [(ax, ay), (690, ay), (690, by), (bx, by)], 6); s.dugum(ax, ay, "red"); s.dugum(bx, by, "red")
+    ax, ay = P("tp", "B-"); bx, by = P("yv", "-"); s.tel("blk", [(ax, ay), (690, ay), (690, 645), (1235, 645), (1235, by), (bx, by)], 6); s.dugum(ax, ay, "blk"); s.dugum(bx, by, "blk")
+    s.yazi(980, 494, "Tekli 18650 pil yuvası", RENK["baslik"], 21, True, "middle"); s.yazi(360, 738, "TP4056 Type-C şarj modülü", RENK["baslik"], 21, True, "middle")
+    # + hattı: OUT+ → anahtar → düğüm → motor / direnç+LED
+    ax, ay = P("tp", "OUT+"); s.kutu("sw", 700, 175, 170, 95, RENK["koyu"], "ANAHTAR", "açma / kapama", pins=(("", "l", 0.5), (" ", "r", 0.5)), font=24); gy = 222.5
+    s.tel("red", [(ax, ay), (630, ay), (630, gy), (700, gy)], 6); s.dugum(ax, ay, "red"); s.dugum(700, gy, "red")
+    s.kutu("mot", 1130, 170, 190, 105, RENK["lacivert"], "MOTOR", "3–6 V DC", pins=(("+", "l", 0.5), ("−", "r", 0.5)), font=26)
+    s.tel("red", [(870, gy), (1130, gy)], 6); s.dugum(870, gy, "red"); s.dugum(960, gy, "red"); s.dugum(1130, gy, "red")
+    ly = 380; s.tel("red", [(960, gy), (960, ly), (1010, ly)], 6); _direnc_yatay(s, 1010, ly); s.tel("red", [(1060, ly), (1165, ly)], 6)
+    s.parts.append(f'<circle cx="1190" cy="{ly}" r="30" fill="#ffe3e0" stroke="{RENK["red"]}" stroke-width="3"/>'); _led_sembol(s, 1180, ly, "#e53935")
+    s.yazi(1035, ly - 20, "330 Ω", RENK["baslik"], 20, True, "middle"); s.yazi(1250, ly - 28, "LED", RENK["baslik"], 22, True); s.yazi(1118, ly + 30, "uzun +", RENK["red"], 16, True, "middle"); s.yazi(1262, ly + 30, "kısa −", RENK["blk"], 16, True, "middle")
+    s.tel("blk", [(1202, ly), (1430, ly)], 6); s.dugum(1430, ly, "blk")
+    ax, ay = P("tp", "OUT-"); s.tel("blk", [(1320, gy), (1430, gy), (1430, 665), (650, 665), (650, ay), (ax, ay)], 6); s.dugum(1320, gy, "blk"); s.dugum(ax, ay, "blk")
+    s.parts.append('<circle cx="1510" cy="222" r="46" fill="#1b1b1d"/><circle cx="1510" cy="222" r="26" fill="#f6c20a"/><circle cx="1510" cy="222" r="8" fill="#fff"/><path d="M 1470 160 A 74 74 0 0 1 1556 164" fill="none" stroke="#1c7c46" stroke-width="6" stroke-linecap="round"/><polygon points="1548,150 1570,172 1542,176" fill="#1c7c46"/>')
+    s.etiket(640, 300, "OUT+ → anahtar"); s.etiket(700, 674, "motor ve LED → OUT−", 200)
+    s.yazi(60, 790, "Kablo listesi", RENK["baslik"], 24, True)
+    for i, (r, t) in enumerate((("red", "Yuva kırmızı → B+"), ("blk", "Yuva siyah → B−"), ("red", "OUT+ → anahtar 1. bacak"))): s.tel(r, [(60, 825 + i * 40), (115, 825 + i * 40)], 7); s.yazi(130, 832 + i * 40, t, RENK["baslik"], 20)
+    for i, (r, t) in enumerate((("red", "Anahtar 2. bacak → motor"), ("red", "Anahtar 2. bacak → 330 Ω → LED uzun bacak"), ("blk", "Motor ve LED kısa bacak → OUT−"))): s.tel(r, [(470, 825 + i * 40), (525, 825 + i * 40)], 7); s.yazi(540, 832 + i * 40, t, RENK["baslik"], 20)
+    return s
+
+
 SEMALAR = {
+    "tp4056-sarj": sema_tp4056_sarj, "tp4056-sistem": sema_tp4056_sistem,
     "ir-robot": sema_ir, "cizgi-robot": sema_cizgi,
     "bluetooth-robot": sema_bt, "engelden-kacan-robot": sema_engel, "3u1-robot": sema_3u1, "4u1-robot": lambda: sema_3u1(dort=True),
     "dht11-lcd-kiti": sema_dht, "rtc-lcd-kiti": sema_rtc, "pir-alarm-kiti": sema_alarm,
