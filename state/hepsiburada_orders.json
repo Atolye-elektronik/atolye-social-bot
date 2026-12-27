@@ -390,6 +390,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b314a16-9e30-bbac-4273-acc206060606",
+      "status": "Open",
+      "customerId": "387bf2af-9dea-439c-bf11-3a729c528511",
+      "orderDate": "2026-12-27T20:25:41",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955619139484",
+      "packageNumber": "5561913948",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "İsmetpaşa Mah.Zekeriya gümüşkesen cad. no:3/B İSMET PAŞA MİLAS Muğla",
+      "recipientName": "Adalet kırmızı",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "İSMET PAŞA",
+      "shippingTown": "MİLAS",
+      "shippingCity": "Muğla",
+      "email": "4154269694_5561913948@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Adalet Kırmızı ",
+      "billingAddress": "Zekeriya gümüşkesen cad. no:3/B İSMET PAŞA MİLAS Muğla",
+      "billingCity": "Muğla",
+      "billingTown": "MİLAS",
+      "billingDistrict": "İSMET PAŞA",
+      "billingPostalCode": "48200",
+      "billingCountryCode": "TR",
+      "taxOffice": "Milas",
+      "taxNumber": "2430497377",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 141.8
+      },
+      "items": [
+        {
+          "lineItemId": "6b314a15-2c27-0eb1-a0fc-ecde06060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "vat": 23.63,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 141.8
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 141.8
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4154269694",
+          "orderDate": "2026-12-27T20:25:41",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "MUHAMMET İLKER KIRMIZI",
+      "estimatedArrivalDate": "2026-12-30T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
