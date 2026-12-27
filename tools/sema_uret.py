@@ -1126,14 +1126,20 @@ def _qr_svg(url, boy=150):
 
 
 def _qr_cift(ad, url, vurl):
-    def kutu(svg, ust, alt, adres):
+    """27.12 (kullanıcı): videosu olan HER şemada solda "VİDEOLU KURULUM" karekodu, sağda kod/anlatım karekodu."""
+    def kutu(svg, ust, alt, adres, punto):
         return (f'<div style="flex:1;min-width:0;display:flex;align-items:center;gap:20px">{svg}<div style="min-width:0">'
-                f'<div style="font-size:29px;font-weight:800">{ust}</div>'
-                f'<div style="font-size:20px;margin-top:7px;color:{RENK["gri"]}">{alt}</div>'
-                f'<div style="font-size:19px;font-weight:700;margin-top:7px;color:{RENK["baslik"]}">{esc(adres)}</div></div></div>')
-    sol = kutu(_qr_svg(url), "Kod ve anlatım", "Hazır Arduino kodu · adım adım kurulum · sorun giderme", vurl.replace("https://", "").replace("/video-", "/kod-"))
-    sag = kutu(_qr_svg(vurl), *(("Kurulum videosu", "Montaj, bağlantıların çizimi ve kod; izleyerek kur") if "robot" in ad else
-                                  ("Proje videosu", "Bağlantılar, kod ve çalışır hali")), vurl.replace("https://", ""))
+                f'<div style="font-size:31px;font-weight:800;display:flex;align-items:center;gap:12px;white-space:nowrap">{ust}</div>'
+                f'<div style="font-size:20px;margin-top:6px;color:{RENK["gri"]}">{alt}</div>'
+                f'<div style="font-size:{punto}px;font-weight:700;margin-top:6px;color:{RENK["baslik"]};overflow-wrap:anywhere">{esc(adres)}</div></div></div>')
+    ok = ('<svg width="42" height="42" viewBox="0 0 42 42" style="flex:none"><circle cx="21" cy="21" r="20" fill="#e5322d"/>'
+          '<path d="M16 12 L31 21 L16 30 Z" fill="#fff"/></svg>')
+    kisa = "/blogs/" not in vurl
+    sade = lambda x: x.replace("https://", "")
+    sol = kutu(_qr_svg(vurl), ok + "VİDEOLU KURULUM", "Karekodu telefonunla okut, adım adım izleyerek kur.",
+               sade(vurl) if kisa else "", 19)
+    sag = kutu(_qr_svg(url), "Kod ve anlatım", "Hazır Arduino kodu · adım adım kurulum · sorun giderme",
+               sade(vurl).replace("/video-", "/kod-") if kisa else sade(url), 19 if kisa else 13)
     return (f'<div style="width:{W}px;height:166px;margin-top:8px;display:flex;align-items:center;gap:24px;'
             f'font-family:Segoe UI,Arial,sans-serif;color:{RENK["baslik"]};box-sizing:border-box;padding:8px 20px;'
             f'border:2px solid #cfd8e3;border-radius:14px;background:#fff">{sol}'
@@ -1148,8 +1154,8 @@ def qr_serit(ad):
     import qrcode
     from qrcode.image.svg import SvgPathImage
     url = BLOG + QR_BLOG[taban]
-    if taban in QR_VIDEO:
-        return _qr_cift(taban, url, "https://atolyeelektronik.com/" + QR_VIDEO[taban])
+    if taban not in KODSUZ:   # kendi YouTube videosu yoksa blog yazısındaki kablolama videosuna iner (temada id="kurulum-videosu")
+        return _qr_cift(taban, url, "https://atolyeelektronik.com/" + QR_VIDEO[taban] if taban in QR_VIDEO else url + "#kurulum-videosu")
     q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=1, image_factory=SvgPathImage)
     q.add_data(url); q.make(fit=True)
     svg = q.make_image().to_string(encoding="unicode")
