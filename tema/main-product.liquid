@@ -1,0 +1,274 @@
+<section class="section">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Ana Sayfa</a>
+      {%- if product.collections.first -%}
+        <span aria-hidden="true">/</span>
+        <a href="{{ product.collections.first.url }}">{{ product.collections.first.title }}</a>
+      {%- endif -%}
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{{ product.title }}</span>
+    </nav>
+
+    <div class="product-page">
+      {% render 'product-gallery-media', product: product %}
+
+      <div class="product-info">
+        <h1>{{ product.title }}</h1>
+        <div class="band-divider" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        {%- assign pdp_variant = product.selected_or_first_available_variant -%}
+        {%- assign pdp_on_sale = false -%}
+        {%- if pdp_variant.compare_at_price and pdp_variant.compare_at_price > pdp_variant.price -%}{%- assign pdp_on_sale = true -%}{%- endif -%}
+        <div class="product-info__price">
+          {%- if pdp_on_sale -%}
+            {%- assign pdp_discount_pct = pdp_variant.compare_at_price | minus: pdp_variant.price | times: 100.0 | divided_by: pdp_variant.compare_at_price | round -%}
+            <span class="price--compare" data-compare-price>{{ pdp_variant.compare_at_price | money }}</span>
+            <span class="price--sale" data-price>{{ pdp_variant.price | money }}</span>
+            <span class="badge-sale badge-sale--pdp">%{{ pdp_discount_pct }} indirim</span>
+          {%- else -%}
+            <span data-price>{{ pdp_variant.price | money }}</span>
+          {%- endif -%}
+        </div>
+        <span class="price__vat">KDV dahil · {{ product.selected_or_first_available_variant.sku }}</span>
+
+        {%- assign selected_variant = product.selected_or_first_available_variant -%}
+        {%- if selected_variant.inventory_management == 'shopify' and selected_variant.inventory_quantity > 0 and selected_variant.inventory_quantity <= 5 -%}
+          <p class="stock-urgency">Son {{ selected_variant.inventory_quantity }} adet kaldı!</p>
+        {%- endif -%}
+
+        {%- form 'product', product, class: 'product-form' -%}
+          {%- if product.variants.size > 1 -%}
+            <label for="variant-select">Seçenek</label>
+            <select id="variant-select" name="id" data-variant-select>
+              {%- for variant in product.variants -%}
+                <option value="{{ variant.id }}"
+                        data-price="{{ variant.price | money }}"
+                        data-available="{{ variant.available }}"
+                        {% unless variant.available %}disabled{% endunless %}>
+                  {{ variant.title }} — {{ variant.price | money }}
+                </option>
+              {%- endfor -%}
+            </select>
+          {%- else -%}
+            <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+          {%- endif -%}
+
+          <div class="qty-row">
+            <label for="qty">Adet</label>
+            <div class="qty-stepper" data-qty-stepper>
+              <button type="button" class="qty-stepper__btn" data-qty-minus aria-label="Adedi azalt">&minus;</button>
+              <input id="qty" class="qty-input" type="number" name="quantity" value="1" min="1" inputmode="numeric">
+              <button type="button" class="qty-stepper__btn" data-qty-plus aria-label="Adedi artır">+</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" data-add-to-cart
+                  data-label-add="Sepete ekle" data-label-soldout="Tükendi"
+                  {% unless product.available %}disabled{% endunless %}>
+            {%- if product.available -%}Sepete ekle{%- else -%}Tükendi{%- endif -%}
+          </button>
+        {%- endform -%}
+
+        <button type="button" class="btn btn--ghost btn--full favorite-toggle-pdp" data-favorite-toggle data-product-handle="{{ product.handle }}" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-10-9.3C.5 8.4 2 5 5.3 5c2 0 3.4 1.1 4.2 2.3C10.3 6.1 11.7 5 13.7 5 17 5 18.5 8.4 17 11.7 15.5 15.9 12 21 12 21Z"/></svg>
+          <span data-favorite-label>Favorilere ekle</span>
+        </button>
+
+        {%- unless product.available -%}
+        <div class="restock-notify">
+          <p class="restock-notify__label">Bu ürün gelince haber ver</p>
+          <form data-restock-form data-product-title="{{ product.title | escape }}" data-product-url="{{ product.url | escape }}" novalidate>
+            <input type="email" name="contact[email]" required placeholder="E-posta adresin" data-restock-email autocomplete="email">
+            <button type="submit" class="btn btn--ghost" data-restock-submit>Haber ver</button>
+          </form>
+          <p class="restock-notify__msg" data-restock-msg hidden></p>
+        </div>
+        {%- endunless -%}
+
+        <div class="product-trust">
+          <span>1-2 iş gününde kargoda</span>
+          <span>14 gün koşulsuz iade</span>
+          <span>
+            <a href="https://wa.me/{{ settings.whatsapp }}?text={{ 'Merhaba, ' | append: product.title | append: ' için toplu sipariş fiyatı almak istiyorum.' | url_escape }}" class="product-trust__link" target="_blank" rel="noopener">Toplu siparişlerde özel fiyat — bize yazın</a>
+          </span>
+          <span>
+            {%- if settings.paytr_link != blank -%}
+              <a href="{{ settings.paytr_link }}" class="product-trust__link product-trust__link--linkpay" target="_blank" rel="noopener">Linkle ödeme imkanı — PayTR güvenli ödeme sayfası</a>
+            {%- else -%}
+              <a href="https://wa.me/{{ settings.whatsapp }}?text={{ 'Merhaba, ' | append: product.title | append: ' için linkle ödeme yapmak istiyorum.' | url_escape }}" class="product-trust__link product-trust__link--linkpay" target="_blank" rel="noopener">Linkle ödeme imkanı — size ödeme linki gönderelim</a>
+            {%- endif -%}
+          </span>
+        </div>
+        <style>.product-trust__link--linkpay{font-weight:700;font-size:1.05em}</style>
+
+        {% render 'share-buttons', share_title: product.title, share_url: product.url %}
+
+        {%- comment -%}
+          04.09.2026 — "4.8 ortalama puan" iddiası iceren sabit sosyal kanit blogu
+          kaldirildi: arkasinda gercek yorum/puan verisi yoktu.
+          Gercek yorumlar toplandiginda (reviews metafield'lari dolunca) asagidaki
+          Product semasindaki aggregateRating kendiliginden basmaya baslar.
+        {%- endcomment -%}
+
+        <div class="product-desc">
+          {{ product.description }}
+        </div>
+
+        {% render 'kablolama-video', video: product.metafields.custom.kablolama_video.value %}
+
+        {%- if product.metafields.custom.pinout != blank -%}
+        <div class="product-pinout" style="margin-top:26px; background: var(--paper-tint); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px;">
+          <h3 style="margin:0 0 10px; font-weight:700;">Pin ve Bağlantı Noktaları</h3>
+          <p style="margin:0; font-size:.93rem; line-height:1.7;">{{ product.metafields.custom.pinout.value | newline_to_br }}</p>
+        </div>
+        {%- endif -%}
+
+        {%- comment -%} Judge.me gibi uygulama bloklarının (yorum widget'ı vb.) eklenebileceği alan. Tema düzenleyicisinden bu bölüme "Uygulama bloğu ekle" ile eklenebilir. {%- endcomment -%}
+        <div class="product-app-blocks">
+          {%- for block in section.blocks -%}
+            {%- render block -%}
+          {%- endfor -%}
+        </div>
+      </div>
+    </div>
+
+    {%- assign related_collection = product.collections.first -%}
+    {%- assign coll_total = 0 -%}
+    {%- if related_collection -%}{%- assign coll_total = related_collection.products_count -%}{%- endif -%}
+
+    {%- assign type_pool_size = 0 -%}
+    {%- if product.type != blank -%}
+      {%- assign type_pool = collections.all.products | where: 'type', product.type -%}
+      {%- assign type_pool_size = type_pool.size -%}
+    {%- endif -%}
+
+    {%- assign ts = 'now' | date: '%s' -%}
+    {%- assign shown_a = 0 -%}
+    {%- assign excluded = '|' -%}
+
+    {%- if type_pool_size > 1 -%}
+      {%- assign seed_a = product.id | plus: ts -%}
+      {%- assign start_a = seed_a | modulo: type_pool_size -%}
+      {%- capture grid_a -%}
+        {%- for offset in (0..type_pool_size) -%}
+          {%- if shown_a >= 4 -%}{%- break -%}{%- endif -%}
+          {%- assign idx = offset | plus: start_a | modulo: type_pool_size -%}
+          {%- assign candidate = type_pool[idx] -%}
+          {%- if candidate and candidate.id != product.id -%}
+            {%- capture check_token_a -%}|{{ candidate.id }}|{%- endcapture -%}
+            {%- unless excluded contains check_token_a -%}
+              {% render 'product-card', product: candidate %}
+              {%- assign shown_a = shown_a | plus: 1 -%}
+              {%- assign excluded = excluded | append: candidate.id | append: '|' -%}
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+    {%- elsif coll_total > 1 -%}
+      {%- assign seed_a = product.id | plus: ts -%}
+      {%- assign start_a = seed_a | modulo: coll_total -%}
+      {%- capture grid_a -%}
+        {%- for offset in (0..coll_total) -%}
+          {%- if shown_a >= 4 -%}{%- break -%}{%- endif -%}
+          {%- assign idx = offset | plus: start_a | modulo: coll_total -%}
+          {%- assign candidate = related_collection.products[idx] -%}
+          {%- if candidate and candidate.id != product.id -%}
+            {%- capture check_token_a -%}|{{ candidate.id }}|{%- endcapture -%}
+            {%- unless excluded contains check_token_a -%}
+              {% render 'product-card', product: candidate %}
+              {%- assign shown_a = shown_a | plus: 1 -%}
+              {%- assign excluded = excluded | append: candidate.id | append: '|' -%}
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+    {%- endif -%}
+
+    {%- assign shown_b = 0 -%}
+    {%- if coll_total > 1 -%}
+      {%- assign half = coll_total | divided_by: 2 -%}
+      {%- assign seed_b = product.id | plus: ts | plus: half | plus: 7 -%}
+      {%- assign start_b = seed_b | modulo: coll_total -%}
+      {%- capture grid_b -%}
+        {%- for offset in (0..coll_total) -%}
+          {%- if shown_b >= 4 -%}{%- break -%}{%- endif -%}
+          {%- assign idx = offset | plus: start_b | modulo: coll_total -%}
+          {%- assign candidate = related_collection.products[idx] -%}
+          {%- if candidate and candidate.id != product.id -%}
+            {%- capture check_token_b -%}|{{ candidate.id }}|{%- endcapture -%}
+            {%- unless excluded contains check_token_b -%}
+              {% render 'product-card', product: candidate %}
+              {%- assign shown_b = shown_b | plus: 1 -%}
+              {%- assign excluded = excluded | append: candidate.id | append: '|' -%}
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+    {%- endif -%}
+
+    {%- if shown_a > 0 -%}
+      <div class="related-products">
+        <div class="section-head"><h2>Sıkça birlikte alınanlar</h2></div>
+        <div class="band-divider" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="grid grid--products">{{ grid_a }}</div>
+      </div>
+    {%- endif -%}
+
+    {%- if shown_b > 0 -%}
+      <div class="related-products">
+        <div class="section-head">
+          <h2>Bunlar da ilginizi çekebilir</h2>
+          {%- if related_collection -%}<a class="section-link" href="{{ related_collection.url }}">Tümünü gör →</a>{%- endif -%}
+        </div>
+        <div class="band-divider" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="grid grid--products">{{ grid_b }}</div>
+      </div>
+    {%- endif -%}
+  </div>
+
+  {%- comment -%} Google zengin sonuçları için ürün yapısal verisi (Schema.org Product) {%- endcomment -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": {{ product.title | json }},
+    "description": {{ product.description | strip_html | strip_newlines | truncate: 300 | json }},
+    "sku": {{ product.selected_or_first_available_variant.sku | json }},
+    {%- if product.selected_or_first_available_variant.barcode != blank -%}
+    "mpn": {{ product.selected_or_first_available_variant.barcode | json }},
+    {%- endif -%}
+    "image": [
+      {%- for image in product.images limit: 5 -%}
+        {{ image | image_url: width: 1200 | prepend: "https:" | json }}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ],
+    "brand": { "@type": "Brand", "name": {{ shop.name | json }} },
+    "offers": {
+      "@type": "Offer",
+      "url": {{ canonical_url | json }},
+      "priceCurrency": {{ shop.currency | json }},
+      "price": "{{ product.selected_or_first_available_variant.price | money_without_currency | remove: ',' }}",
+      "availability": "https://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": { "@id": "{{ shop.url }}/#organization" }
+    }
+    {%- if product.metafields.reviews.rating.value.rating and product.metafields.reviews.rating_count.value > 0 -%}
+    ,"aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "{{ product.metafields.reviews.rating.value.rating }}",
+      "reviewCount": "{{ product.metafields.reviews.rating_count.value }}"
+    }
+    {%- endif -%}
+  }
+  </script>
+</section>
+
+{% schema %}
+{
+  "name": "Ürün Sayfası",
+  "settings": [],
+  "blocks": [
+    { "type": "@app" }
+  ]
+}
+{% endschema %}
