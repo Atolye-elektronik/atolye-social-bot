@@ -89,6 +89,8 @@ ROB={ # sku: (hero_kaynak, (kablo,p1,p2))
 'AEIRRAK-LI':('montaj-ir',('kablo-ir-2',.5,.8)),
 'AECIZGIRBT-LI':('montaj-cizgi',('kablo-cizgi-2',.6,.9)),
 'AECIZGIRBT':(('montaj-engel',.3),('kablo-cizgi-2',.6,.9)),
+'AEHC06RAK':(('montaj-engel',.3),('kablo-bt-2',.6,.8)),
+'AEIRRAK':(('montaj-engel',.3),('kablo-ir-2',.5,.8)),
 'AEHC06RAK-LI':('montaj-bt',('kablo-bt-2',.6,.8)),
 'AE3IN1ROBOT-LI':('montaj-3u1',('kablo-3u1-2',.8,.97)),
 'AE3IN1ROBOT':(('montaj-engel',.3),('kablo-3u1-2',.8,.97)),
