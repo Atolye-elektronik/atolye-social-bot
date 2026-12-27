@@ -130,6 +130,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b30dfdb-c420-cb34-0b69-d10806060606",
+      "status": "Open",
+      "customerId": "f7426732-fa02-4ca6-9da7-577a8fbece86",
+      "orderDate": "2026-12-27T12:52:26",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62755617736823",
+      "packageNumber": "5561773682",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Kabil Cd. no:39 ÖVEÇLER ÇANKAYA Ankara",
+      "recipientName": "dilek cangüzel",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "ÖVEÇLER",
+      "shippingTown": "ÇANKAYA",
+      "shippingCity": "Ankara",
+      "email": "4027632984_5561773682@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Dilek Cangüzel",
+      "billingAddress": "493. Sokak No: 6 / 6 GENERAL ZEKİ DOĞAN MAMAK Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "MAMAK",
+      "billingDistrict": "GENERAL ZEKİ DOĞAN",
+      "billingPostalCode": "",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1429.15
+      },
+      "items": [
+        {
+          "lineItemId": "6b30dfdb-2023-0d55-80e4-be9e06060606",
+          "listingId": "f38fe6ca-716e-4e21-8049-3512cd6400d5",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000RL9ERC",
+          "merchantSku": "AE4WD3IN1-LI",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1429.15
+          },
+          "vat": 238.19,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1429.15
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 323.82
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 369.85
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 369.85
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1799
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1799
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 4WD 3'ü 1 Arada Robot Araba Kiti 18650 Pil Yuvalı - Bluetooth + Ir Kumanda + Engelden Kaçan",
+          "orderNumber": "4027632984",
+          "orderDate": "2026-12-27T12:52:26",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2920000600315",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003337897826.jpg",
+          "deci": 3
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "seçkin cangüzel",
+      "estimatedArrivalDate": "2026-12-30T16:30:00Z",
+      "totalDeci": 3,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
