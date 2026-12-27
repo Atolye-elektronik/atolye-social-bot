@@ -1,0 +1,157 @@
+<section class="section">
+  <div class="container">
+    {%- paginate blog.articles by 100 -%}
+      {%- assign tagli = false -%}
+      {%- if current_tags.size > 0 -%}{%- assign tagli = true -%}{%- endif -%}
+      <h1>{{ blog.title }}{% if tagli %} — {{ current_tags | join: ', ' }}{% endif %}</h1>
+      <div class="band-divider" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+      <div class="blog-tools" data-blog-tools>
+        <label class="blog-search">
+          <span class="visually-hidden">Blogda ara</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" placeholder="Blogda ara: robot, sensör, RFID, ESP32..." data-blog-search autocomplete="off">
+        </label>
+        <nav class="blog-cats" aria-label="Blog kategorileri">
+          {%- capture kats -%}
+tumu|Tümü|
+robot-kitleri|Robot Kitleri|robot-kitleri
+hazir-proje-kitleri|Hazır Proje Kitleri|hazir-proje-kitleri
+arduino-setleri|Arduino Setleri|arduino-setleri
+esp32|ESP32 / Wi-Fi|esp32
+sesli|Sesli Projeler|sesli
+malzeme-rehberi|Malzeme Rehberi (Bu Nedir?)|malzeme-rehberi
+rehber|Hangisini Almalıyım?|rehber karsilastirma
+robot-yarismasi|Robot Yarışması / TÜBİTAK|robot-yarismasi tubitak
+meslek-lisesi|Meslek Lisesi|mesleklisesi meslek-lisesi
+atolye|Atölye ve Fen|atolye lehim fen-deney havya
+          {%- endcapture -%}
+          {%- assign satirlar = kats | strip | split: '
+' -%}
+          {%- for s in satirlar -%}
+            {%- assign p = s | strip | split: '|' -%}
+            {%- if tagli -%}
+              <a class="blog-cat" href="{% if p[0] == 'tumu' %}{{ blog.url }}{% else %}{{ blog.url }}?kategori={{ p[0] }}{% endif %}">{{ p[1] }}</a>
+            {%- else -%}
+              <a class="blog-cat{% if forloop.first %} is-active{% endif %}" href="{{ blog.url }}?kategori={{ p[0] }}" data-cat="{{ p[0] }}" data-tags="{{ p[2] }}">{{ p[1] }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        </nav>
+        <p class="blog-count" data-blog-count aria-live="polite">{{ blog.articles.size }} yazı</p>
+      </div>
+
+      <div class="grid grid--blog" data-blog-grid>
+        {%- for article in blog.articles -%}
+          {%- capture th -%}{% for t in article.tags %}{{ t | handle }} {% endfor %}{%- endcapture -%}
+          <a href="{{ article.url }}" class="blog-card" data-blog-card data-tags=" {{ th | strip }} "
+             data-text="{{ article.tags | join: ' ' | escape }}">
+            {%- if article.image -%}
+              <div class="blog-card__media">
+                <img src="{{ article.image | image_url: width: 480 }}"
+                     alt="{{ article.image.alt | default: article.title | escape }}"
+                     loading="lazy" width="480" height="320">
+              </div>
+            {%- else -%}
+              <div class="blog-card__media"></div>
+            {%- endif -%}
+            <div class="blog-card__body">
+              <span class="blog-card__date">{{ article.published_at | date: '%d %B %Y' }}</span>
+              <h2 class="blog-card__title">{{ article.title }}</h2>
+              <p class="blog-card__excerpt">{{ article.excerpt_or_content | strip_html | truncate: 110 }}</p>
+            </div>
+          </a>
+        {%- endfor -%}
+      </div>
+      <p class="blog-empty" data-blog-empty hidden>Aradığın yazıyı bulamadık. Başka bir kelime dene ya da <a href="https://wa.me/{{ settings.whatsapp }}" target="_blank" rel="noopener">bize sor</a>.</p>
+      <div class="blog-more"><button type="button" class="btn btn--ghost" data-blog-more hidden>Daha fazla yazı göster</button></div>
+      {%- if paginate.pages > 1 -%}
+        <nav class="pagination" aria-label="Sayfalama">{{ paginate | default_pagination }}</nav>
+      {%- endif -%}
+    {%- endpaginate -%}
+  </div>
+</section>
+
+<style>
+  .blog-card[hidden],[data-blog-more][hidden],.blog-empty[hidden]{display:none!important}
+  .blog-tools{display:flex;flex-direction:column;gap:14px;margin:6px 0 22px}
+  .blog-search{display:flex;align-items:center;gap:10px;border:1px solid var(--line,#d9dee7);border-radius:999px;padding:10px 16px;background:#fff;max-width:560px}
+  .blog-search svg{flex:none;opacity:.55}
+  .blog-search input{border:0;outline:0;flex:1;font:inherit;font-size:1rem;background:transparent;min-width:0}
+  .blog-search:focus-within{border-color:#e8ba58;box-shadow:0 0 0 3px rgba(232,186,88,.25)}
+  .blog-cats{display:flex;flex-wrap:wrap;gap:8px}
+  .blog-cat{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--line,#d9dee7);font-size:.9rem;font-weight:600;text-decoration:none;color:inherit;background:#fff;white-space:nowrap}
+  .blog-cat:hover{border-color:#e8ba58}
+  .blog-cat.is-active{background:#091830;border-color:#091830;color:#fff}
+  .blog-cat:focus-visible{outline:2px solid #e8ba58;outline-offset:2px}
+  .blog-count{margin:0;font-size:.9rem;color:var(--ink-soft,#5b6577)}
+  .blog-empty{text-align:center;padding:30px 0}
+  .blog-more{display:flex;justify-content:center;margin:26px 0 8px}
+  .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media (max-width:640px){.blog-cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}}
+</style>
+
+<script>
+(function () {
+  var grid = document.querySelector('[data-blog-grid]');
+  var tools = document.querySelector('[data-blog-tools]');
+  if (!grid || !tools) return;
+  var cards = [].slice.call(grid.querySelectorAll('[data-blog-card]'));
+  var chips = [].slice.call(tools.querySelectorAll('[data-cat]'));
+  var input = tools.querySelector('[data-blog-search]');
+  var countEl = tools.querySelector('[data-blog-count]');
+  var moreBtn = document.querySelector('[data-blog-more]');
+  var emptyEl = document.querySelector('[data-blog-empty]');
+  var STEP = 12, shown = STEP, cat = null, q = '';
+  function norm(s) {
+    return (s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/ğ/g, 'g').replace(/ü/g, 'u').replace(/ş/g, 's').replace(/ö/g, 'o').replace(/ç/g, 'c').replace(/[^a-z0-9 ]+/g, ' ');
+  }
+  cards.forEach(function (c) { c._t = norm(c.textContent + ' ' + c.getAttribute('data-text')); });
+  function eslesir(metin, w) {
+    if (metin.indexOf(w) !== -1) return true;
+    var kok = w.replace(/(lari|leri|lar|ler)$/, '');
+    return kok.length > 2 && kok !== w && metin.indexOf(kok) !== -1;
+  }
+  function render() {
+    var tags = cat && cat.getAttribute('data-tags') ? cat.getAttribute('data-tags').split(' ') : null;
+    var words = norm(q).split(' ').filter(Boolean);
+    var hits = cards.filter(function (c) {
+      if (tags && !tags.some(function (t) { return c.getAttribute('data-tags').indexOf(' ' + t + ' ') !== -1; })) return false;
+      return words.every(function (w) { return eslesir(c._t, w); });
+    });
+    cards.forEach(function (c) { c.hidden = true; });
+    hits.forEach(function (c, i) { c.hidden = i >= shown; });
+    countEl.textContent = hits.length + ' yazı' + (cat && cat.getAttribute('data-tags') ? ' · ' + cat.textContent : '');
+    moreBtn.hidden = hits.length <= shown;
+    if (!moreBtn.hidden) moreBtn.textContent = 'Daha fazla yazı göster (' + (hits.length - shown) + ' yazı daha)';
+    emptyEl.hidden = hits.length > 0;
+  }
+  function pick(chip, push) {
+    chips.forEach(function (c) { c.classList.toggle('is-active', c === chip); });
+    cat = chip; shown = STEP; render();
+    if (push) {
+      var u = new URL(location.href);
+      if (chip.getAttribute('data-cat') === 'tumu') u.searchParams.delete('kategori'); else u.searchParams.set('kategori', chip.getAttribute('data-cat'));
+      history.replaceState(null, '', u);
+    }
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function (e) { e.preventDefault(); input.value = ''; q = ''; pick(chip, true); });
+  });
+  var t;
+  function ara() {
+    clearTimeout(t);
+    q = input.value; shown = STEP;
+    if (q.trim() && cat !== chips[0]) pick(chips[0], true); else render();
+  }
+  input.addEventListener('input', function () { clearTimeout(t); t = setTimeout(ara, 120); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter') return;
+    e.preventDefault(); ara(); input.blur();
+    countEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+  moreBtn.addEventListener('click', function () { shown += STEP; render(); });
+  var k = new URL(location.href).searchParams.get('kategori');
+  var start = chips.filter(function (c) { return c.getAttribute('data-cat') === k; })[0] || chips[0];
+  if (start) pick(start, false); else render();
+})();
+</script>
