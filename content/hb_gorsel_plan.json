@@ -97,6 +97,7 @@
   "gorseller": [
    "https://productimages.hepsiburada.net/productimages-777/110001994062897.jpg",
    "https://productimages.hepsiburada.net/productimages-777/110001994062898.jpg",
+   "posts/media/urun-foto/video-kurulum/AERTCPS-video.jpg",
    "posts/media/urun-foto/hb-20aralik/AERTCPS-3.jpg",
    "https://productimages.hepsiburada.net/productimages-777/110001994064300.jpg",
    "https://productimages.hepsiburada.net/productimages-777/110001994064301.jpg"
@@ -315,6 +316,7 @@
   "gorseller": [
    "posts/media/urun-foto/sesli/AEHSPS-SES-kapak.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/sesli-pir-alarm-kiti.jpg",
+   "posts/media/urun-foto/video-kurulum/AEHSPS-SES-video.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-ust-3x2_e0041e61-01e6-44ef-a90d-ba74b0489cfd.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-pinout-3x2.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-hoparlor-arka-3x2_2a0b0509-5a42-4235-9722-88967f2308f2.jpg"
@@ -325,9 +327,246 @@
   "gorseller": [
    "posts/media/urun-foto/sesli/AERTCPS-SES-kapak.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/sesli-rtc-saat-kiti.jpg",
+   "posts/media/urun-foto/video-kurulum/AERTCPS-SES-video.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-ust-3x2_7f086169-46bf-4945-82ce-79a3f91c7878.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-dfp-pinout-3x2.jpg",
    "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/AEDFPSET-hoparlor-arka-3x2_465aee36-3a12-46ee-8d83-c342a24bd56d.jpg"
+  ]
+ },
+ "HBCV0000H1800P": {
+  "stokKodu": "AERFIDPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110001965026792.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001965026793.jpg",
+   "posts/media/urun-foto/video-kurulum/AERFIDPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001965026794.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001965026795.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001965026796.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001965026797.jpg"
+  ]
+ },
+ "HBCV0000H3P4R6": {
+  "stokKodu": "AEHSPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110001971894023.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001971894024.jpg",
+   "posts/media/urun-foto/video-kurulum/AEHSPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001971894025.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001971894026.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001971894027.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001971894028.jpg"
+  ]
+ },
+ "HBCV0000HBCLS2": {
+  "stokKodu": "AEDHT11PS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110001994054212.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001994054213.jpg",
+   "posts/media/urun-foto/video-kurulum/AEDHT11PS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001994054214.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001994054215.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001994054216.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001994054217.jpg"
+  ]
+ },
+ "HBCV0000HCL1XB": {
+  "stokKodu": "AESTEPPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110001997691107.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001997691108.jpg",
+   "posts/media/urun-foto/video-kurulum/AESTEPPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001997691109.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001997691110.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110001997691111.jpg"
+  ]
+ },
+ "HBCV0000RJB940": {
+  "stokKodu": "AEPARKPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003659432466.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003659432467.jpg",
+   "posts/media/urun-foto/video-kurulum/AEPARKPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256417572.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256417573.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256417574.jpg"
+  ]
+ },
+ "HBCV0000RJBSZ6": {
+  "stokKodu": "AERADARPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003659424126.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003659424127.jpg",
+   "posts/media/urun-foto/video-kurulum/AERADARPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256450793.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256450794.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256450795.jpg"
+  ]
+ },
+ "HBCV0000RJBLJX": {
+  "stokKodu": "AEFANPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003487226947.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256435426.jpg",
+   "posts/media/urun-foto/video-kurulum/AEFANPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487226948.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256435427.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256435428.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256435429.jpg"
+  ]
+ },
+ "HBCV0000RJC5VU": {
+  "stokKodu": "AEGUNESPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003487233704.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003421501739.jpg",
+   "posts/media/urun-foto/video-kurulum/AEGUNESPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487233705.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256476300.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256476302.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256476303.jpg"
+  ]
+ },
+ "HBCV0000RJC7IL": {
+  "stokKodu": "AEBTEVPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003256479075.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487414462.jpg",
+   "posts/media/urun-foto/video-kurulum/AEBTEVPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256479074.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256479072.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487414463.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256479073.jpg"
+  ]
+ },
+ "HBCV0000RJB69N": {
+  "stokKodu": "AERFIDLCD",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003487455121.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256409760.jpg",
+   "posts/media/urun-foto/video-kurulum/AERFIDLCD-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487455122.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256409761.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256409762.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256409763.jpg"
+  ]
+ },
+ "HBCV0000RJCAYP": {
+  "stokKodu": "AETRAFIKPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003256488051.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487449255.jpg",
+   "posts/media/urun-foto/video-kurulum/AETRAFIKPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256488050.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256484348.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487449256.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003256484349.jpg"
+  ]
+ },
+ "HBCV0000RNC617": {
+  "stokKodu": "AEESPEVPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003413396230.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265888795.jpg",
+   "posts/media/urun-foto/video-kurulum/AEESPEVPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487450756.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265888796.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265888797.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265888798.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003413396231.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003413396232.jpg"
+  ]
+ },
+ "HBCV0000RNDT3M": {
+  "stokKodu": "AEESPHAVAPS",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003413002789.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265974106.jpg",
+   "posts/media/urun-foto/video-kurulum/AEESPHAVAPS-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003487477853.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265974107.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265974108.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003265974109.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003413002790.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003413002791.jpg"
+  ]
+ },
+ "HBCV0000TOKZ2P": {
+  "stokKodu": "AEPARKPS-SES",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003659423226.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003659423227.jpg",
+   "posts/media/urun-foto/video-kurulum/AEPARKPS-SES-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430068379.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430056644.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430056645.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430056646.jpg"
+  ]
+ },
+ "HBCV0000TOL4H1": {
+  "stokKodu": "AERADARPS-SES",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003659424074.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003659424075.jpg",
+   "posts/media/urun-foto/video-kurulum/AERADARPS-SES-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430073235.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430056644.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430056645.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430056646.jpg"
+  ]
+ },
+ "HBCV0000TOKOFA": {
+  "stokKodu": "AERFIDLCD-SES",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003511373470.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430058602.jpg",
+   "posts/media/urun-foto/video-kurulum/AERFIDLCD-SES-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430058603.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430058604.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430058605.jpg"
+  ]
+ },
+ "HBCV0000TOKYTX": {
+  "stokKodu": "AEBTEVPS-SES",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003510973574.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430067924.jpg",
+   "posts/media/urun-foto/video-kurulum/AEBTEVPS-SES-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430067925.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430067926.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430067927.jpg"
+  ]
+ },
+ "HBCV0000TOL3DH": {
+  "stokKodu": "AETRAFIKPS-SES",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003510973573.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430072605.jpg",
+   "posts/media/urun-foto/video-kurulum/AETRAFIKPS-SES-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430072606.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430072607.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430072608.jpg"
+  ]
+ },
+ "HBCV0000TOKOHZ": {
+  "stokKodu": "AERFIDPS-SES",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003511374706.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430057193.jpg",
+   "posts/media/urun-foto/video-kurulum/AERFIDPS-SES-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430057194.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430057195.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003430057196.jpg"
+  ]
+ },
+ "HBCV0000TP960L": {
+  "stokKodu": "AEDFPUNOSET",
+  "gorseller": [
+   "https://productimages.hepsiburada.net/productimages-777/110003511374199.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003431955047.jpg",
+   "posts/media/urun-foto/video-kurulum/AEDFPUNOSET-video.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003431955048.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003431955049.jpg",
+   "https://productimages.hepsiburada.net/productimages-777/110003431955750.jpg"
   ]
  }
 }
