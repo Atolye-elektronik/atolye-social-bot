@@ -1439,6 +1439,48 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AEILKROBOT-LI": {
+   "variant": 69891522232549,
+   "item": 71907717972197,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AELABIRENT": {
+   "variant": 69891523936485,
+   "item": 71907719676133,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AECIZIMESP-LI": {
+   "variant": 69891526525157,
+   "item": 71907722264805,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DILKGOVDE": {
+   "variant": 69891527114981,
+   "item": 71907722821861,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DLABGOVDE": {
+   "variant": 69891527999717,
+   "item": 71907724001509,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DCIZIMESPGOVDE": {
+   "variant": 69891528032485,
+   "item": 71907724034277,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {

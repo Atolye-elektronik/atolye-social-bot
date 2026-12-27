@@ -23,7 +23,10 @@
   "AE3DKABUKUGUR": "Kartla kodlama robotu ugur bocegi 3D kabuk (25.12; K2 Pro baski; stok = basilan adet)",
   "AE3DKABUKSES": "ESP32 sesli robot 3D kabuk (25.12; K2 Pro baski; stok = basilan adet)",
   "AE3DKABUKBEKCI": "ESP32 bekci robot 3D kabuk (25.12; K2 Pro baski; stok = basilan adet)",
-  "AE3DCIZIMGOVDE": "Cizim robotu kaplumbaga 3D govde seti: taban, kabuk, ust kat, 2 jant + 2 TPU lastik, kalem bilezigi, 2 kayak (26.12; K2 Pro baski; stok = basilan set). M3 vida/somun takipsiz."
+  "AE3DCIZIMGOVDE": "Cizim robotu kaplumbaga 3D govde seti: taban, kabuk, ust kat, 2 jant + 2 TPU lastik, kalem bilezigi, 2 kayak (26.12; K2 Pro baski; stok = basilan set). M3 vida/somun takipsiz.",
+  "AE3DILKGOVDE": "Ilk Robotum 3D govde seti (27.12; K2 Pro baski; stok = basilan set). M3 vida, anahtar takipsiz.",
+  "AE3DCIZIMESPGOVDE": "Telefonlu cizim robotu 3D govde seti (27.12; ust kat ESP32 yarikli; stok = basilan set). M3 vida/somun takipsiz.",
+  "AE3DLABGOVDE": "Labirent robotu 3D govde seti (27.12; stok = basilan set). Set recetesi parcalar alininca eklenecek (N20 enkoderli, DRV8833, MPU6050, TCRT5000 stokta yok)."
  },
  "coklu_paket": {
   "AEKRK5": {
@@ -2671,6 +2674,52 @@
    ],
    [
     "AE3DCIZIMGOVDE",
+    1
+   ],
+   [
+    "AEJK2040",
+    1
+   ]
+  ],
+  "AECIZIMESP-LI": [
+   [
+    "AEESP32-30",
+    1
+   ],
+   [
+    "AE28BYJ48",
+    2
+   ],
+   [
+    "AESG90",
+    1
+   ],
+   [
+    "AELM2596",
+    1
+   ],
+   [
+    "AEPY18650",
+    1
+   ],
+   [
+    "AEBTN6X6",
+    1
+   ],
+   [
+    "AEBBKUCUK",
+    1
+   ],
+   [
+    "AEJK2040DD",
+    1
+   ],
+   [
+    "AEJK2040DE",
+    1
+   ],
+   [
+    "AE3DCIZIMESPGOVDE",
     1
    ],
    [
