@@ -2134,6 +2134,10 @@
    [
     "AEJK2040DE",
     1
+   ],
+   [
+    "AEJK2040",
+    1
    ]
   ],
   "AEDFPSET": [
@@ -2534,11 +2538,19 @@
     3
    ],
    [
+    "AEBBKUCUK",
+    1
+   ],
+   [
     "AEJK2040DD",
     1
    ],
    [
     "AEJK2040DE",
+    1
+   ],
+   [
+    "AEJK2040",
     1
    ]
   ],
@@ -2604,14 +2616,6 @@
    [
     "AE3DKABUKSES",
     1
-   ],
-   [
-    "AEBBKUCUK",
-    1
-   ],
-   [
-    "AEJK2040",
-    1
    ]
   ],
   "AEESPBEKCI-LI": [
@@ -2629,14 +2633,6 @@
    ],
    [
     "AE3DKABUKBEKCI",
-    1
-   ],
-   [
-    "AEBBKUCUK",
-    1
-   ],
-   [
-    "AEJK2040",
     1
    ]
   ],
