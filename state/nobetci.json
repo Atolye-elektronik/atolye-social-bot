@@ -1,5 +1,5 @@
 {
-  "kontrol": "2026-12-27T23:16:37.155815+00:00",
+  "kontrol": "2026-12-28T03:19:14.311865+00:00",
   "akislar": [
     {
       "dosya": "bayram.yml",
@@ -7,7 +7,7 @@
       "beklenen": "2026-12-27T05:00:00+00:00",
       "son_basarili": "2026-12-27T11:40:11+00:00",
       "son_kosu": "2026-12-27T11:40:11+00:00",
-      "gecikme_dk": 1096,
+      "gecikme_dk": 1339,
       "kacti": false,
       "hatali": false
     },
@@ -17,7 +17,7 @@
       "beklenen": "2026-12-27T10:30:00+00:00",
       "son_basarili": "2026-12-27T17:01:55+00:00",
       "son_kosu": "2026-12-27T17:01:55+00:00",
-      "gecikme_dk": 766,
+      "gecikme_dk": 1009,
       "kacti": false,
       "hatali": false
     },
@@ -27,7 +27,7 @@
       "beklenen": "2026-12-27T19:50:00+00:00",
       "son_basarili": "2026-12-27T20:34:31+00:00",
       "son_kosu": "2026-12-27T20:34:31+00:00",
-      "gecikme_dk": 206,
+      "gecikme_dk": 449,
       "kacti": false,
       "hatali": false
     },
@@ -37,7 +37,7 @@
       "beklenen": "2026-12-27T01:00:00+00:00",
       "son_basarili": null,
       "son_kosu": "2026-12-13T14:15:05+00:00",
-      "gecikme_dk": 1336,
+      "gecikme_dk": 1579,
       "kacti": true,
       "hatali": false
     },
@@ -47,7 +47,7 @@
       "beklenen": "2026-12-21T04:30:00+00:00",
       "son_basarili": "2026-12-21T12:12:09+00:00",
       "son_kosu": "2026-12-21T12:12:09+00:00",
-      "gecikme_dk": 9766,
+      "gecikme_dk": 10009,
       "kacti": false,
       "hatali": false
     },
@@ -55,9 +55,9 @@
       "dosya": "pazaryeri-sync.yml",
       "ad": "Pazaryeri siparis senkronu",
       "beklenen": "2026-12-27T20:13:00+00:00",
-      "son_basarili": "2026-12-27T22:10:50+00:00",
-      "son_kosu": "2026-12-27T22:10:50+00:00",
-      "gecikme_dk": 183,
+      "son_basarili": "2026-12-27T23:44:51+00:00",
+      "son_kosu": "2026-12-27T23:44:51+00:00",
+      "gecikme_dk": 426,
       "kacti": false,
       "hatali": false
     },
@@ -67,7 +67,7 @@
       "beklenen": "2026-12-27T18:37:00+00:00",
       "son_basarili": "2026-12-27T22:35:49+00:00",
       "son_kosu": "2026-12-27T22:35:49+00:00",
-      "gecikme_dk": 279,
+      "gecikme_dk": 522,
       "kacti": false,
       "hatali": false
     },
@@ -77,17 +77,17 @@
       "beklenen": "2026-12-27T17:30:00+00:00",
       "son_basarili": "2026-12-27T21:30:33+00:00",
       "son_kosu": "2026-12-27T21:30:33+00:00",
-      "gecikme_dk": 346,
+      "gecikme_dk": 589,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "stok-siparis.yml",
       "ad": "Stok merkezi - siparis toplama",
-      "beklenen": "2026-12-27T22:55:00+00:00",
-      "son_basarili": "2026-12-27T22:55:03+00:00",
-      "son_kosu": "2026-12-27T22:55:03+00:00",
-      "gecikme_dk": 21,
+      "beklenen": "2026-12-28T02:55:00+00:00",
+      "son_basarili": "2026-12-28T03:10:32+00:00",
+      "son_kosu": "2026-12-28T03:10:32+00:00",
+      "gecikme_dk": 24,
       "kacti": false,
       "hatali": false
     },
@@ -95,9 +95,9 @@
       "dosya": "telegram-ozet.yml",
       "ad": "Telegram gunluk ozet",
       "beklenen": "2026-12-27T20:55:00+00:00",
-      "son_basarili": "2026-12-27T23:00:22+00:00",
-      "son_kosu": "2026-12-27T23:00:22+00:00",
-      "gecikme_dk": 141,
+      "son_basarili": "2026-12-28T00:20:07+00:00",
+      "son_kosu": "2026-12-28T00:20:07+00:00",
+      "gecikme_dk": 384,
       "kacti": false,
       "hatali": false
     },
@@ -107,17 +107,17 @@
       "beklenen": "2026-12-01T04:00:00+00:00",
       "son_basarili": "2026-11-01T10:53:15+00:00",
       "son_kosu": "2026-12-01T22:03:52+00:00",
-      "gecikme_dk": 38596,
+      "gecikme_dk": 38839,
       "kacti": false,
       "hatali": true
     },
     {
       "dosya": "tiktok-zamanla.yml",
       "ad": "TikTok kuyruk zamanlama",
-      "beklenen": "2026-12-27T05:15:00+00:00",
+      "beklenen": "2026-12-27T17:23:00+00:00",
       "son_basarili": "2026-12-27T21:29:15+00:00",
       "son_kosu": "2026-12-27T21:29:15+00:00",
-      "gecikme_dk": 1081,
+      "gecikme_dk": 596,
       "kacti": false,
       "hatali": false
     },
@@ -127,7 +127,7 @@
       "beklenen": "2026-12-27T05:30:00+00:00",
       "son_basarili": "2026-12-27T11:58:07+00:00",
       "son_kosu": "2026-12-27T11:58:07+00:00",
-      "gecikme_dk": 1066,
+      "gecikme_dk": 1309,
       "kacti": false,
       "hatali": false
     }
