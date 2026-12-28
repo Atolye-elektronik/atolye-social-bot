@@ -1481,6 +1481,20 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AEROBOTKOL-LI": {
+   "variant": 69935339241701,
+   "item": 71952022962405,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DKOLGOVDE": {
+   "variant": 69935339340005,
+   "item": 71952023060709,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {
