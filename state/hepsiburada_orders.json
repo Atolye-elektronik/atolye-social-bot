@@ -522,21 +522,21 @@
       }
     },
     {
-      "id": "6b321544-ea25-8061-90b3-881d06060606",
+      "id": "6b321e68-b543-1233-3ea3-894506060606",
       "status": "Open",
       "customerId": "3debb61b-3ec2-43f5-9067-0ab04296df7a",
       "orderDate": "2026-12-28T10:52:35",
       "dueDate": "2026-12-28T18:30:00",
-      "barcode": "62955621615312",
-      "packageNumber": "5562161531",
-      "cargoCompany": "Sürat Kargo",
+      "barcode": "62755621871433",
+      "packageNumber": "5562187143",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "İSTANBUL CD. NO:94\nASPİLİÇ FABRİKASI CAMİCEDİT OSMANELİ Bilecik",
       "recipientName": "MUSTAFA TURAN",
       "shippingCountryCode": "TR",
       "shippingDistrict": "CAMİCEDİT",
       "shippingTown": "OSMANELİ",
       "shippingCity": "Bilecik",
-      "email": "4338723448_5562161531@hepsifatura.com",
+      "email": "4338723448_5562187143@hepsifatura.com",
       "phoneNumber": "",
       "companyName": "AS OFİS DAMIZLIK YUMURTA YEM GIDA SAN. VE TİC. A.Ş. ",
       "billingAddress": "2176. CD. NO:9/9 SÖĞÜTÖZÜ ÇANKAYA Ankara",
@@ -646,6 +646,142 @@
       "customerName": "ASPİLİÇ ASOFİS",
       "estimatedArrivalDate": "2027-01-04T15:30:00Z",
       "totalDeci": 1.7,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b3228b9-e15e-78f0-4372-751806060606",
+      "status": "Open",
+      "customerId": "6e723ec7-f32d-4dfa-889f-902b5fd77a86",
+      "orderDate": "2026-12-28T12:15:33",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955622117899",
+      "packageNumber": "5562211789",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "Atatürk Cd. Kutludüğün Borsa İstanbul Çok Programlı Anadolu Lisesi No:102 KUTLUDÜĞÜN MAMAK Ankara",
+      "recipientName": "rıdvan koçak",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KUTLUDÜĞÜN",
+      "shippingTown": "MAMAK",
+      "shippingCity": "Ankara",
+      "email": "4309257517_5562211789@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Rıdvan Koçak",
+      "billingAddress": "Yenibayındır mahallesi 1928. Cadde Hilal apartmanı no:1/5 YENİ BAYINDIR MAMAK Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "MAMAK",
+      "billingDistrict": "YENİ BAYINDIR",
+      "billingPostalCode": "06270",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1170.45
+      },
+      "items": [
+        {
+          "lineItemId": "6b3228b6-fc6c-1437-7c9b-c30c06060606",
+          "listingId": "fe338885-2dca-43a0-87e5-b5646c9d6925",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000FU7PJL",
+          "merchantSku": "AEUNOR3",
+          "quantity": 3,
+          "price": {
+            "currency": "TRY",
+            "amount": 390.15
+          },
+          "vat": 195.08,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1170.45
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 82.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 68.84999
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 206.55
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 458.99999
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1377
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [
+            {
+              "name": "Renk",
+              "value": "Mavi",
+              "displayName": ""
+            }
+          ],
+          "productName": "Arduino Uno R3 Smd (Klon - CH340 Chip - USB Kablo Hediye",
+          "orderNumber": "4309257517",
+          "orderDate": "2026-12-28T12:15:33",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "Zepron.netc715d62a-74d",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001843554809.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "ridvan kocak",
+      "estimatedArrivalDate": "2026-12-30T15:30:00Z",
+      "totalDeci": 3,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
