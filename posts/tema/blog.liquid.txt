@@ -47,7 +47,7 @@ atolye|Atölye ve Fen|atolye lehim fen-deney havya
              data-text="{{ article.tags | join: ' ' | escape }}">
             {%- if article.image -%}
               <div class="blog-card__media">
-                <img src="{{ article.image | image_url: width: 480 }}"
+                <img src="{{ article.image | image_url: width: 800 }}"
                      alt="{{ article.image.alt | default: article.title | escape }}"
                      loading="lazy" width="480" height="320">
               </div>
@@ -55,7 +55,7 @@ atolye|Atölye ve Fen|atolye lehim fen-deney havya
               <div class="blog-card__media"></div>
             {%- endif -%}
             <div class="blog-card__body">
-              <span class="blog-card__date">{{ article.published_at | date: '%d %B %Y' }}</span>
+              <span class="blog-card__date">{%- assign aylar = 'Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık' | split: ',' -%}{%- assign ay_no = article.published_at | date: '%-m' | minus: 1 -%}{{ article.published_at | date: '%-d' }} {{ aylar[ay_no] }} {{ article.published_at | date: '%Y' }}</span>
               <h2 class="blog-card__title">{{ article.title }}</h2>
               <p class="blog-card__excerpt">{{ article.excerpt_or_content | strip_html | truncate: 110 }}</p>
             </div>
@@ -72,6 +72,8 @@ atolye|Atölye ve Fen|atolye lehim fen-deney havya
 </section>
 
 <style>
+  .blog-card__media{height:auto;aspect-ratio:16/9}
+  .blog-card__media img{padding:4px}
   .blog-card[hidden],[data-blog-more][hidden],.blog-empty[hidden]{display:none!important}
   .blog-tools{display:flex;flex-direction:column;gap:14px;margin:6px 0 22px}
   .blog-search{display:flex;align-items:center;gap:10px;border:1px solid var(--line,#d9dee7);border-radius:999px;padding:10px 16px;background:#fff;max-width:560px}

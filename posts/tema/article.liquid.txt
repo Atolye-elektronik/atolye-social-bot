@@ -1,0 +1,74 @@
+{% render 'blog-yazi-schema', article: article %}
+<section class="section">
+  <div class="container page-narrow">
+    <article>
+      <h1>{{ article.title }}</h1>
+      <div class="band-divider" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <p><small>{{ article.published_at | date: '%d.%m.%Y' }}</small></p>
+      {%- if article.image -%}
+        <div class="article-hero">
+          <img src="{{ article.image | image_url: width: 1600 }}" alt="{{ article.image.alt | default: article.title | escape }}" width="1600" height="900" loading="eager">
+        </div>
+      {%- endif -%}
+      <div class="article-body">
+        {{ article.content }}
+      </div>
+      {% render 'kablolama-video', video: article.metafields.custom.kablolama_video.value %}
+      {%- comment -%} 14.12.2026 rehber kutusu: yalniz ana kategori etiketlerine bakar (alt etiketler gurultulu) {%- endcomment -%}
+      {%- assign rehber_anahtar = '' -%}
+      {%- if article.tags contains 'Robot Kitleri' -%}{%- assign rehber_anahtar = rehber_anahtar | append: 'robot ' -%}{%- endif -%}
+      {%- if article.tags contains 'Hazır Proje Kitleri' or article.tags contains 'ESP32' -%}{%- assign rehber_anahtar = rehber_anahtar | append: 'proje ' -%}{%- endif -%}
+      {%- if article.tags contains 'temrin defteri' or article.tags contains 'staj dosyası' -%}{%- assign rehber_anahtar = rehber_anahtar | append: 'temrin ' -%}{%- endif -%}
+      {%- if article.tags contains 'Arduino Setleri' -%}{%- assign rehber_anahtar = rehber_anahtar | append: 'arduino-setleri ' -%}{%- endif -%}
+      {% render 'rehber-link', anahtar: rehber_anahtar %}
+      {%- comment -%} 26.12.2026 Bunlara da göz atın: ortak özel etiket sayısına göre en yakın 3 yazı, yetmezse en yeniler {%- endcomment -%}
+      {%- assign genel_etiketler = 'arduino,proje,stem,robot yarışması,mesleklisesi,tubitak,elektronik,robot,kodlama,başlangıç,rehber,karşılaştırma,malzeme rehberi,bu nedir' | split: ',' -%}
+      {%- assign ilgili_secilen = ',' -%}
+      {%- assign ilgili_adet = 0 -%}
+      {%- capture ilgili_kartlar -%}
+        {%- for esik in (0..3) reversed -%}
+          {%- for diger in blog.articles -%}
+            {%- if ilgili_adet >= 3 -%}{%- break -%}{%- endif -%}
+            {%- if diger.id == article.id -%}{%- continue -%}{%- endif -%}
+            {%- assign ilgili_anahtar = diger.id | append: ',' | prepend: ',' -%}
+            {%- if ilgili_secilen contains ilgili_anahtar -%}{%- continue -%}{%- endif -%}
+            {%- assign ortak = 0 -%}
+            {%- for t in diger.tags -%}
+              {%- if article.tags contains t -%}
+                {%- unless genel_etiketler contains t -%}{%- assign ortak = ortak | plus: 1 -%}{%- endunless -%}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- if ortak >= esik -%}
+              {%- assign ilgili_secilen = ilgili_secilen | append: diger.id | append: ',' -%}
+              {%- assign ilgili_adet = ilgili_adet | plus: 1 -%}
+              <a href="{{ diger.url }}" class="ilgili-kart">
+                {%- if diger.image -%}
+                  <img src="{{ diger.image | image_url: width: 800 }}" alt="{{ diger.image.alt | default: diger.title | escape }}" loading="lazy" width="400" height="225">
+                {%- endif -%}
+                <span>{{ diger.title }}</span>
+              </a>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {%- if ilgili_adet > 0 -%}
+        <aside class="ilgili-yazilar" aria-labelledby="ilgili-baslik">
+          <h2 id="ilgili-baslik">Bunlara da göz atın</h2>
+          <div class="ilgili-grid">{{ ilgili_kartlar }}</div>
+        </aside>
+        <style>
+          .ilgili-yazilar{margin:2.5rem 0 1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,0,0,.1)}
+          .ilgili-yazilar h2{font-size:1.35rem;margin:0 0 1rem}
+          .ilgili-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+          .ilgili-kart{display:flex;flex-direction:column;gap:.5rem;text-decoration:none;color:inherit;border:1px solid rgba(0,0,0,.1);border-radius:10px;overflow:hidden;background:#fff;transition:box-shadow .2s}
+          .ilgili-kart:hover,.ilgili-kart:focus-visible{box-shadow:0 4px 14px rgba(0,0,0,.12)}
+          .ilgili-kart img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block}
+          .ilgili-kart span{padding:0 .75rem .75rem;font-weight:600;font-size:.95rem;line-height:1.35}
+          .ilgili-kart:not(:has(img)) span{padding-top:.75rem}
+          @media (max-width:700px){.ilgili-grid{grid-template-columns:1fr}}
+        </style>
+      {%- endif -%}
+      {% render 'share-buttons', share_title: article.title, share_url: article.url, share_label: 'Bu yazıyı paylaş:' %}
+    </article>
+  </div>
+</section>
