@@ -520,6 +520,136 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b321544-ea25-8061-90b3-881d06060606",
+      "status": "Open",
+      "customerId": "3debb61b-3ec2-43f5-9067-0ab04296df7a",
+      "orderDate": "2026-12-28T10:52:35",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955621615312",
+      "packageNumber": "5562161531",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "İSTANBUL CD. NO:94\nASPİLİÇ FABRİKASI CAMİCEDİT OSMANELİ Bilecik",
+      "recipientName": "MUSTAFA TURAN",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "CAMİCEDİT",
+      "shippingTown": "OSMANELİ",
+      "shippingCity": "Bilecik",
+      "email": "4338723448_5562161531@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "AS OFİS DAMIZLIK YUMURTA YEM GIDA SAN. VE TİC. A.Ş. ",
+      "billingAddress": "2176. CD. NO:9/9 SÖĞÜTÖZÜ ÇANKAYA Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "ÇANKAYA",
+      "billingDistrict": "SÖĞÜTÖZÜ",
+      "billingPostalCode": "06530",
+      "billingCountryCode": "TR",
+      "taxOffice": "ANKARA KURUMLAR",
+      "taxNumber": "0860527596",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 989
+      },
+      "items": [
+        {
+          "lineItemId": "6b321544-7c31-a565-7c2d-8f0606060606",
+          "listingId": "9135eda3-65a1-4800-8508-3be33e1425d6",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000E9OZHK",
+          "merchantSku": "AEHVYST6P",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 989
+          },
+          "vat": 164.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 989
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 178.02
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 989
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 989
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Havya(Lehimleme) Seti - 6'lı",
+          "orderNumber": "4338723448",
+          "orderDate": "2026-12-28T10:52:35",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELHVYST6P01",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003676350511.jpg",
+          "deci": 1.7
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "ASPİLİÇ ASOFİS",
+      "estimatedArrivalDate": "2027-01-04T15:30:00Z",
+      "totalDeci": 1.7,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
