@@ -659,7 +659,7 @@
       "dueDate": "2026-12-28T18:30:00",
       "barcode": "62955622117899",
       "packageNumber": "5562211789",
-      "cargoCompany": "Sürat Kargo",
+      "cargoCompany": "hepsiJET",
       "shippingAddressDetail": "Atatürk Cd. Kutludüğün Borsa İstanbul Çok Programlı Anadolu Lisesi No:102 KUTLUDÜĞÜN MAMAK Ankara",
       "recipientName": "rıdvan koçak",
       "shippingCountryCode": "TR",
@@ -782,6 +782,266 @@
       "customerName": "ridvan kocak",
       "estimatedArrivalDate": "2026-12-30T15:30:00Z",
       "totalDeci": 3,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b323701-720e-db2b-9236-62c306060606",
+      "status": "Open",
+      "customerId": "6351dd9e-9874-4c5e-b86a-d8de85e49983",
+      "orderDate": "2026-12-28T13:16:32",
+      "dueDate": "2026-12-28T18:30:00",
+      "barcode": "62955622415001",
+      "packageNumber": "5562241500",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "İZZET BAYSAL AİLE SAĞLIĞI MERKEZİ KÜLTÜR MAH.  YAVUZ SOKAK  KIZILTAN ECZANESININ KARSISI KÜLTÜR MERKEZ Bolu",
+      "recipientName": "ZEYNEP DOĞANDOR",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "KÜLTÜR",
+      "shippingTown": "MERKEZ",
+      "shippingCity": "Bolu",
+      "email": "4607245697_5562241500@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "ZEYNEP DOĞANDOR",
+      "billingAddress": "İZZET BAYSAL AİLE SAĞLIĞI MERKEZİ KÜLTÜR MAH. YAVUZ SOKAK KÜLTÜR CAMİ YANI KÜLTÜR MERKEZ Bolu",
+      "billingCity": "Bolu",
+      "billingTown": "MERKEZ",
+      "billingDistrict": "KÜLTÜR",
+      "billingPostalCode": "14300",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 1367.65
+      },
+      "items": [
+        {
+          "lineItemId": "6b323700-d135-a5f5-89c1-c17506060606",
+          "listingId": "2ea8096a-dcde-4499-92ff-68a7cfb918a4",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000GX4SA8",
+          "merchantSku": "AE3IN1ROBOT",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 1367.65
+          },
+          "vat": 227.94,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 1367.65
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 289.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 241.35
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 241.35
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 1609
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 1609
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 3'ü 1 Arada Çok Fonksiyonlu Robot Araba Kiti (Bluetooth + Ir Kumanda + Engelden Kaçan)",
+          "orderNumber": "4607245697",
+          "orderDate": "2026-12-28T13:16:32",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATEL3IN1RBT01",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003676350934.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Zeynep doğandor",
+      "estimatedArrivalDate": "2026-12-29T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b32655c-9425-2c22-15b1-45e806060606",
+      "status": "Open",
+      "customerId": "ccd1380e-3088-4454-9640-a62feffa64f2",
+      "orderDate": "2026-12-28T16:34:18",
+      "dueDate": "2026-12-29T18:30:00",
+      "barcode": "62955623315595",
+      "packageNumber": "5562331559",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Turan Güneş Bulvarı Sancak Mah Yılmazcan apt No: 45/10 posta kodu: 06550 Çankaya/Ankara SANCAK ÇANKAYA Ankara",
+      "recipientName": "Mehmet Veysel GÖRDÜK",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SANCAK",
+      "shippingTown": "ÇANKAYA",
+      "shippingCity": "Ankara",
+      "email": "4495852996_5562331559@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Mehmet Veysel GÖRDÜK",
+      "billingAddress": "Turan Güneş Bulvarı Sancak mah. Yılmazcan Apt. No: 45/10 çankaya / Ankara SANCAK ÇANKAYA Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "ÇANKAYA",
+      "billingDistrict": "SANCAK",
+      "billingPostalCode": "06550",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 848.83
+      },
+      "items": [
+        {
+          "lineItemId": "6b32655b-e752-eac0-9cd2-6b0d06060606",
+          "listingId": "81f7452f-be40-40ff-9d6c-4d9269ca0b1d",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000EUUSCD",
+          "merchantSku": "AEENDELK",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 848.83
+          },
+          "vat": 141.47,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 848.83
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 179.75
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 149.79
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 149.79
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 20.38
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 20.38
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 998.62
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 998.62
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Endüstriyel Elektronik Eğitim Seti - Meslek Lisesi 11. Sınıf Dersi",
+          "orderNumber": "4495852996",
+          "orderDate": "2026-12-28T16:34:18",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "ATELENDELK001",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003676339568.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Mehmet Veysel GÖRDÜK",
+      "estimatedArrivalDate": "2026-12-30T15:30:00Z",
+      "totalDeci": 1.1,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
