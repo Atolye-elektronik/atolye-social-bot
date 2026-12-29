@@ -1495,6 +1495,202 @@
    "qty": 0,
    "status": "DRAFT",
    "tracked": true
+  },
+  "AEADIMCIK-LI": {
+   "variant": 69938602377445,
+   "item": 71955361824997,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DADIMGOVDE": {
+   "variant": 69938604114149,
+   "item": 71955363561701,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AERFIDPS-3D": {
+   "variant": 69947065401573,
+   "item": 71964011331813,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AERADARPS-3D": {
+   "variant": 69947065434341,
+   "item": 71964011364581,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEPARKPS-3D": {
+   "variant": 69947066679525,
+   "item": 71964012609765,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEBTEVPS-3D": {
+   "variant": 69947066712293,
+   "item": 71964012642533,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AERFIDLCD-3D": {
+   "variant": 69947070841061,
+   "item": 71964016804069,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEHSPS-3D": {
+   "variant": 69947070906597,
+   "item": 71964016869605,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEDHT11PS-3D": {
+   "variant": 69947070939365,
+   "item": 71964016902373,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AERTCPS-3D": {
+   "variant": 69947071004901,
+   "item": 71964016967909,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEFANPS-3D": {
+   "variant": 69947076051173,
+   "item": 71964022407397,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AESTEPPS-3D": {
+   "variant": 69947076280549,
+   "item": 71964022636773,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AETRAFIKPS-3D": {
+   "variant": 69947076346085,
+   "item": 71964022702309,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEKAVSAKPS-3D": {
+   "variant": 69947076411621,
+   "item": 71964022767845,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AEPISTPS-3D": {
+   "variant": 69947076444389,
+   "item": 71964022800613,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DRFIDPS": {
+   "variant": 69948207235301,
+   "item": 71965176201445,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DRADARPS": {
+   "variant": 69948210413797,
+   "item": 71965179511013,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DPARKPS": {
+   "variant": 69948210675941,
+   "item": 71965179609317,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DBTEVPS": {
+   "variant": 69948210872549,
+   "item": 71965179969765,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DRFIDLCD": {
+   "variant": 69948212543717,
+   "item": 71965181640933,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DHSPS": {
+   "variant": 69948212609253,
+   "item": 71965181706469,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DDHT11PS": {
+   "variant": 69948213166309,
+   "item": 71965182263525,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DRTCPS": {
+   "variant": 69948213756133,
+   "item": 71965182853349,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DFANPS": {
+   "variant": 69948215263461,
+   "item": 71965184360677,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DSTEPPS": {
+   "variant": 69948215460069,
+   "item": 71965184557285,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DTRAFIKPS": {
+   "variant": 69948215722213,
+   "item": 71965184819429,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DKAVSAKPS": {
+   "variant": 69948216541413,
+   "item": 71965185638629,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
+  },
+  "AE3DPISTPS": {
+   "variant": 69948216672485,
+   "item": 71965185769701,
+   "qty": 0,
+   "status": "DRAFT",
+   "tracked": true
   }
  },
  "barkod_alias": {
