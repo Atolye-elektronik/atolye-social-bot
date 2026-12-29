@@ -4,9 +4,9 @@ media: posts/media/video-kurulum/kurulum-esp-hava.mp4
 publish_at: 2027-02-18 16:00
 youtube_title: ESP32 Wi-Fi Hava İstasyonu Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 ESP32 Wi-Fi Hava İstasyonu Kiti: adım adım kablolama, 3D animasyonla (4 dk 7 sn).
+🔌 ESP32 Wi-Fi Hava İstasyonu Kiti: adım adım kablolama, 3D animasyonla (4 dk 5 sn).
 
-Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
+Breadboard, modüller ve ESP32: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 
 Kaydet, kurarken lazım olacak 📌
 
