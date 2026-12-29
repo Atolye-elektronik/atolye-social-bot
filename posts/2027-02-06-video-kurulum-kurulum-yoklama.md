@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-yoklama.mp4
 publish_at: 2027-02-06 16:00
 youtube_title: RFID Kartlı Geçiş ve Yoklama Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 RFID Kartlı Geçiş ve Yoklama Kiti: adım adım kablolama, 3D animasyonla (5 dk 56 sn).
+🔌 RFID Kartlı Geçiş ve Yoklama Kiti: adım adım kablolama, 3D animasyonla (6 dk 4 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

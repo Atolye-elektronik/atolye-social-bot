@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kablolama-3u1-2.mp4
 publish_at: 2027-01-19 16:00
 youtube_title: 2WD 3'ü 1 Arada Robot Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 2WD 3'ü 1 Arada Robot Kiti: adım adım kablolama, 3D animasyonla (6 dk 37 sn).
+🔌 2WD 3'ü 1 Arada Robot Kiti: adım adım kablolama, 3D animasyonla (6 dk 46 sn).
 
 Arduino, motor sürücü, sensörler ve pil: her kablonun rengi, hangi pine takılacağı ve dikkat edilecek nokta ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

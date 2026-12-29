@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-s-saat.mp4
 publish_at: 2027-03-06 16:00
 youtube_title: Sesli Dijital Saat & Takvim Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Sesli Dijital Saat & Takvim Kiti: adım adım kablolama, 3D animasyonla (4 dk 1 sn).
+🔌 Sesli Dijital Saat & Takvim Kiti: adım adım kablolama, 3D animasyonla (4 dk 10 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

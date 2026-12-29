@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kablolama-4u1-4.mp4
 publish_at: 2027-02-12 16:00
 youtube_title: 4WD 4'ü 1 Arada Robot Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 4WD 4'ü 1 Arada Robot Kiti: adım adım kablolama, 3D animasyonla (8 dk 59 sn).
+🔌 4WD 4'ü 1 Arada Robot Kiti: adım adım kablolama, 3D animasyonla (9 dk 7 sn).
 
 Arduino, motor sürücü, sensörler ve pil: her kablonun rengi, hangi pine takılacağı ve dikkat edilecek nokta ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

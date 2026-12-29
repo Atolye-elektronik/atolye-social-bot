@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-alarm.mp4
 publish_at: 2027-01-09 16:00
 youtube_title: Hareket Algılayan Alarm Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Hareket Algılayan Alarm Kiti: adım adım kablolama, 3D animasyonla (1 dk 48 sn).
+🔌 Hareket Algılayan Alarm Kiti: adım adım kablolama, 3D animasyonla (1 dk 56 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

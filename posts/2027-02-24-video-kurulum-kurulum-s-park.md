@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-s-park.mp4
 publish_at: 2027-02-24 16:00
 youtube_title: Sesli Park Sensörü Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Sesli Park Sensörü Kiti: adım adım kablolama, 3D animasyonla (6 dk 32 sn).
+🔌 Sesli Park Sensörü Kiti: adım adım kablolama, 3D animasyonla (6 dk 40 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

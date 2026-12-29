@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kablolama-cizgi-4.mp4
 publish_at: 2027-02-04 16:00
 youtube_title: 4WD Çizgi İzleyen Robot Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 4WD Çizgi İzleyen Robot Kiti: adım adım kablolama, 3D animasyonla (5 dk 49 sn).
+🔌 4WD Çizgi İzleyen Robot Kiti: adım adım kablolama, 3D animasyonla (5 dk 57 sn).
 
 Arduino, motor sürücü, sensörler ve pil: her kablonun rengi, hangi pine takılacağı ve dikkat edilecek nokta ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

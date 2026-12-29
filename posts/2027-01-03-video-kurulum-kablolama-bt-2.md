@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kablolama-bt-2.mp4
 publish_at: 2027-01-03 16:00
 youtube_title: 2WD Bluetooth Kontrollü Robot Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 2WD Bluetooth Kontrollü Robot Kiti: adım adım kablolama, 3D animasyonla (3 dk 57 sn).
+🔌 2WD Bluetooth Kontrollü Robot Kiti: adım adım kablolama, 3D animasyonla (4 dk 5 sn).
 
 Arduino, motor sürücü, sensörler ve pil: her kablonun rengi, hangi pine takılacağı ve dikkat edilecek nokta ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

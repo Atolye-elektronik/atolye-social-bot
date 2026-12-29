@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kablolama-engel-4.mp4
 publish_at: 2027-01-27 16:00
 youtube_title: 4WD Engelden Kaçan Robot Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 4WD Engelden Kaçan Robot Kiti: adım adım kablolama, 3D animasyonla (5 dk 27 sn).
+🔌 4WD Engelden Kaçan Robot Kiti: adım adım kablolama, 3D animasyonla (5 dk 36 sn).
 
 Arduino, motor sürücü, sensörler ve pil: her kablonun rengi, hangi pine takılacağı ve dikkat edilecek nokta ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

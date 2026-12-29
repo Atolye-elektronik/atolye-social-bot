@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-s-ev.mp4
 publish_at: 2027-03-10 16:00
 youtube_title: Sesli Bluetooth Ev Otomasyonu Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Sesli Bluetooth Ev Otomasyonu Kiti: adım adım kablolama, 3D animasyonla (6 dk 53 sn).
+🔌 Sesli Bluetooth Ev Otomasyonu Kiti: adım adım kablolama, 3D animasyonla (7 dk 2 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

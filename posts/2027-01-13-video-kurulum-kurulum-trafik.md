@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-trafik.mp4
 publish_at: 2027-01-13 16:00
 youtube_title: Trafik Lambası ve Yaya Butonu Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Trafik Lambası ve Yaya Butonu Kiti: adım adım kablolama, 3D animasyonla (6 dk 16 sn).
+🔌 Trafik Lambası ve Yaya Butonu Kiti: adım adım kablolama, 3D animasyonla (6 dk 24 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

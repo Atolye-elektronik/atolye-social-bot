@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-nem.mp4
 publish_at: 2027-01-17 16:00
 youtube_title: Sıcaklık-Nem İzleme Ekran Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Sıcaklık-Nem İzleme Ekran Kiti: adım adım kablolama, 3D animasyonla (1 dk 40 sn).
+🔌 Sıcaklık-Nem İzleme Ekran Kiti: adım adım kablolama, 3D animasyonla (1 dk 48 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

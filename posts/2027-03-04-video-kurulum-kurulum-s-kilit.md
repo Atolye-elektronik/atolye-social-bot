@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-s-kilit.mp4
 publish_at: 2027-03-04 16:00
 youtube_title: Sesli RFID Kartlı Akıllı Kilit Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Sesli RFID Kartlı Akıllı Kilit Kiti: adım adım kablolama, 3D animasyonla (4 dk 20 sn).
+🔌 Sesli RFID Kartlı Akıllı Kilit Kiti: adım adım kablolama, 3D animasyonla (4 dk 28 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

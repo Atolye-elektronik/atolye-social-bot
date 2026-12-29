@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kablolama-ir-2.mp4
 publish_at: 2027-01-11 16:00
 youtube_title: 2WD IR Kumandalı Robot Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 2WD IR Kumandalı Robot Kiti: adım adım kablolama, 3D animasyonla (3 dk 40 sn).
+🔌 2WD IR Kumandalı Robot Kiti: adım adım kablolama, 3D animasyonla (3 dk 48 sn).
 
 Arduino, motor sürücü, sensörler ve pil: her kablonun rengi, hangi pine takılacağı ve dikkat edilecek nokta ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-gunes.mp4
 publish_at: 2027-02-20 16:00
 youtube_title: Güneş Takip Sistemi Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Güneş Takip Sistemi Kiti: adım adım kablolama, 3D animasyonla (4 dk 55 sn).
+🔌 Güneş Takip Sistemi Kiti: adım adım kablolama, 3D animasyonla (5 dk 3 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 

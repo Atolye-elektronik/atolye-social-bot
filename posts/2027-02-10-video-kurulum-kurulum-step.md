@@ -4,7 +4,7 @@ media: posts/media/video-kurulum/kurulum-step.mp4
 publish_at: 2027-02-10 16:00
 youtube_title: Step Motor ile Hassas Konumlandırma Kiti Kurulumu: Adım Adım Kablolama (3D Animasyon)
 ---
-🔌 Step Motor ile Hassas Konumlandırma Kiti: adım adım kablolama, 3D animasyonla (1 dk 41 sn).
+🔌 Step Motor ile Hassas Konumlandırma Kiti: adım adım kablolama, 3D animasyonla (1 dk 50 sn).
 
 Breadboard, modüller ve Arduino: her kablonun rengi, hangi deliğe ve pine takılacağı ekranda. Videoyu durdurarak birlikte kurabilirsin.
 
