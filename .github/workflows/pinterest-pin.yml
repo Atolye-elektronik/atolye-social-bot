@@ -3,7 +3,12 @@ name: Pinterest gunluk pin
 on:
   schedule:
     - cron: "37 18 * * *"   # 21:37 TR
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Sadece bu postu pinle (dosya adi, .md olmadan)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -37,8 +42,9 @@ jobs:
           PINTEREST_BOARD_ID: "Ürünlerimiz"
           SKIP_PLATFORMS: "instagram,facebook,threads,tiktok,tiktok_studio,youtube,pinterest"
           MAX_PER_RUN: "3"
+          ONLY: ${{ inputs.only }}
         run: |
-          RC=0; python -m src.main || RC=$?
+          RC=0; python -m src.main ${ONLY:+--only "$ONLY"} || RC=$?
           echo "RC=$RC" >> "$GITHUB_ENV"
       - name: Kaydi commit et
         run: bash tools/state_it.sh "pinterest kaydi guncellendi"

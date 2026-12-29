@@ -2,28 +2,28 @@
   "newOrderItems": [],
   "packages": [
     {
-      "id": "6b2ffb30-2f37-d01a-043e-634a06060606",
+      "id": "6b32734c-e15e-78f0-4320-8ba406060606",
       "status": "Open",
-      "customerId": "f8e4fcb1-5a60-4667-9e35-93de09195a76",
-      "orderDate": "2026-12-26T15:40:32",
-      "dueDate": "2026-12-28T18:30:00",
-      "barcode": "62955616428101",
-      "packageNumber": "5561642810",
+      "customerId": "fdf7a355-f195-4c00-a5ab-9b2df3994ab4",
+      "orderDate": "2026-12-28T17:33:46",
+      "dueDate": "2026-12-29T18:30:00",
+      "barcode": "62955623525545",
+      "packageNumber": "5562352554",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "Kırklarsırtı Mah 2664 Sok GoldCity Sitesi B Blok Kat 6 No  12Tarsus MERSIN  KIRKLARSIRTI TARSUS Mersin",
-      "recipientName": "Ramazan Akkoca",
+      "shippingAddressDetail": "Kutluhan sokak. / Nilüfer sitesi / B159 / Daire 8 / Kat:3 / Kiptaş FERHATPAŞA ÇATALCA İstanbul",
+      "recipientName": "Burak İrturk",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "KIRKLARSIRTI",
-      "shippingTown": "TARSUS",
-      "shippingCity": "Mersin",
-      "email": "4172846930_5561642810@hepsifatura.com",
+      "shippingDistrict": "FERHATPAŞA",
+      "shippingTown": "ÇATALCA",
+      "shippingCity": "İstanbul",
+      "email": "4146750772_5562352554@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "Ramazan Akkoca",
-      "billingAddress": "Kırklarsırtı Mah 2664 Sk GoldCity Sitesi B Blok Kat 6No 12 Tarsus Mersin KIRKLARSIRTI TARSUS Mersin",
-      "billingCity": "Mersin",
-      "billingTown": "TARSUS",
-      "billingDistrict": "KIRKLARSIRTI",
-      "billingPostalCode": "33480",
+      "companyName": "Burak İrturk",
+      "billingAddress": "Kutluhan sokak. / Nilüfer sitesi / B159 / Daire 8 / Kat:3 / Kiptaş FERHATPAŞA ÇATALCA İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "ÇATALCA",
+      "billingDistrict": "FERHATPAŞA",
+      "billingPostalCode": "34540",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -32,11 +32,11 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 120.52
+        "amount": 120.53
       },
       "items": [
         {
-          "lineItemId": "6b2fb5c1-5e2b-551d-5817-694106060606",
+          "lineItemId": "6b32734b-0808-a5e9-561c-3ee706060606",
           "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
           "hbSku": "HBCV00006WCA8J",
@@ -44,12 +44,12 @@
           "quantity": 2,
           "price": {
             "currency": "TRY",
-            "amount": 60.26
+            "amount": 60.265
           },
           "vat": 20.09,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 120.52
+            "amount": 120.53
           },
           "commission": {
             "currency": "TRY",
@@ -58,11 +58,11 @@
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 10.64
+            "amount": 10.635
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 21.28
+            "amount": 21.27
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -91,8 +91,8 @@
           "customizedText04": "",
           "properties": [],
           "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
-          "orderNumber": "4172846930",
-          "orderDate": "2026-12-26T15:40:32",
+          "orderNumber": "4146750772",
+          "orderDate": "2026-12-28T17:33:46",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -123,7 +123,7 @@
         }
       ],
       "isCargoChangable": true,
-      "customerName": "RAMAZAN AKKOCA",
+      "customerName": "BURAK İRTÜRK",
       "estimatedArrivalDate": "2026-12-30T15:30:00Z",
       "totalDeci": 2,
       "warehouse": {
@@ -132,28 +132,28 @@
       }
     },
     {
-      "id": "6b30dfdb-c420-cb34-0b69-d10806060606",
+      "id": "6b328273-dd76-7f7b-8183-7a8806060606",
       "status": "Open",
-      "customerId": "f7426732-fa02-4ca6-9da7-577a8fbece86",
-      "orderDate": "2026-12-27T12:52:26",
-      "dueDate": "2026-12-28T18:30:00",
-      "barcode": "62755617736823",
-      "packageNumber": "5561773682",
+      "customerId": "25e8201e-207b-475d-8aac-731a2c962f45",
+      "orderDate": "2026-12-28T18:38:26",
+      "dueDate": "2026-12-29T18:30:00",
+      "barcode": "62955623722005",
+      "packageNumber": "5562372200",
       "cargoCompany": "hepsiJET",
-      "shippingAddressDetail": "Kabil Cd. no:39 ÖVEÇLER ÇANKAYA Ankara",
-      "recipientName": "dilek cangüzel",
+      "shippingAddressDetail": "KARAYOLLARI 7.BÖLGE MÜDÜRLÜĞÜ TAŞINMAZLAR BAŞMÜHENDİSLİĞİ Esenevler Mahallesi Alaçam Caddesi No:48 Atakum/SAMSUN  ESENEVLER ATAKUM Samsun",
+      "recipientName": "ADEM KOÇAL",
       "shippingCountryCode": "TR",
-      "shippingDistrict": "ÖVEÇLER",
-      "shippingTown": "ÇANKAYA",
-      "shippingCity": "Ankara",
-      "email": "4027632984_5561773682@hepsifatura.com",
+      "shippingDistrict": "ESENEVLER",
+      "shippingTown": "ATAKUM",
+      "shippingCity": "Samsun",
+      "email": "4213713730_5562372200@hepsifatura.com",
       "phoneNumber": "",
-      "companyName": "Dilek Cangüzel",
-      "billingAddress": "493. Sokak No: 6 / 6 GENERAL ZEKİ DOĞAN MAMAK Ankara",
-      "billingCity": "Ankara",
-      "billingTown": "MAMAK",
-      "billingDistrict": "GENERAL ZEKİ DOĞAN",
-      "billingPostalCode": "",
+      "companyName": "ADEM KOÇAL",
+      "billingAddress": "KARAYOLLARI 7.BÖLGE MÜDÜRLÜĞÜ TAŞINMAZLAR BAŞMÜHENDİSLİĞİ 2.KAT Esenevler Mahallesi Alaçam Caddesi No:48 Atakum/SAMSUN  ESENEVLER ATAKUM Samsun",
+      "billingCity": "Samsun",
+      "billingTown": "ATAKUM",
+      "billingDistrict": "ESENEVLER",
+      "billingPostalCode": "55200",
       "billingCountryCode": "TR",
       "taxOffice": null,
       "taxNumber": "",
@@ -162,37 +162,37 @@
       "customsTotalPrice": null,
       "totalPrice": {
         "currency": "TRY",
-        "amount": 1429.15
+        "amount": 169.15
       },
       "items": [
         {
-          "lineItemId": "6b30dfdb-2023-0d55-80e4-be9e06060606",
-          "listingId": "f38fe6ca-716e-4e21-8049-3512cd6400d5",
+          "lineItemId": "6b328272-e061-0db5-ef43-edab06060606",
+          "listingId": "682dc32f-babb-4776-aac1-2b36369aa5c5",
           "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
-          "hbSku": "HBCV0000RL9ERC",
-          "merchantSku": "AE4WD3IN1-LI",
+          "hbSku": "HBCV0000HXL1R1",
+          "merchantSku": "AEDUYAMP-5",
           "quantity": 1,
           "price": {
             "currency": "TRY",
-            "amount": 1429.15
+            "amount": 169.15
           },
-          "vat": 238.19,
+          "vat": 28.19,
           "totalPrice": {
             "currency": "TRY",
-            "amount": 1429.15
+            "amount": 169.15
           },
           "commission": {
             "currency": "TRY",
-            "amount": 323.82
+            "amount": 35.82
           },
           "commissionRate": 18,
           "unitHBDiscount": {
             "currency": "TRY",
-            "amount": 369.85
+            "amount": 29.85
           },
           "totalHBDiscount": {
             "currency": "TRY",
-            "amount": 369.85
+            "amount": 29.85
           },
           "unitMerchantDiscount": {
             "currency": "TRY",
@@ -204,11 +204,11 @@
           },
           "merchantUnitPrice": {
             "currency": "TRY",
-            "amount": 1799
+            "amount": 199
           },
           "merchantTotalPrice": {
             "currency": "TRY",
-            "amount": 1799
+            "amount": 199
           },
           "unitLaborCost": {
             "currency": "TRY",
@@ -220,9 +220,9 @@
           "customizedText03": "",
           "customizedText04": "",
           "properties": [],
-          "productName": "Atölye Elektronik 4WD 3'ü 1 Arada Robot Araba Kiti 18650 Pil Yuvalı - Bluetooth + Ir Kumanda + Engelden Kaçan",
-          "orderNumber": "4027632984",
-          "orderDate": "2026-12-27T12:52:26",
+          "productName": "Atölye Elektronik Mini Duy ve Ampul (2,5V) - Fen Deney Lamba Seti - Duy + Ampul - 5'li Paket",
+          "orderNumber": "4213713730",
+          "orderDate": "2026-12-28T18:38:26",
           "deliveryType": "Standart Teslimat",
           "customerDelivery": "",
           "pickupTime": null,
@@ -239,7 +239,7 @@
             "amount": 0
           },
           "discountToBeBilledToHB": 0,
-          "productBarcode": "2920000600315",
+          "productBarcode": "2902547758018",
           "bnplCommissionAmount": {
             "currency": "TRY",
             "amount": 0
@@ -248,14 +248,14 @@
           "isMicroExport": false,
           "releatedLineIndexesWithCampaign": null,
           "parentItemIndex": 0,
-          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003337897826.jpg",
-          "deci": 3
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002059486318.jpg",
+          "deci": 0.5
         }
       ],
       "isCargoChangable": true,
-      "customerName": "seçkin cangüzel",
-      "estimatedArrivalDate": "2026-12-30T16:30:00Z",
-      "totalDeci": 3,
+      "customerName": "ADEM KOÇAL",
+      "estimatedArrivalDate": "2027-01-04T15:30:00Z",
+      "totalDeci": 0.5,
       "warehouse": {
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
