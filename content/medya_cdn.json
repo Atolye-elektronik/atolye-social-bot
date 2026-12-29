@@ -84,8 +84,8 @@
  "posts/media/video-proje/viral-montaj-ir-4.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-montaj-ir-4-3d.mp4?v=1798549012",
  "posts/media/video-proje/viral-montaj-ir.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-montaj-ir-3d.mp4?v=1798549027",
  "posts/media/video-proje/viral-proje-alarm.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-alarm-3d.mp4?v=1798549041",
- "posts/media/video-proje/viral-proje-esp-ev.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-esp-ev.mp4?v=1798521791",
- "posts/media/video-proje/viral-proje-esp-hava.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-esp-hava.mp4?v=1798521798",
+ "posts/media/video-proje/viral-proje-esp-ev.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-esp-ev-3d.mp4?v=1798569318",
+ "posts/media/video-proje/viral-proje-esp-hava.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-esp-hava-3d.mp4?v=1798569330",
  "posts/media/video-proje/viral-proje-ev.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-ev-3d.mp4?v=1798549048",
  "posts/media/video-proje/viral-proje-fan.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-fan-3d.mp4?v=1798549062",
  "posts/media/video-proje/viral-proje-kilit.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-proje-kilit-3d.mp4?v=1798549069",
@@ -152,8 +152,8 @@
  "posts/media/video-yatay/yatay-montaj-ir-4.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-montaj-ir-4-3d.mp4?v=1798549499",
  "posts/media/video-yatay/yatay-montaj-ir.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-montaj-ir-3d.mp4?v=1798549507",
  "posts/media/video-yatay/yatay-proje-alarm.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-alarm-3d.mp4?v=1798549513",
- "posts/media/video-yatay/yatay-proje-esp-ev.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-esp-ev.mp4?v=1798522391",
- "posts/media/video-yatay/yatay-proje-esp-hava.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-esp-hava.mp4?v=1798522398",
+ "posts/media/video-yatay/yatay-proje-esp-ev.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-esp-ev-3d.mp4?v=1798569344",
+ "posts/media/video-yatay/yatay-proje-esp-hava.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-esp-hava-3d.mp4?v=1798569354",
  "posts/media/video-yatay/yatay-proje-ev.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-ev-3d.mp4?v=1798549525",
  "posts/media/video-yatay/yatay-proje-fan.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-fan-3d.mp4?v=1798549537",
  "posts/media/video-yatay/yatay-proje-kilit.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-proje-kilit-3d.mp4?v=1798549548",
@@ -180,5 +180,7 @@
  "posts/media/video-yatay/yatay-wd-2-4.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-wd-2-4.mp4?v=1798522552",
  "posts/media/video-proje/viral-kutudan-4u1-v2.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-kutudan-4u1-v2.mp4?v=1798544053",
  "posts/media/video-proje/viral-sesli-s-mp3-uno.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-sesli-s-mp3-uno-3d.mp4?v=1798568461",
- "posts/media/video-yatay/yatay-sesli-s-mp3-uno.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-sesli-s-mp3-uno-3d.mp4?v=1798568579"
+ "posts/media/video-yatay/yatay-sesli-s-mp3-uno.mp4": "https://cdn.shopify.com/s/files/1/0801/9692/7717/files/hd-yatay-sesli-s-mp3-uno-3d.mp4?v=1798568579",
+ "posts/media/video-kurulum/kurulum-esp-ev.mp4": "https://cdn.shopify.com/videos/c/o/v/60a6990c6474482eb6d9cf19c3af57f3.mp4",
+ "posts/media/video-kurulum/kurulum-esp-hava.mp4": "https://cdn.shopify.com/videos/c/o/v/d6df4c602d62445e8f1c81b6d991bb68.mp4"
 }
