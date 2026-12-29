@@ -1,7 +1,7 @@
 ---
 platforms: [instagram, facebook, threads, tiktok_studio, youtube, pinterest_studio]
 media: posts/media/video-proje/viral-hata-2-bt.mp4
-publish_at: 2027-01-08 12:00
+publish_at: 2027-01-02 12:00
 youtube_title: Bu Robot Neden Çalışmıyor? Eksik Kabloyu Bul #2 - Bluetooth Robot
 ---
 Bu robot neden düz gitmiyor? 🤔 Bir kablo eksik, 5 saniyede bulabilir misin?

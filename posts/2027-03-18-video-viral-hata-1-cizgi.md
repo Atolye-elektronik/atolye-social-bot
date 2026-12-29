@@ -1,7 +1,7 @@
 ---
 platforms: [tiktok_studio]
 media: posts/media/video-proje/viral-hata-1-cizgi.mp4
-publish_at: 2027-01-02 12:00
+publish_at: 2027-03-18 12:00
 youtube_title: Bu Robot Neden Çalışmıyor? Eksik Kabloyu Bul #1 - Çizgi İzleyen Robot
 ---
 Bu robot neden çalışmıyor? 🤔 Bir kablo eksik, 5 saniyede bulabilir misin?

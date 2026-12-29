@@ -1,7 +1,7 @@
 ---
 platforms: [youtube]
 media: posts/media/video-yatay/yatay-hata-2-bt.mp4
-publish_at: 2027-01-08 20:00
+publish_at: 2027-01-02 20:00
 youtube_title: Bu Robot Neden Çalışmıyor? Eksik Kabloyu Bul #2 - Bluetooth Robot
 ---
 Bu robot neden düz gitmiyor? 🤔 Bir kablo eksik, 5 saniyede bulabilir misin?
