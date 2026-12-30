@@ -131,6 +131,137 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b354db8-7c31-a565-7c65-a40806060606",
+      "status": "Open",
+      "customerId": "34ab4b15-aa54-4e44-9391-a0b9b1cb7662",
+      "orderDate": "2026-12-30T21:30:13",
+      "dueDate": "2026-12-31T18:30:00",
+      "barcode": "62955631595910",
+      "packageNumber": "5563159591",
+      "cargoCompany": "Sürat Kargo",
+      "shippingAddressDetail": "İnönü Cd. Profesör Doktor Necmettin Erbakan Mesleki Ve Teknik Anadolu Lisesi  İNÖNÜ ORTAHİSAR Trabzon",
+      "recipientName": "mert kantaş",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "İNÖNÜ",
+      "shippingTown": "ORTAHİSAR",
+      "shippingCity": "Trabzon",
+      "email": "4072552961_5563159591@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "mert kantaş",
+      "billingAddress": "TRABZON ORTAHİSAR FATİH MAHALLESİ Çiğdem Sk. No:3 D:1 FATİH ORTAHİSAR Trabzon",
+      "billingCity": "Trabzon",
+      "billingTown": "ORTAHİSAR",
+      "billingDistrict": "FATİH",
+      "billingPostalCode": "61040",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 120.54
+      },
+      "items": [
+        {
+          "lineItemId": "6b354db7-e15e-78f0-435a-485a06060606",
+          "listingId": "295e165b-b32a-42ac-8a80-212a6067b22c",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV00006WCA8J",
+          "merchantSku": "AEPY18650",
+          "quantity": 2,
+          "price": {
+            "currency": "TRY",
+            "amount": 60.27
+          },
+          "vat": 20.09,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 120.54
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 12.76
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 10.63
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 21.26
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 70.9
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 141.8
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Roboyol Store 2'li 18650 Pil Yuvası Kablolu Tutucu 7.4V Pil Şarj Kutusu Yüksek Performans",
+          "orderNumber": "4072552961",
+          "orderDate": "2026-12-30T21:30:13",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "000RBYL100779",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "isFulfilledByHb": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110000761568554.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "mertmert mertmert",
+      "estimatedArrivalDate": "2027-01-06T15:30:00Z",
+      "totalDeci": 2,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
