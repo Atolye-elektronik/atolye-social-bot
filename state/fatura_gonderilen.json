@@ -271,7 +271,17 @@
   "#1138": {
    "dosya": "gid://shopify/GenericFile/48129478263013",
    "tarih": "2026-12-27T22:57:58+00:00"
+  },
+  "#1141": {
+   "dosya": "gid://shopify/GenericFile/48209751310565",
+   "tarih": "2026-12-30T22:13:28+00:00"
+  },
+  "#1140": {
+   "dosya": "gid://shopify/GenericFile/48209729585381",
+   "tarih": "2026-12-30T22:13:33+00:00"
   }
  },
- "uyarilan": {}
+ "uyarilan": {
+  "gid://shopify/GenericFile/48209703534821": "2026-12-30T22:13:33+00:00"
+ }
 }
