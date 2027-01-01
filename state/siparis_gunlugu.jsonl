@@ -1814,3 +1814,4 @@
 {"an": "2026-12-31T18:44", "kanal": "n11", "no": "244713386428", "kod": "AESG905", "adet": 1, "dusum": {"AESG90": 5}, "kuru": false}
 {"an": "2026-12-31T19:43", "kanal": "trendyol", "no": "12001055816", "kod": "AE4WD4IN1-LI", "adet": 1, "dusum": {"AET4WDRBT": 1, "AEPY18650": 1, "AEUNOR3": 1, "AEL298N": 1, "AEHC06BT": 1, "AEIRKMND": 1, "AEHCSR04": 1, "AESG90": 1, "AEJK2040DE": 1, "AEJK2040": 1, "AECIZGI4": 1, "AEBBKUCUK": 1}, "kuru": false}
 {"an": "2027-01-01T13:44", "kanal": "trendyol", "no": "12002446433", "kod": "AE3-6VMTR4", "adet": 1, "dusum": {"AE3-6VMTR": 4}, "kuru": false}
+{"an": "2027-01-01T14:13", "kanal": "hepsiburada", "no": "4057136572", "kod": "AEPY18650", "adet": 2, "dusum": {"AEPY18650": 2}, "kuru": false}
