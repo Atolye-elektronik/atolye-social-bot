@@ -1,4 +1,136 @@
 {
   "newOrderItems": [],
-  "packages": []
+  "packages": [
+    {
+      "id": "6b3920ff-e752-eac0-9c2b-30a606060606",
+      "status": "Open",
+      "customerId": "e91168d0-206c-4a08-a4a7-c6c759eb3e12",
+      "orderDate": "2027-01-02T19:08:30",
+      "dueDate": "2027-01-04T18:30:00",
+      "barcode": "62755638378624",
+      "packageNumber": "5563837862",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Atatürk İlkokulu Can Sokak No:6 SEYRANTEPE KAĞITHANE İstanbul",
+      "recipientName": "Kenan AÇIKGÖZ",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "SEYRANTEPE",
+      "shippingTown": "KAĞITHANE",
+      "shippingCity": "İstanbul",
+      "email": "4626922342_5563837862@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "Kenan açıkgöz",
+      "billingAddress": "527. sokak no:17 Daire 3 YILDIZTEPE BAĞCILAR İstanbul",
+      "billingCity": "İstanbul",
+      "billingTown": "BAĞCILAR",
+      "billingDistrict": "YILDIZTEPE",
+      "billingPostalCode": "34200",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 159
+      },
+      "items": [
+        {
+          "lineItemId": "6b3920ff-a837-d874-015b-de2206060606",
+          "listingId": "4e1b6870-9f09-42b5-b908-8da3cf096ad2",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000L4NJS6",
+          "merchantSku": "AEPOT10K-6",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "vat": 26.5,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 28.62
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 159
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik 10K Potansiyometre 6'lı Paket B10K Arduino Uyumlu",
+          "orderNumber": "4626922342",
+          "orderDate": "2027-01-02T19:08:30",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901880000624",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "isFulfilledByHb": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110002444593340.jpg",
+          "deci": 1.1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "kenan açıkgöz",
+      "estimatedArrivalDate": "2027-01-06T16:30:00Z",
+      "totalDeci": 1.1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    }
+  ]
 }
