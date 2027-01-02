@@ -1818,3 +1818,4 @@
 {"an": "2027-01-01T16:12", "kanal": "shopify", "no": "#1150", "kod": "AEVANTSET", "adet": 1, "dusum": {"AEPYAA2": 1, "AEDCM3V-1": 1, "AEDC125B": 1, "AEPRV-1": 1}, "kuru": false}
 {"an": "2027-01-01T18:29", "kanal": "hepsiburada", "no": "4641554428", "kod": "AEESP32-30", "adet": 1, "dusum": {"AEESP32-30": 1}, "kuru": false}
 {"an": "2027-01-01T19:42", "kanal": "hepsiburada", "no": "4354968014", "kod": "AEPY18650", "adet": 4, "dusum": {"AEPY18650": 4}, "kuru": false}
+{"an": "2027-01-02T07:42", "kanal": "trendyol", "no": "11995289835", "iade": {"AEPOT10K": 12}, "durum": "UnDelivered", "kuru": false}
