@@ -118,7 +118,7 @@ jobs:
           git config user.email "stok-bot@users.noreply.github.com"
           # 13.12.2026: tek "git add a b c" icinde OLMAYAN bir dosya (havale_indirim.json henuz yoktu)
           # tum komutu dusuruyor ve hicbir durum kaydedilmiyordu -> dosya dosya ekle.
-          for f in state/siparis_gorulen.json state/siparis_gunlugu.jsonl state/stok_dagitim.json state/siparis_iade.json state/havale_indirim.json state/fatura_gonderilen.json; do
+          for f in state/siparis_gorulen.json state/siparis_gunlugu.jsonl state/stok_dagitim.json state/siparis_iade.json state/havale_indirim.json state/fatura_gonderilen.json state/ptt_bildirilen.json; do
             [ -f "$f" ] && git add "$f"
           done
           git diff --cached --quiet || git commit -m "stok: siparis dusumu $(date -u +%Y-%m-%dT%H:%M)"

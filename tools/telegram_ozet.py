@@ -67,6 +67,13 @@ def acik_mi(o):
     return not any(k in d for k in KAPALI)
 
 
+def ptt_bildirildi_mi(o, bugun):
+    """29.12.2026 kullanici istegi: "Kargoya bildir" denen PttAVM siparisi listeden hemen dusmesin,
+    ertesi gun sonuna kadar "PTT'ye verildi mi?" diye kalsin. bugun: TR tarihi (date)."""
+    b = str(o.get("bildirildi") or "")[:10]
+    return bool(b) and (bugun - datetime.strptime(b, "%Y-%m-%d").date()).days <= 1
+
+
 def kalem_metni(o):
     kl = o.get("kalemler") or []
     s = ", ".join("%s x%s" % (k.get("kod") or k.get("barkod") or "?", k.get("adet") or 1) for k in kl)
@@ -135,7 +142,7 @@ def metin_kargo():
     hepsi, hata = siparisleri_topla()
     sat = ["🚚 <b>Kargoya verilmemiş siparişler</b> — %s" % an.strftime("%d.%m %H:%M"), ""]
 
-    acik = {k: [o for o in L if acik_mi(o)] for k, L in hepsi.items()}
+    acik = {k: [o for o in L if acik_mi(o) or ptt_bildirildi_mi(o, an.date())] for k, L in hepsi.items()}
     toplam = sum(len(v) for v in acik.values())
     sat.append("<b>Toplam: %d sipariş</b>" % toplam)
     for k, liste in acik.items():
@@ -146,6 +153,8 @@ def metin_kargo():
             t = siparis._zaman(o.get("tarih"))
             d = siparis._kucuk(o.get("durum"))
             aciklama = DURUM_AD.get(d, o.get("durum") or "")
+            if not acik_mi(o):
+                aciklama = "bildirildi, PTT'ye verildi mi?"
             sat.append("• %s %s — %s <i>(%s)</i>" % (t.strftime("%d.%m") if t else "", o.get("no"),
                                                      kalem_metni(o)[:70], aciklama))
         if len(liste) > 20:

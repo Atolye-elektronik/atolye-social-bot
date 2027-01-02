@@ -23,6 +23,7 @@ sys.path.insert(0, os.path.join(KOK, "src"))
 sys.path.insert(0, os.path.join(KOK, "src", "marketplaces"))
 GORULEN = os.path.join(KOK, "state", "siparis_gorulen.json")
 GUNLUK = os.path.join(KOK, "state", "siparis_gunlugu.jsonl")
+PTT_BILDIRIM = os.path.join(KOK, "state", "ptt_bildirilen.json")
 IADE = os.path.join(KOK, "state", "siparis_iade.json")   # stogu GERI verilen siparisler
 def _barkod_alias():
     """barkod -> gercek stok kodu. Siparis satirindaki merchantSku'yu EZER.
@@ -319,6 +320,25 @@ def topla_amazon(gun=14):
     return out
 
 
+def ptt_bildirim_zamani(nolar, dosya=None, simdi=None, yaz=None):
+    """PttAVM'de "Kargoya bildir" denince siparis "gonderilmis" oluyor ama API bunun SAATINI vermiyor.
+    Ilk kez gorulen an (TR) state/ptt_bildirilen.json'a yazilir; Telegram kargo listesi siparisi
+    ertesi gun sonuna kadar gosterir (kullanici istegi 29.12.2026). Yalniz GitHub'da dosyaya yazar."""
+    dosya = dosya or PTT_BILDIRIM
+    simdi = simdi or (datetime.now(timezone.utc) + timedelta(hours=3))
+    yaz = bool(os.environ.get("GITHUB_ACTIONS")) if yaz is None else yaz
+    try:
+        with open(dosya, encoding="utf-8") as f:
+            eski = json.load(f)
+    except (FileNotFoundError, ValueError):
+        eski = {}
+    yeni = {n: eski.get(n) or simdi.strftime("%Y-%m-%dT%H:%M") for n in nolar}
+    if yaz and yeni != eski:
+        with open(dosya, "w", encoding="utf-8") as f:
+            json.dump(yeni, f, ensure_ascii=False, indent=1)
+    return yeni
+
+
 def topla_pttavm(gun=14):
     """PttAVM: GET /orders/search — startDate, endDate, isActiveOrders UCU DE sart (biri eksikse
     bos govdeli 400). true = acik/gonderilmemis, false = gonderilmis/kapanmis; ikisi birlestirilir.
@@ -346,6 +366,10 @@ def topla_pttavm(gun=14):
         out.append({"no": no, "tarih": o.get("islemTarihi"), "durum": "iptal" if iptal else ",".join(sorted(set(durumlar))),
                     "kalemler": kl, "tutar": round(sum(float(u.get("kdvDahilToplamTutar") or 0) for u in U), 2),
                     "musteri": ""})
+    bildirilen = [o for o in out if "gonderil" in o["durum"]]
+    zaman = ptt_bildirim_zamani([o["no"] for o in bildirilen])
+    for o in bildirilen:
+        o["bildirildi"] = zaman[o["no"]]
     return out
 
 
