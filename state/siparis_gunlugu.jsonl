@@ -1824,3 +1824,4 @@
 {"an": "2027-01-02T09:43", "kanal": "hepsiburada", "no": "4664835508", "kod": "AENANOTC", "adet": 1, "dusum": {"AENANOTC": 1}, "kuru": false}
 {"an": "2027-01-02T10:43", "kanal": "trendyol", "no": "12005111695", "kod": "AEPOT10K-6", "adet": 1, "dusum": {"AEPOT10K": 6}, "kuru": false}
 {"an": "2027-01-02T11:44", "kanal": "trendyol", "no": "12005315867", "kod": "AETKRM5V", "adet": 1, "dusum": {"AETKRM5V": 1}, "kuru": false}
+{"an": "2027-01-02T13:43", "kanal": "trendyol", "no": "12005721569", "kod": "AEPY18650T", "adet": 2, "dusum": {"AEPY18650T": 2}, "kuru": false}
