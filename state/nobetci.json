@@ -1,5 +1,5 @@
 {
-  "kontrol": "2027-01-01T20:31:16.363556+00:00",
+  "kontrol": "2027-01-02T01:41:23.224289+00:00",
   "akislar": [
     {
       "dosya": "bayram.yml",
@@ -7,7 +7,7 @@
       "beklenen": "2027-01-01T05:00:00+00:00",
       "son_basarili": "2027-01-01T13:29:28+00:00",
       "son_kosu": "2027-01-01T13:29:28+00:00",
-      "gecikme_dk": 931,
+      "gecikme_dk": 1241,
       "kacti": false,
       "hatali": false
     },
@@ -17,17 +17,17 @@
       "beklenen": "2027-01-01T10:30:00+00:00",
       "son_basarili": "2027-01-01T18:22:41+00:00",
       "son_kosu": "2027-01-01T18:22:41+00:00",
-      "gecikme_dk": 601,
+      "gecikme_dk": 911,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "ekap-telegram.yml",
       "ad": "EKAP Telegram /kalem",
-      "beklenen": "2027-01-01T19:00:00+00:00",
-      "son_basarili": "2027-01-01T19:22:58+00:00",
-      "son_kosu": "2027-01-01T19:22:58+00:00",
-      "gecikme_dk": 91,
+      "beklenen": "2027-01-01T19:50:00+00:00",
+      "son_basarili": "2027-01-02T00:50:43+00:00",
+      "son_kosu": "2027-01-02T00:50:43+00:00",
+      "gecikme_dk": 351,
       "kacti": false,
       "hatali": false
     },
@@ -37,7 +37,7 @@
       "beklenen": "2027-01-01T01:00:00+00:00",
       "son_basarili": null,
       "son_kosu": "2026-12-13T14:15:05+00:00",
-      "gecikme_dk": 1171,
+      "gecikme_dk": 1481,
       "kacti": true,
       "hatali": false
     },
@@ -47,17 +47,17 @@
       "beklenen": "2026-12-28T04:30:00+00:00",
       "son_basarili": "2026-12-28T13:34:54+00:00",
       "son_kosu": "2026-12-28T13:34:54+00:00",
-      "gecikme_dk": 6721,
+      "gecikme_dk": 7031,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "pazaryeri-sync.yml",
       "ad": "Pazaryeri siparis senkronu",
-      "beklenen": "2027-01-01T18:13:00+00:00",
-      "son_basarili": "2027-01-01T20:10:22+00:00",
-      "son_kosu": "2027-01-01T20:10:22+00:00",
-      "gecikme_dk": 138,
+      "beklenen": "2027-01-01T20:13:00+00:00",
+      "son_basarili": "2027-01-01T22:12:04+00:00",
+      "son_kosu": "2027-01-01T22:12:04+00:00",
+      "gecikme_dk": 328,
       "kacti": false,
       "hatali": false
     },
@@ -65,9 +65,9 @@
       "dosya": "pinterest-pin.yml",
       "ad": "Pinterest gunluk pin",
       "beklenen": "2027-01-01T18:37:00+00:00",
-      "son_basarili": "2027-01-01T20:10:24+00:00",
-      "son_kosu": "2027-01-01T20:10:24+00:00",
-      "gecikme_dk": 114,
+      "son_basarili": "2027-01-02T00:00:49+00:00",
+      "son_kosu": "2027-01-02T00:00:49+00:00",
+      "gecikme_dk": 424,
       "kacti": false,
       "hatali": false
     },
@@ -75,18 +75,18 @@
       "dosya": "publish.yml",
       "ad": "Sosyal medya paylasimi",
       "beklenen": "2027-01-01T17:30:00+00:00",
-      "son_basarili": "2027-01-01T19:10:23+00:00",
-      "son_kosu": "2027-01-01T19:10:23+00:00",
-      "gecikme_dk": 181,
+      "son_basarili": "2027-01-01T22:49:37+00:00",
+      "son_kosu": "2027-01-01T22:49:37+00:00",
+      "gecikme_dk": 491,
       "kacti": false,
       "hatali": false
     },
     {
       "dosya": "stok-siparis.yml",
       "ad": "Stok merkezi - siparis toplama",
-      "beklenen": "2027-01-01T20:10:00+00:00",
-      "son_basarili": "2027-01-01T20:10:27+00:00",
-      "son_kosu": "2027-01-01T20:10:27+00:00",
+      "beklenen": "2027-01-02T01:20:00+00:00",
+      "son_basarili": "2027-01-02T01:40:23+00:00",
+      "son_kosu": "2027-01-02T01:40:23+00:00",
       "gecikme_dk": 21,
       "kacti": false,
       "hatali": false
@@ -94,10 +94,10 @@
     {
       "dosya": "telegram-ozet.yml",
       "ad": "Telegram gunluk ozet",
-      "beklenen": "2027-01-01T11:00:00+00:00",
-      "son_basarili": "2027-01-01T18:44:36+00:00",
-      "son_kosu": "2027-01-01T18:44:36+00:00",
-      "gecikme_dk": 571,
+      "beklenen": "2027-01-01T20:55:00+00:00",
+      "son_basarili": "2027-01-01T22:40:25+00:00",
+      "son_kosu": "2027-01-01T22:40:25+00:00",
+      "gecikme_dk": 286,
       "kacti": false,
       "hatali": false
     },
@@ -107,17 +107,17 @@
       "beklenen": "2026-12-01T04:00:00+00:00",
       "son_basarili": "2026-11-01T10:53:15+00:00",
       "son_kosu": "2027-01-01T11:58:28+00:00",
-      "gecikme_dk": 45631,
+      "gecikme_dk": 45941,
       "kacti": false,
       "hatali": true
     },
     {
       "dosya": "tiktok-zamanla.yml",
       "ad": "TikTok kuyruk zamanlama",
-      "beklenen": "2027-01-01T05:15:00+00:00",
-      "son_basarili": "2027-01-01T13:41:38+00:00",
-      "son_kosu": "2027-01-01T13:41:38+00:00",
-      "gecikme_dk": 916,
+      "beklenen": "2027-01-01T17:23:00+00:00",
+      "son_basarili": "2027-01-01T22:48:40+00:00",
+      "son_kosu": "2027-01-01T22:48:40+00:00",
+      "gecikme_dk": 498,
       "kacti": false,
       "hatali": false
     },
@@ -127,7 +127,7 @@
       "beklenen": "2027-01-01T05:30:00+00:00",
       "son_basarili": "2027-01-01T13:53:12+00:00",
       "son_kosu": "2027-01-01T13:53:12+00:00",
-      "gecikme_dk": 901,
+      "gecikme_dk": 1211,
       "kacti": false,
       "hatali": false
     }
