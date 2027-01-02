@@ -393,6 +393,268 @@
         "shippingModel": "Standard",
         "shippingAddressLabel": "BIRINCIL"
       }
+    },
+    {
+      "id": "6b38b89f-c742-8edd-304f-a9e206060606",
+      "status": "Open",
+      "customerId": "81039d5c-992e-401e-9f58-6fb2c1407d87",
+      "orderDate": "2027-01-02T11:43:09",
+      "dueDate": "2027-01-04T18:30:00",
+      "barcode": "62755637153435",
+      "packageNumber": "5563715343",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "İstasyon Cd. No : 112 Şehit Mehmet yıldırım Mesleki ve teknik anadolu lisesi AHİKEMAL ŞENYURT KALECİK Ankara",
+      "recipientName": "ÇAĞLAR KÖROĞLU",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "AHİKEMAL ŞENYURT",
+      "shippingTown": "KALECİK",
+      "shippingCity": "Ankara",
+      "email": "4194413847_5563715343@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "ÇAĞLAR KÖROĞLU",
+      "billingAddress": "Kalecik Şehit Mehmet Yıldırım Mesleki ve Teknik Anadolu Lisesi    Ahi Kemal Şenyurt Mah. İstasyon Cad. No:112, 06870  AHİKEMAL ŞENYURT KALECİK Ankara",
+      "billingCity": "Ankara",
+      "billingTown": "KALECİK",
+      "billingDistrict": "AHİKEMAL ŞENYURT",
+      "billingPostalCode": "6870",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 498.82
+      },
+      "items": [
+        {
+          "lineItemId": "6b38b89e-8415-d4e0-5358-6c2906060606",
+          "listingId": "86f7eb12-da59-42dc-a762-b1397a043a2d",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000VCLAGB",
+          "merchantSku": "AEMYNK3",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 498.82
+          },
+          "vat": 83.14,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 498.82
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 89.79
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 10.18
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 10.18
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 498.82
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 498.82
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Atölye Elektronik Mini Yankeski 3'lü Set - Elektronikçi Tipi Dip Yankeski Hassas Kesim",
+          "orderNumber": "4194413847",
+          "orderDate": "2027-01-02T11:43:09",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "2901613165361",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "isFulfilledByHb": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110003603218259.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "ÇAĞLAR KÖROĞLU",
+      "estimatedArrivalDate": "2027-01-07T16:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
+    },
+    {
+      "id": "6b38c121-fc6c-1437-7ced-ef0f06060606",
+      "status": "Open",
+      "customerId": "12959649-6dd6-4cf2-8322-d9fe58068820",
+      "orderDate": "2027-01-02T12:19:28",
+      "dueDate": "2027-01-04T18:30:00",
+      "barcode": "62955637281073",
+      "packageNumber": "5563728107",
+      "cargoCompany": "hepsiJET",
+      "shippingAddressDetail": "Emekevler mah. Hisar sok. no:27  Daire 2-3\n UZUNÇİFTLİK KARTEPE Kocaeli",
+      "recipientName": "Sena Korkmaz",
+      "shippingCountryCode": "TR",
+      "shippingDistrict": "UZUNÇİFTLİK",
+      "shippingTown": "KARTEPE",
+      "shippingCity": "Kocaeli",
+      "email": "4664835508_5563728107@hepsifatura.com",
+      "phoneNumber": "",
+      "companyName": "SENA Korkmaz",
+      "billingAddress": "Konak mah. Hisar sok. Daire 2 ve 3 UZUNÇİFTLİK KARTEPE Kocaeli",
+      "billingCity": "Kocaeli",
+      "billingTown": "KARTEPE",
+      "billingDistrict": "UZUNÇİFTLİK",
+      "billingPostalCode": "",
+      "billingCountryCode": "TR",
+      "taxOffice": null,
+      "taxNumber": "",
+      "identityNo": "11111111111",
+      "shippingTotalPrice": null,
+      "customsTotalPrice": null,
+      "totalPrice": {
+        "currency": "TRY",
+        "amount": 449
+      },
+      "items": [
+        {
+          "lineItemId": "6b38c120-6043-1fbd-c462-bf2d06060606",
+          "listingId": "3e18e7ee-4270-4886-9e45-775598383fec",
+          "merchantId": "4875c06a-5c75-4456-bb96-eb12f74e64ba",
+          "hbSku": "HBCV0000AY03ZD",
+          "merchantSku": "AEHBARNANOTC",
+          "quantity": 1,
+          "price": {
+            "currency": "TRY",
+            "amount": 449
+          },
+          "vat": 74.83,
+          "totalPrice": {
+            "currency": "TRY",
+            "amount": 449
+          },
+          "commission": {
+            "currency": "TRY",
+            "amount": 80.81999
+          },
+          "commissionRate": 18,
+          "unitHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalHBDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "unitMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "totalMerchantDiscount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "merchantUnitPrice": {
+            "currency": "TRY",
+            "amount": 449
+          },
+          "merchantTotalPrice": {
+            "currency": "TRY",
+            "amount": 449
+          },
+          "unitLaborCost": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "cargoPaymentInfo": "Seller",
+          "customizedText01": "",
+          "customizedText02": "",
+          "customizedText03": "",
+          "customizedText04": "",
+          "properties": [],
+          "productName": "Sensör Modül Arduino Nano CH340 Chip Klon - Type C",
+          "orderNumber": "4664835508",
+          "orderDate": "2027-01-02T12:19:28",
+          "deliveryType": "Standart Teslimat",
+          "customerDelivery": "",
+          "pickupTime": null,
+          "gtip": "",
+          "weight": 0,
+          "vatRate": 20,
+          "warehouse": {
+            "shippingModel": "Standard",
+            "shippingAddressLabel": "BIRINCIL"
+          },
+          "deptorDifferenceAmount": 0,
+          "purchasePrice": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "discountToBeBilledToHB": 0,
+          "productBarcode": "86910000001834",
+          "bnplCommissionAmount": {
+            "currency": "TRY",
+            "amount": 0
+          },
+          "creationReason": "OrderCreated",
+          "isMicroExport": false,
+          "isFulfilledByHb": false,
+          "releatedLineIndexesWithCampaign": null,
+          "parentItemIndex": 0,
+          "productImageUrlFormat": "https://productimages.hepsiburada.net/s/777/{size}/110001301361224.jpg",
+          "deci": 1
+        }
+      ],
+      "isCargoChangable": true,
+      "customerName": "Sena Korkmaz",
+      "estimatedArrivalDate": "2027-01-05T15:30:00Z",
+      "totalDeci": 1,
+      "warehouse": {
+        "shippingModel": "Standard",
+        "shippingAddressLabel": "BIRINCIL"
+      }
     }
   ]
 }
